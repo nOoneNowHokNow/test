@@ -1,0 +1,20 @@
+[
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\cluex.exe",
+        "sha256":  "45C3C93F8F7634B56E8EDDEA95875CAF251CEA06003E7742A92127293FCCBCB6",
+        "bytes":  12788224,
+        "lastWriteTimeUtc":  "2026-07-04T16:57:05.1813659Z"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\msi\\Cluex_0.1.0_x64_en-US.msi",
+        "sha256":  "80E6846EE73FBBB0B77874BD8E37989EEA929D9171B78D05BACC0D39BE3149FE",
+        "bytes":  4505600,
+        "lastWriteTimeUtc":  "2026-07-04T16:56:49.3300000Z"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\nsis\\Cluex_0.1.0_x64-setup.exe",
+        "sha256":  "76645F985EFA0B09FEC515840F3BF00EFF04BC71C39C15DD855A85B38B3B8A7D",
+        "bytes":  3188766,
+        "lastWriteTimeUtc":  "2026-07-04T16:57:05.1433300Z"
+    }
+]

@@ -1,0 +1,81 @@
+{
+  "taskId": "wave04a-durable-agent-core",
+  "title": "Wave 4A - Durable Agent Core and Multi-Model Role Orchestration",
+  "status": "partial",
+  "authoritativeDocs": [
+    "Cluex-Project-Overview-v3.txt",
+    "Cluex-Roadmap-v3.txt",
+    "AGENTS.md",
+    "docs/20-codex-execution-contract.md"
+  ],
+  "acceptanceCriteria": [
+    { "caseId": "W4A-01" },
+    { "caseId": "W4A-02" },
+    { "caseId": "W4A-03" },
+    { "caseId": "W4A-04" },
+    { "caseId": "W4A-05" },
+    { "caseId": "W4A-06" },
+    { "caseId": "W4A-07" },
+    { "caseId": "W4A-08" },
+    { "caseId": "W4A-09" },
+    { "caseId": "W4A-10" },
+    { "caseId": "W4A-11" },
+    { "caseId": "W4A-12" },
+    { "caseId": "W4A-13" },
+    { "caseId": "W4A-14" },
+    { "caseId": "W4A-15" },
+    { "caseId": "W4A-16" },
+    { "caseId": "W4A-17" },
+    { "caseId": "W4A-18" },
+    { "caseId": "W4A-19" },
+    { "caseId": "W4A-20" },
+    { "caseId": "W4A-21" },
+    { "caseId": "W4A-22" },
+    { "caseId": "W4A-23" },
+    { "caseId": "W4A-24" },
+    { "caseId": "W4A-25" },
+    { "caseId": "W4A-26" },
+    { "caseId": "W4A-27" },
+    { "caseId": "W4A-28" }
+  ],
+  "scope": [
+    "Autonomous Task mode",
+    "SQLite-persisted autonomous run payload",
+    "role model profiles for chat, planner, coder, reviewer",
+    "H1 sequential local model scheduling",
+    "approval-gated side effects",
+    "durable task graph",
+    "checkpoint after validated and reviewed leaves",
+    "pause, stop, recovery, and resume without replay",
+    "minimal progress UI",
+    "packaged benchmark evidence"
+  ],
+  "outOfScope": [
+    "Wave 4B UI redesign",
+    "cloud provider expansion",
+    "web research workflows",
+    "Git review expansion",
+    "Lab mode",
+    "Wave 5 release work"
+  ],
+  "validationCommands": [
+    "npm test",
+    "npm run build",
+    "cargo fmt --manifest-path src-tauri\\Cargo.toml --check",
+    "cargo check --manifest-path src-tauri\\Cargo.toml",
+    "cargo test --manifest-path src-tauri\\Cargo.toml",
+    "npm audit --audit-level=moderate",
+    "node tools/check-task-gate.mjs wave04a-task-contract.json wave04a-acceptance-matrix.json",
+    "node tools/check-control-pack.mjs --output-dir C:\\Users\\ADMIN\\AppData\\Local\\Temp\\cluex-wave04a-control-pack",
+    "node tools/check-task-gate.mjs wave01-pass-b-task-contract.json wave01-pass-b-acceptance-matrix.json",
+    "node tools/check-task-gate.mjs wave02-task-contract.json wave02-acceptance-matrix.json",
+    "node tools/check-task-gate.mjs wave03-task-contract.json wave03-acceptance-matrix.json",
+    "npm run tauri build"
+  ],
+  "requiredSourceTreeLogs": [
+    "validation-logs/wave04a-final/source-validation/npm-test.log",
+    "validation-logs/wave04a-final/source-validation/cargo-test.log",
+    "validation-logs/wave04a-final/source-validation/tauri-build.log"
+  ],
+  "requiresSourceTreeLogs": true
+}

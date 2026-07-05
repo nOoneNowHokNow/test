@@ -1,0 +1,5 @@
+{
+    "exitCode":  0,
+    "command":  "node tools/check-control-pack.mjs --output-dir %TEMP%\\cluex-wave04a-final-packaged-control-pack",
+    "endedAt":  "2026-07-04T16:54:45.4894126Z"
+}

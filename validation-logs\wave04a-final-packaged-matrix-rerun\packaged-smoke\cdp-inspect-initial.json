@@ -1,0 +1,193 @@
+{
+  "href": "http://tauri.localhost/",
+  "title": "Cluex",
+  "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A H1 Memory Smoke\ncoding\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nlocalStorage\nProject\nWave 4A H1 Memory Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke\nSelect project\nWave 4A H1 Memory Smoke\nNew project\nArchive\nYou\n\nWave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\n\nCluex\n\nAutonomous run cancelled.\n\nCurrent task activity\n751m 25s\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous run cancelled.\n\nFailed\n\nAutonomous run cancelled.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\ncancelled\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/7 leaves\ngraph v3\n0 ready\n2 checkpoints\nphase: pending\n\nLast checkpoint: cancelled - User cancelled autonomous execution.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details",
+  "tauriKeys": [],
+  "tauriInternals": [
+    "plugins"
+  ],
+  "localStorage": {
+    "cluex.projectBrain.storageMode.v1": "{\"mode\":\"localStorage\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"}",
+    "cluex.localModelSettings.v1": "{\"runtime\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelName\":\"qwen2.5:1.5b\",\"roleModelNames\":{\"router\":\"qwen2.5:1.5b\",\"requirement_reasoner\":\"qwen2.5:1.5b\",\"planner\":\"qwen2.5:1.5b\",\"coder\":\"qwen2.5:1.5b\",\"test_analyzer\":\"qwen2.5:1.5b\",\"reviewer\":\"qwen2.5:1.5b\",\"summary\":\"qwen2.5:1.5b\"},\"qualityPipelineEnabled\":true,\"contextSize\":4096,\"temperature\":0.1,\"maxOutputTokens\":1024,\"allowExternalEndpoint\":false,\"accessProfileId\":\"approve_for_me\",\"roleProfiles\":[{\"roleId\":\"chat\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"},{\"roleId\":\"planner\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"},{\"roleId\":\"coder\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"},{\"roleId\":\"reviewer\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"}]}",
+    "cluex.projectBrain.v1": "{\"projects\":[{\"id\":\"project_wave04a_h1_smoke\",\"name\":\"Wave 4A H1 Memory Smoke\",\"description\":\"Packaged H1 smoke project\",\"rootPath\":\"C:\\\\Users\\\\ADMIN\\\\Documents\\\\cluex-wave04a-h1-smoke\",\"status\":\"coding\",\"createdAt\":\"2026-07-04T19:58:02.553Z\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"}],\"conversations\":[],\"messages\":[],\"tasks\":[],\"activityEvents\":[],\"toolActions\":[],\"toolResults\":[],\"agentLoopRuns\":[],\"agentRuns\":[{\"id\":\"run_mr6sbapc\",\"projectId\":\"project_wave04a_h1_smoke\",\"instruction\":\"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\",\"intent\":\"code\",\"mode\":\"autonomous\",\"accessProfileId\":\"approve_for_me\",\"status\":\"cancelled\",\"summary\":\"Autonomous run cancelled.\",\"pipelineMode\":\"autonomous\",\"pipelineSummary\":\"Durable role-model task graph\",\"payload\":{\"kind\":\"cluex.autonomousRun\",\"version\":1,\"runId\":\"run_mr6sbapc\",\"projectId\":\"project_wave04a_h1_smoke\",\"goal\":\"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\",\"status\":\"cancelled\",\"roleProfiles\":[{\"roleId\":\"chat\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"displayName\":\"chat:qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"capabilities\":{\"coding\":\"unknown\",\"planning\":\"unknown\",\"reviewing\":\"unknown\",\"chat\":\"supported\",\"localOnly\":true,\"estimatedMemoryMb\":1841,\"source\":\"provider_metadata\"},\"resourceState\":\"model_recommended\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"},{\"roleId\":\"planner\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"displayName\":\"planner:qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"capabilities\":{\"coding\":\"unknown\",\"planning\":\"unknown\",\"reviewing\":\"unknown\",\"chat\":\"supported\",\"localOnly\":true,\"estimatedMemoryMb\":1841,\"source\":\"provider_metadata\"},\"resourceState\":\"model_recommended\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"},{\"roleId\":\"coder\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"displayName\":\"coder:qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"capabilities\":{\"coding\":\"unknown\",\"planning\":\"unknown\",\"reviewing\":\"unknown\",\"chat\":\"supported\",\"localOnly\":true,\"estimatedMemoryMb\":1841,\"source\":\"provider_metadata\"},\"resourceState\":\"model_recommended\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"},{\"roleId\":\"reviewer\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"displayName\":\"reviewer:qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"capabilities\":{\"coding\":\"unknown\",\"planning\":\"unknown\",\"reviewing\":\"unknown\",\"chat\":\"supported\",\"localOnly\":true,\"estimatedMemoryMb\":1841,\"source\":\"provider_metadata\"},\"resourceState\":\"model_recommended\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:58:02.553Z\"}],\"requirements\":[{\"id\":\"req_6fa44ff\",\"text\":\"Wave 4A H\",\"mandatory\":true,\"source\":\"user_prompt\",\"coveredByTaskIds\":[\"leaf_22edcfa2\",\"leaf_a9b8621a\",\"leaf_fc8ee542\"],\"status\":\"implemented\"},{\"id\":\"req_18c87935\",\"text\":\"packaged Benchmark A: create index.html with an inventory demo heading\",\"mandatory\":true,\"source\":\"derived\",\"coveredByTaskIds\":[\"leaf_e55671a6\"],\"status\":\"implemented\"},{\"id\":\"req_96205523\",\"text\":\"create package.json with a test script\",\"mandatory\":true,\"source\":\"derived\",\"coveredByTaskIds\":[\"leaf_8c8a2b54\"],\"status\":\"implemented\"},{\"id\":\"req_ab3223a4\",\"text\":\"run npm test for validation.\",\"mandatory\":true,\"source\":\"derived\",\"coveredByTaskIds\":[\"leaf_1b364f23\",\"leaf_16a67e09\"],\"status\":\"implemented\"}],\"taskGraph\":[{\"id\":\"goal_4ec54c97\",\"type\":\"goal\",\"title\":\"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\",\"description\":\"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\",\"status\":\"cancelled\",\"roleId\":\"planner\",\"requirementIds\":[\"req_6fa44ff\",\"req_18c87935\",\"req_96205523\",\"req_ab3223a4\"],\"dependsOn\":[],\"attempt\":0,\"maxAttempts\":1,\"depth\":0,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"phase_7500e9f3\",\"parentId\":\"goal_4ec54c97\",\"type\":\"phase\",\"title\":\"Safe implementation phase\",\"description\":\"Execute approved work as sequential, checkpointed leaves.\",\"status\":\"cancelled\",\"roleId\":\"planner\",\"requirementIds\":[\"req_6fa44ff\",\"req_18c87935\",\"req_96205523\",\"req_ab3223a4\"],\"dependsOn\":[],\"attempt\":0,\"maxAttempts\":1,\"depth\":1,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_22edcfa2\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Extract requirements\",\"description\":\"Extract requirements\",\"status\":\"cancelled\",\"roleId\":\"planner\",\"requirementIds\":[\"req_6fa44ff\"],\"dependsOn\":[],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_a9b8621a\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Plan safe implementation\",\"description\":\"Plan safe implementation\",\"status\":\"cancelled\",\"roleId\":\"planner\",\"requirementIds\":[\"req_6fa44ff\"],\"dependsOn\":[\"leaf_22edcfa2\"],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_fc8ee542\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Implement: Wave 4A H\",\"description\":\"Implement: Wave 4A H\",\"status\":\"cancelled\",\"roleId\":\"coder\",\"requirementIds\":[\"req_6fa44ff\"],\"dependsOn\":[\"leaf_a9b8621a\"],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_e55671a6\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Implement: packaged Benchmark A: create index.html with an inventory demo heading\",\"description\":\"Implement: packaged Benchmark A: create index.html with an inventory demo heading\",\"status\":\"cancelled\",\"roleId\":\"coder\",\"requirementIds\":[\"req_18c87935\"],\"dependsOn\":[\"leaf_fc8ee542\"],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_8c8a2b54\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Implement: create package.json with a test script\",\"description\":\"Implement: create package.json with a test script\",\"status\":\"cancelled\",\"roleId\":\"coder\",\"requirementIds\":[\"req_96205523\"],\"dependsOn\":[\"leaf_e55671a6\"],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_1b364f23\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Implement: run npm test for validation.\",\"description\":\"Implement: run npm test for validation.\",\"status\":\"cancelled\",\"roleId\":\"coder\",\"requirementIds\":[\"req_ab3223a4\"],\"dependsOn\":[\"leaf_8c8a2b54\"],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},{\"id\":\"leaf_16a67e09\",\"parentId\":\"phase_7500e9f3\",\"type\":\"leaf\",\"title\":\"Validate and review final state\",\"description\":\"Validate and review final state\",\"status\":\"cancelled\",\"roleId\":\"reviewer\",\"requirementIds\":[\"req_ab3223a4\"],\"dependsOn\":[\"leaf_1b364f23\"],\"attempt\":0,\"maxAttempts\":2,\"depth\":2,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"}],\"approvalGrant\":{\"id\":\"grant_run_mr6sbapc_mr6sbmu2\",\"projectRoot\":\"C:\\\\Users\\\\ADMIN\\\\Documents\\\\cluex-wave04a-h1-smoke\",\"accessProfileId\":\"approve_for_me\",\"permittedOperations\":[\"write_file\",\"run_command\",\"read_file\"],\"allowedPaths\":[\"index.html\",\"src\",\"tests\",\"public\",\"README.md\",\"package.json\"],\"deniedPaths\":[\"src-tauri/target\",\"node_modules\",\"dist\",\".git\"],\"allowedCommands\":[\"npm test\",\"npm run build\",\"npm run check\",\"node \"],\"maxFilesChanged\":10,\"maxTaskCount\":20,\"maxAttemptsPerLeaf\":2,\"approvedAt\":\"2026-07-04T19:58:22.298Z\",\"approvedBy\":\"user\",\"evidence\":\"User approved Autonomous Task scope from the Command Center.\"},\"checkpoints\":[{\"type\":\"scope_approved\",\"createdAt\":\"2026-07-04T19:58:22.298Z\",\"summary\":\"User approved autonomous scope and side-effect policy.\",\"evidenceIds\":[\"grant_run_mr6sbapc_mr6sbmu2\"],\"id\":\"checkpoint_5c007917\",\"runId\":\"run_mr6sbapc\",\"graphVersion\":2},{\"type\":\"cancelled\",\"createdAt\":\"2026-07-04T20:02:38.571Z\",\"summary\":\"User cancelled autonomous execution.\",\"evidenceIds\":[],\"id\":\"checkpoint_904b3f7f\",\"runId\":\"run_mr6sbapc\",\"graphVersion\":3}],\"modelCallLedger\":[],\"readyQueue\":[],\"graphVersion\":3,\"activeModelJobCount\":0,\"maxGraphDepth\":4,\"maxLeafTasks\":20,\"maxPlanRevisions\":2,\"planRevisionCount\":0,\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"},\"createdAt\":\"2026-07-04T19:58:06.602Z\",\"updatedAt\":\"2026-07-04T20:02:38.571Z\"}],\"runAuditEvents\":[],\"fileChangeProposals\":[],\"validationResults\":[],\"modelArtifacts\":[],\"automationDefinitions\":[],\"agentJobs\":[],\"roleEvaluations\":[]}"
+  },
+  "buttons": [
+    {
+      "index": 0,
+      "text": "New task",
+      "disabled": false
+    },
+    {
+      "index": 1,
+      "text": "New Task",
+      "disabled": false
+    },
+    {
+      "index": 2,
+      "text": "Projects",
+      "disabled": false
+    },
+    {
+      "index": 3,
+      "text": "History",
+      "disabled": false
+    },
+    {
+      "index": 4,
+      "text": "Settings",
+      "disabled": false
+    },
+    {
+      "index": 5,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 6,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 7,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 8,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 9,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 10,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 11,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 12,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 13,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 14,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 15,
+      "text": "Wave 4A H1 Memory Smoke\ncoding",
+      "disabled": false
+    },
+    {
+      "index": 16,
+      "text": "New project",
+      "disabled": false
+    },
+    {
+      "index": 17,
+      "text": "Archive",
+      "disabled": false
+    },
+    {
+      "index": 18,
+      "text": "Start new task",
+      "disabled": false
+    },
+    {
+      "index": 19,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 20,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 21,
+      "text": "",
+      "disabled": true
+    },
+    {
+      "index": 22,
+      "text": "Approve scope",
+      "disabled": true
+    },
+    {
+      "index": 23,
+      "text": "Run next leaf",
+      "disabled": true
+    },
+    {
+      "index": 24,
+      "text": "Pause",
+      "disabled": false
+    },
+    {
+      "index": 25,
+      "text": "Resume",
+      "disabled": true
+    },
+    {
+      "index": 26,
+      "text": "Stop",
+      "disabled": true
+    },
+    {
+      "index": 27,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 28,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 29,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 30,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 31,
+      "text": "",
+      "disabled": true
+    }
+  ],
+  "textareas": [
+    {
+      "index": 0,
+      "value": "Break user goals into small, inspectable tasks and acceptance checks.",
+      "placeholder": ""
+    },
+    {
+      "index": 1,
+      "value": "Planner output matched the current mode.",
+      "placeholder": ""
+    },
+    {
+      "index": 2,
+      "value": "",
+      "placeholder": "Tell Cluex what to do..."
+    }
+  ]
+}

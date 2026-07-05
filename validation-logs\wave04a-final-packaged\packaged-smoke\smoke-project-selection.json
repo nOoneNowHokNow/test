@@ -1,0 +1,32 @@
+{
+  "injection": {
+    "projectCount": 2,
+    "firstProject": {
+      "id": "project_wave04a_packaged_smoke",
+      "name": "Wave 4A Packaged Smoke",
+      "description": "Isolated packaged validation project.",
+      "rootPath": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke",
+      "status": "coding",
+      "createdAt": "2026-07-04T17:00:14.970Z",
+      "updatedAt": "2026-07-04T17:00:14.970Z"
+    }
+  },
+  "snapshot": {
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Packaged Smoke\ncoding\nCluex MVP\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nlocalStorage\nProject\nWave 4A Packaged Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\nSelect project\nWave 4A Packaged Smoke\nCluex MVP\nNew project\nArchive\nRemove\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details",
+    "projectSelect": "project_wave04a_packaged_smoke",
+    "projectOptions": [
+      {
+        "value": "",
+        "text": "Select project"
+      },
+      {
+        "value": "project_wave04a_packaged_smoke",
+        "text": "Wave 4A Packaged Smoke "
+      },
+      {
+        "value": "project_9c7484f2-4007-4527-80df-2a876347ae6e",
+        "text": "Cluex MVP "
+      }
+    ]
+  }
+}

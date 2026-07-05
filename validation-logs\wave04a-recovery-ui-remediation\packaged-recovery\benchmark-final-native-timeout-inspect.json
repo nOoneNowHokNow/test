@@ -1,0 +1,79 @@
+{
+  "freeMb": 6740,
+  "id": "run_mr7wtyrn",
+  "status": "running",
+  "payloadStatus": "running",
+  "activeModelJobCount": 1,
+  "leaves": [
+    {
+      "id": "leaf_c91310fc",
+      "title": "Extract requirements",
+      "status": "running"
+    },
+    {
+      "id": "leaf_641de35c",
+      "title": "Plan safe implementation",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_41ed44a2",
+      "title": "Implement: Benchmark A: create a tiny inventory demo in index.html",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_875dfa34",
+      "title": "Implement: create package.json with an npm test script",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_857f85ae",
+      "title": "Implement: include accessible controls",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_4e4f7408",
+      "title": "Implement: localStorage persistence in the generated demo only",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_d71263c3",
+      "title": "Implement: search/filter behavior",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_723fea15",
+      "title": "Implement: CSV export",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_e1cbc802",
+      "title": "Implement: README usage notes",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_3743f991",
+      "title": "Implement: run npm test for validation.",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_40840fe6",
+      "title": "Validate and review final state",
+      "status": "queued"
+    }
+  ],
+  "latestLedger": [
+    {
+      "endpointUrl": "http://127.0.0.1:11434",
+      "id": "call_518ac8f9",
+      "modelId": "qwen2.5:1.5b",
+      "outputTokenBudget": 1000,
+      "promptTokenEstimate": 1000,
+      "providerId": "ollama",
+      "roleId": "planner",
+      "startedAt": "2026-07-05T14:52:24.413Z",
+      "status": "scheduled",
+      "taskId": "leaf_c91310fc"
+    }
+  ],
+  "updatedAt": "2026-07-05T14:52:24.413Z"
+}

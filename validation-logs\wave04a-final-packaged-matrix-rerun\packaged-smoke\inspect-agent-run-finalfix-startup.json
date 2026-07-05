@@ -1,0 +1,586 @@
+{
+  "projectId": "project_wave04a_benchmark_a",
+  "latestRun": {
+    "id": "run_mr7j8rhy",
+    "status": "interrupted",
+    "mode": "autonomous",
+    "intent": "code",
+    "summary": "Autonomous run running.",
+    "createdAt": "2026-07-05T08:31:58.030Z",
+    "updatedAt": "2026-07-05T08:58:11.848Z",
+    "completedAt": null,
+    "payload": {
+      "activeModelJobCount": 1,
+      "approvalGrant": {
+        "accessProfileId": "approve_for_me",
+        "allowedCommands": [
+          "npm test",
+          "npm run build",
+          "npm run check",
+          "node "
+        ],
+        "allowedPaths": [
+          "index.html",
+          "src",
+          "tests",
+          "public",
+          "README.md",
+          "package.json"
+        ],
+        "approvedAt": "2026-07-05T08:31:58.884Z",
+        "approvedBy": "user",
+        "deniedPaths": [
+          "src-tauri/target",
+          "node_modules",
+          "dist",
+          ".git"
+        ],
+        "evidence": "User approved Autonomous Task scope from the Command Center.",
+        "id": "grant_run_mr7j8rhy_mr7j8s6c",
+        "maxAttemptsPerLeaf": 2,
+        "maxFilesChanged": 10,
+        "maxTaskCount": 30,
+        "permittedOperations": [
+          "write_file",
+          "run_command",
+          "read_file"
+        ],
+        "projectRoot": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-final"
+      },
+      "checkpoints": [
+        {
+          "createdAt": "2026-07-05T08:31:58.884Z",
+          "evidenceIds": [
+            "grant_run_mr7j8rhy_mr7j8s6c"
+          ],
+          "graphVersion": 2,
+          "id": "checkpoint_1fd770b8",
+          "runId": "run_mr7j8rhy",
+          "summary": "User approved autonomous scope and side-effect policy.",
+          "type": "scope_approved"
+        },
+        {
+          "createdAt": "2026-07-05T08:32:00.968Z",
+          "evidenceIds": [
+            "call_d1854f92"
+          ],
+          "graphVersion": 3,
+          "id": "checkpoint_6d2bb119",
+          "runId": "run_mr7j8rhy",
+          "summary": "Claimed Extract requirements for planner.",
+          "taskId": "leaf_867bc37",
+          "type": "task_claimed"
+        }
+      ],
+      "createdAt": "2026-07-05T08:31:58.030Z",
+      "goal": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.",
+      "graphVersion": 3,
+      "kind": "cluex.autonomousRun",
+      "maxGraphDepth": 4,
+      "maxLeafTasks": 30,
+      "maxPlanRevisions": 2,
+      "modelCallLedger": [
+        {
+          "endpointUrl": "http://127.0.0.1:11434",
+          "id": "call_d1854f92",
+          "modelId": "qwen2.5:1.5b",
+          "outputTokenBudget": 1000,
+          "promptTokenEstimate": 1000,
+          "providerId": "ollama",
+          "roleId": "planner",
+          "startedAt": "2026-07-05T08:32:00.968Z",
+          "status": "scheduled",
+          "taskId": "leaf_867bc37"
+        }
+      ],
+      "planRevisionCount": 0,
+      "projectId": "project_wave04a_benchmark_a",
+      "readyQueue": [],
+      "requirements": [
+        {
+          "coveredByTaskIds": [
+            "leaf_867bc37",
+            "leaf_caeaa0df",
+            "leaf_4e2b0bba"
+          ],
+          "id": "req_b292f432",
+          "mandatory": true,
+          "source": "user_prompt",
+          "status": "implemented",
+          "text": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_3975c667"
+          ],
+          "id": "req_a50e3f81",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "create package.json with an npm test script"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_9e0a9091"
+          ],
+          "id": "req_914a7cd1",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "include accessible controls"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_e4ca194b"
+          ],
+          "id": "req_f3ec75e9",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "localStorage persistence in the generated demo only"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_4ee998de"
+          ],
+          "id": "req_7b3385ce",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "search/filter behavior"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_d7a4564"
+          ],
+          "id": "req_837f4810",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "CSV export"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_54c5f43"
+          ],
+          "id": "req_e5cb0837",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "README usage notes"
+        },
+        {
+          "coveredByTaskIds": [
+            "leaf_81690e0c",
+            "leaf_c343c721"
+          ],
+          "id": "req_a7321d58",
+          "mandatory": true,
+          "source": "derived",
+          "status": "implemented",
+          "text": "run npm test for validation."
+        }
+      ],
+      "roleProfiles": [
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "chat:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "chat",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "planner:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "planner",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "coder:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "coder",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "reviewer:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "reviewer",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        }
+      ],
+      "runId": "run_mr7j8rhy",
+      "status": "running",
+      "taskGraph": [
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [],
+          "depth": 0,
+          "description": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.",
+          "id": "goal_206bfbc0",
+          "maxAttempts": 1,
+          "requirementIds": [
+            "req_b292f432",
+            "req_a50e3f81",
+            "req_914a7cd1",
+            "req_f3ec75e9",
+            "req_7b3385ce",
+            "req_837f4810",
+            "req_e5cb0837",
+            "req_a7321d58"
+          ],
+          "roleId": "planner",
+          "status": "queued",
+          "title": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, cr",
+          "type": "goal",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [],
+          "depth": 1,
+          "description": "Execute approved work as sequential, checkpointed leaves.",
+          "id": "phase_a6ef32c6",
+          "maxAttempts": 1,
+          "parentId": "goal_206bfbc0",
+          "requirementIds": [
+            "req_b292f432",
+            "req_a50e3f81",
+            "req_914a7cd1",
+            "req_f3ec75e9",
+            "req_7b3385ce",
+            "req_837f4810",
+            "req_e5cb0837",
+            "req_a7321d58"
+          ],
+          "roleId": "planner",
+          "status": "queued",
+          "title": "Safe implementation phase",
+          "type": "phase",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 1,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [],
+          "depth": 2,
+          "description": "Extract requirements",
+          "id": "leaf_867bc37",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_b292f432"
+          ],
+          "roleId": "planner",
+          "startedAt": "2026-07-05T08:32:00.968Z",
+          "status": "running",
+          "title": "Extract requirements",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:32:00.968Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_867bc37"
+          ],
+          "depth": 2,
+          "description": "Plan safe implementation",
+          "id": "leaf_caeaa0df",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_b292f432"
+          ],
+          "roleId": "planner",
+          "status": "queued",
+          "title": "Plan safe implementation",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_caeaa0df"
+          ],
+          "depth": 2,
+          "description": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "id": "leaf_4e2b0bba",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_b292f432"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_4e2b0bba"
+          ],
+          "depth": 2,
+          "description": "Implement: create package.json with an npm test script",
+          "id": "leaf_3975c667",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_a50e3f81"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: create package.json with an npm test script",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_3975c667"
+          ],
+          "depth": 2,
+          "description": "Implement: include accessible controls",
+          "id": "leaf_9e0a9091",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_914a7cd1"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: include accessible controls",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_9e0a9091"
+          ],
+          "depth": 2,
+          "description": "Implement: localStorage persistence in the generated demo only",
+          "id": "leaf_e4ca194b",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_f3ec75e9"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: localStorage persistence in the generated demo only",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_e4ca194b"
+          ],
+          "depth": 2,
+          "description": "Implement: search/filter behavior",
+          "id": "leaf_4ee998de",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_7b3385ce"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: search/filter behavior",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_4ee998de"
+          ],
+          "depth": 2,
+          "description": "Implement: CSV export",
+          "id": "leaf_d7a4564",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_837f4810"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: CSV export",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_d7a4564"
+          ],
+          "depth": 2,
+          "description": "Implement: README usage notes",
+          "id": "leaf_54c5f43",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_e5cb0837"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: README usage notes",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_54c5f43"
+          ],
+          "depth": 2,
+          "description": "Implement: run npm test for validation.",
+          "id": "leaf_81690e0c",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_a7321d58"
+          ],
+          "roleId": "coder",
+          "status": "queued",
+          "title": "Implement: run npm test for validation.",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        },
+        {
+          "attempt": 0,
+          "createdAt": "2026-07-05T08:31:58.030Z",
+          "dependsOn": [
+            "leaf_81690e0c"
+          ],
+          "depth": 2,
+          "description": "Validate and review final state",
+          "id": "leaf_c343c721",
+          "maxAttempts": 2,
+          "parentId": "phase_a6ef32c6",
+          "requirementIds": [
+            "req_a7321d58"
+          ],
+          "roleId": "reviewer",
+          "status": "queued",
+          "title": "Validate and review final state",
+          "type": "leaf",
+          "updatedAt": "2026-07-05T08:31:58.884Z"
+        }
+      ],
+      "updatedAt": "2026-07-05T08:32:00.968Z",
+      "version": 1
+    }
+  },
+  "auditEvents": [
+    {
+      "id": "audit_run_mr7j8rhy_interrupted",
+      "type": "run_interrupted",
+      "message": "Run was marked interrupted after startup recovery.",
+      "createdAt": "2026-07-05T08:58:11.848Z",
+      "metadata": {
+        "autoResumeForbidden": true,
+        "previousStatus": "running",
+        "reason": "startup_recovery"
+      }
+    }
+  ],
+  "modelArtifacts": [],
+  "toolActions": [],
+  "toolResults": []
+}

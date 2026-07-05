@@ -1,0 +1,283 @@
+{
+  "href": "http://tauri.localhost/",
+  "title": "Cluex",
+  "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nSQLite active\nProject\nWave 4A Benchmark A Postfix\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-postfix\nSelect project\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details",
+  "tauriKeys": [],
+  "tauriInternals": [
+    "plugins"
+  ],
+  "localStorage": {
+    "cluex.projectBrain.storageMode.v1": "{\"mode\":\"sqlite\",\"updatedAt\":\"2026-07-05T08:47:15.995Z\"}",
+    "cluex.localModelSettings.v1": "{\"runtime\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelName\":\"qwen2.5:1.5b\",\"roleModelNames\":{\"router\":\"qwen2.5:1.5b\",\"requirement_reasoner\":\"qwen2.5:1.5b\",\"planner\":\"qwen2.5:1.5b\",\"coder\":\"qwen2.5:1.5b\",\"test_analyzer\":\"qwen2.5:1.5b\",\"reviewer\":\"qwen2.5:1.5b\",\"summary\":\"qwen2.5:1.5b\"},\"qualityPipelineEnabled\":true,\"contextSize\":4096,\"temperature\":0.1,\"maxOutputTokens\":1024,\"allowExternalEndpoint\":false,\"accessProfileId\":\"approve_for_me\",\"roleProfiles\":[{\"roleId\":\"chat\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-05T08:47:15.995Z\"},{\"roleId\":\"planner\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-05T08:47:15.995Z\"},{\"roleId\":\"coder\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-05T08:47:15.995Z\"},{\"roleId\":\"reviewer\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-05T08:47:15.995Z\"}]}",
+    "cluex.projectBrain.v1": "{\"projects\":[{\"id\":\"project_wave04a_benchmark_a_postfix\",\"name\":\"Wave 4A Benchmark A Postfix\",\"description\":\"Post-fix packaged Benchmark A controlled project\",\"rootPath\":\"C:\\\\Users\\\\ADMIN\\\\Documents\\\\cluex-wave04a-benchmark-a-postfix\",\"status\":\"coding\",\"createdAt\":\"2026-07-05T08:47:15.995Z\",\"updatedAt\":\"2026-07-05T08:47:15.995Z\"}],\"conversations\":[],\"messages\":[],\"tasks\":[],\"activityEvents\":[],\"toolActions\":[],\"toolResults\":[],\"agentLoopRuns\":[],\"agentRuns\":[],\"runAuditEvents\":[],\"fileChangeProposals\":[],\"validationResults\":[],\"modelArtifacts\":[],\"automationDefinitions\":[],\"agentJobs\":[],\"roleEvaluations\":[]}"
+  },
+  "buttons": [
+    {
+      "index": 0,
+      "text": "New task",
+      "disabled": false
+    },
+    {
+      "index": 1,
+      "text": "New Task",
+      "disabled": false
+    },
+    {
+      "index": 2,
+      "text": "Projects",
+      "disabled": false
+    },
+    {
+      "index": 3,
+      "text": "History",
+      "disabled": false
+    },
+    {
+      "index": 4,
+      "text": "Settings",
+      "disabled": false
+    },
+    {
+      "index": 5,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 6,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 7,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 8,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 9,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 10,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 11,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 12,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 13,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 14,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 15,
+      "text": "Wave 4A Benchmark A Postfix\ncoding",
+      "disabled": false
+    },
+    {
+      "index": 16,
+      "text": "Wave 4A Benchmark A\ncoding",
+      "disabled": false
+    },
+    {
+      "index": 17,
+      "text": "Wave 4A Medium Task\ncoding",
+      "disabled": false
+    },
+    {
+      "index": 18,
+      "text": "Wave 4A Survival Shooter\ncoding",
+      "disabled": false
+    },
+    {
+      "index": 19,
+      "text": "CC Entry Gate 20260704\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 20,
+      "text": "GAMEMAMA\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 21,
+      "text": "test\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 22,
+      "text": "Cluex Static Smoke 20260702\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 23,
+      "text": "Cluex Smoke 20260702D\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 24,
+      "text": "W8-C directory at target\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 25,
+      "text": "aum\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 26,
+      "text": "teat by aum\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 27,
+      "text": "W7 control hook-fully-disabled\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 28,
+      "text": "W7 control wrong-run-target\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 29,
+      "text": "W7 control wrong-project-target\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 30,
+      "text": "W7 control native-env-only\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 31,
+      "text": "W7 control frontend-flags-only\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 32,
+      "text": "W7 control hook1\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 33,
+      "text": "W7 control control2\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 34,
+      "text": "W7 control control1\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 35,
+      "text": "W8-C hash64 directory target\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 36,
+      "text": "W8-B hash64 external drift\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 37,
+      "text": "W8-A hash64 empty target\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 38,
+      "text": "W7 interruption before validation final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 39,
+      "text": "W7 interruption before validation final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 40,
+      "text": "W6 restart success final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 41,
+      "text": "W5 validation failure final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 42,
+      "text": "W4 full safe write final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 43,
+      "text": "W3 three action ask final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 44,
+      "text": "W2 existing file edit final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 45,
+      "text": "W1 normal chat final\nplanning",
+      "disabled": false
+    },
+    {
+      "index": 46,
+      "text": "Close project form",
+      "disabled": false
+    },
+    {
+      "index": 47,
+      "text": "Archive",
+      "disabled": false
+    },
+    {
+      "index": 48,
+      "text": "Remove",
+      "disabled": false
+    },
+    {
+      "index": 49,
+      "text": "Create project",
+      "disabled": true
+    },
+    {
+      "index": 50,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 51,
+      "text": "",
+      "disabled": true
+    }
+  ],
+  "textareas": [
+    {
+      "index": 0,
+      "value": "",
+      "placeholder": "Tell Cluex what to do..."
+    }
+  ]
+}

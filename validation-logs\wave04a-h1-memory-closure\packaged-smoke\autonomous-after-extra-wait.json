@@ -1,0 +1,896 @@
+﻿{
+    "run":  {
+                "id":  "run_mr6sbapc",
+                "projectId":  "project_wave04a_h1_smoke",
+                "instruction":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+                "intent":  "code",
+                "mode":  "autonomous",
+                "accessProfileId":  "approve_for_me",
+                "status":  "running",
+                "summary":  "Autonomous run running.",
+                "pipelineMode":  "autonomous",
+                "pipelineSummary":  "Production autonomous controller",
+                "payload":  {
+                                "kind":  "cluex.autonomousRun",
+                                "version":  1,
+                                "runId":  "run_mr6sbapc",
+                                "projectId":  "project_wave04a_h1_smoke",
+                                "goal":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+                                "status":  "running",
+                                "roleProfiles":  [
+                                                     {
+                                                         "roleId":  "chat",
+                                                         "providerId":  "ollama",
+                                                         "endpointUrl":  "http://127.0.0.1:11434",
+                                                         "modelId":  "qwen2.5:1.5b",
+                                                         "displayName":  "chat:qwen2.5:1.5b",
+                                                         "enabled":  true,
+                                                         "contextLimit":  4096,
+                                                         "outputLimit":  1024,
+                                                         "temperature":  0.1,
+                                                         "firstTokenTimeoutMs":  30000,
+                                                         "totalTimeoutMs":  180000,
+                                                         "maxAttempts":  1,
+                                                         "memoryClass":  "small",
+                                                         "capabilities":  {
+                                                                              "coding":  "unknown",
+                                                                              "planning":  "unknown",
+                                                                              "reviewing":  "unknown",
+                                                                              "chat":  "supported",
+                                                                              "localOnly":  true,
+                                                                              "estimatedMemoryMb":  1841,
+                                                                              "source":  "provider_metadata"
+                                                                          },
+                                                         "resourceState":  "model_recommended",
+                                                         "lastHealthState":  "unknown",
+                                                         "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                                     },
+                                                     {
+                                                         "roleId":  "planner",
+                                                         "providerId":  "ollama",
+                                                         "endpointUrl":  "http://127.0.0.1:11434",
+                                                         "modelId":  "qwen2.5:1.5b",
+                                                         "displayName":  "planner:qwen2.5:1.5b",
+                                                         "enabled":  true,
+                                                         "contextLimit":  4096,
+                                                         "outputLimit":  1024,
+                                                         "temperature":  0.1,
+                                                         "firstTokenTimeoutMs":  30000,
+                                                         "totalTimeoutMs":  180000,
+                                                         "maxAttempts":  1,
+                                                         "memoryClass":  "small",
+                                                         "capabilities":  {
+                                                                              "coding":  "unknown",
+                                                                              "planning":  "unknown",
+                                                                              "reviewing":  "unknown",
+                                                                              "chat":  "supported",
+                                                                              "localOnly":  true,
+                                                                              "estimatedMemoryMb":  1841,
+                                                                              "source":  "provider_metadata"
+                                                                          },
+                                                         "resourceState":  "model_recommended",
+                                                         "lastHealthState":  "unknown",
+                                                         "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                                     },
+                                                     {
+                                                         "roleId":  "coder",
+                                                         "providerId":  "ollama",
+                                                         "endpointUrl":  "http://127.0.0.1:11434",
+                                                         "modelId":  "qwen2.5:1.5b",
+                                                         "displayName":  "coder:qwen2.5:1.5b",
+                                                         "enabled":  true,
+                                                         "contextLimit":  4096,
+                                                         "outputLimit":  1024,
+                                                         "temperature":  0.1,
+                                                         "firstTokenTimeoutMs":  30000,
+                                                         "totalTimeoutMs":  180000,
+                                                         "maxAttempts":  1,
+                                                         "memoryClass":  "small",
+                                                         "capabilities":  {
+                                                                              "coding":  "unknown",
+                                                                              "planning":  "unknown",
+                                                                              "reviewing":  "unknown",
+                                                                              "chat":  "supported",
+                                                                              "localOnly":  true,
+                                                                              "estimatedMemoryMb":  1841,
+                                                                              "source":  "provider_metadata"
+                                                                          },
+                                                         "resourceState":  "model_recommended",
+                                                         "lastHealthState":  "unknown",
+                                                         "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                                     },
+                                                     {
+                                                         "roleId":  "reviewer",
+                                                         "providerId":  "ollama",
+                                                         "endpointUrl":  "http://127.0.0.1:11434",
+                                                         "modelId":  "qwen2.5:1.5b",
+                                                         "displayName":  "reviewer:qwen2.5:1.5b",
+                                                         "enabled":  true,
+                                                         "contextLimit":  4096,
+                                                         "outputLimit":  1024,
+                                                         "temperature":  0.1,
+                                                         "firstTokenTimeoutMs":  30000,
+                                                         "totalTimeoutMs":  180000,
+                                                         "maxAttempts":  1,
+                                                         "memoryClass":  "small",
+                                                         "capabilities":  {
+                                                                              "coding":  "unknown",
+                                                                              "planning":  "unknown",
+                                                                              "reviewing":  "unknown",
+                                                                              "chat":  "supported",
+                                                                              "localOnly":  true,
+                                                                              "estimatedMemoryMb":  1841,
+                                                                              "source":  "provider_metadata"
+                                                                          },
+                                                         "resourceState":  "model_recommended",
+                                                         "lastHealthState":  "unknown",
+                                                         "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                                     }
+                                                 ],
+                                "requirements":  [
+                                                     {
+                                                         "id":  "req_6fa44ff",
+                                                         "text":  "Wave 4A H",
+                                                         "mandatory":  true,
+                                                         "source":  "user_prompt",
+                                                         "coveredByTaskIds":  [
+                                                                                  "leaf_22edcfa2",
+                                                                                  "leaf_a9b8621a",
+                                                                                  "leaf_fc8ee542"
+                                                                              ],
+                                                         "status":  "implemented"
+                                                     },
+                                                     {
+                                                         "id":  "req_18c87935",
+                                                         "text":  "packaged Benchmark A: create index.html with an inventory demo heading",
+                                                         "mandatory":  true,
+                                                         "source":  "derived",
+                                                         "coveredByTaskIds":  [
+                                                                                  "leaf_e55671a6"
+                                                                              ],
+                                                         "status":  "implemented"
+                                                     },
+                                                     {
+                                                         "id":  "req_96205523",
+                                                         "text":  "create package.json with a test script",
+                                                         "mandatory":  true,
+                                                         "source":  "derived",
+                                                         "coveredByTaskIds":  [
+                                                                                  "leaf_8c8a2b54"
+                                                                              ],
+                                                         "status":  "implemented"
+                                                     },
+                                                     {
+                                                         "id":  "req_ab3223a4",
+                                                         "text":  "run npm test for validation.",
+                                                         "mandatory":  true,
+                                                         "source":  "derived",
+                                                         "coveredByTaskIds":  [
+                                                                                  "leaf_1b364f23",
+                                                                                  "leaf_16a67e09"
+                                                                              ],
+                                                         "status":  "implemented"
+                                                     }
+                                                 ],
+                                "taskGraph":  [
+                                                  {
+                                                      "id":  "goal_4ec54c97",
+                                                      "type":  "goal",
+                                                      "title":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin",
+                                                      "description":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+                                                      "status":  "queued",
+                                                      "roleId":  "planner",
+                                                      "requirementIds":  [
+                                                                             "req_6fa44ff",
+                                                                             "req_18c87935",
+                                                                             "req_96205523",
+                                                                             "req_ab3223a4"
+                                                                         ],
+                                                      "dependsOn":  [
+
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  1,
+                                                      "depth":  0,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "phase_7500e9f3",
+                                                      "parentId":  "goal_4ec54c97",
+                                                      "type":  "phase",
+                                                      "title":  "Safe implementation phase",
+                                                      "description":  "Execute approved work as sequential, checkpointed leaves.",
+                                                      "status":  "queued",
+                                                      "roleId":  "planner",
+                                                      "requirementIds":  [
+                                                                             "req_6fa44ff",
+                                                                             "req_18c87935",
+                                                                             "req_96205523",
+                                                                             "req_ab3223a4"
+                                                                         ],
+                                                      "dependsOn":  [
+
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  1,
+                                                      "depth":  1,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_22edcfa2",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Extract requirements",
+                                                      "description":  "Extract requirements",
+                                                      "status":  "running",
+                                                      "roleId":  "planner",
+                                                      "requirementIds":  [
+                                                                             "req_6fa44ff"
+                                                                         ],
+                                                      "dependsOn":  [
+
+                                                                    ],
+                                                      "attempt":  1,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:24.308Z",
+                                                      "startedAt":  "2026-07-04T19:58:24.308Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_a9b8621a",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Plan safe implementation",
+                                                      "description":  "Plan safe implementation",
+                                                      "status":  "queued",
+                                                      "roleId":  "planner",
+                                                      "requirementIds":  [
+                                                                             "req_6fa44ff"
+                                                                         ],
+                                                      "dependsOn":  [
+                                                                        "leaf_22edcfa2"
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_fc8ee542",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Implement: Wave 4A H",
+                                                      "description":  "Implement: Wave 4A H",
+                                                      "status":  "queued",
+                                                      "roleId":  "coder",
+                                                      "requirementIds":  [
+                                                                             "req_6fa44ff"
+                                                                         ],
+                                                      "dependsOn":  [
+                                                                        "leaf_a9b8621a"
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_e55671a6",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Implement: packaged Benchmark A: create index.html with an inventory demo heading",
+                                                      "description":  "Implement: packaged Benchmark A: create index.html with an inventory demo heading",
+                                                      "status":  "queued",
+                                                      "roleId":  "coder",
+                                                      "requirementIds":  [
+                                                                             "req_18c87935"
+                                                                         ],
+                                                      "dependsOn":  [
+                                                                        "leaf_fc8ee542"
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_8c8a2b54",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Implement: create package.json with a test script",
+                                                      "description":  "Implement: create package.json with a test script",
+                                                      "status":  "queued",
+                                                      "roleId":  "coder",
+                                                      "requirementIds":  [
+                                                                             "req_96205523"
+                                                                         ],
+                                                      "dependsOn":  [
+                                                                        "leaf_e55671a6"
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_1b364f23",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Implement: run npm test for validation.",
+                                                      "description":  "Implement: run npm test for validation.",
+                                                      "status":  "queued",
+                                                      "roleId":  "coder",
+                                                      "requirementIds":  [
+                                                                             "req_ab3223a4"
+                                                                         ],
+                                                      "dependsOn":  [
+                                                                        "leaf_8c8a2b54"
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  },
+                                                  {
+                                                      "id":  "leaf_16a67e09",
+                                                      "parentId":  "phase_7500e9f3",
+                                                      "type":  "leaf",
+                                                      "title":  "Validate and review final state",
+                                                      "description":  "Validate and review final state",
+                                                      "status":  "queued",
+                                                      "roleId":  "reviewer",
+                                                      "requirementIds":  [
+                                                                             "req_ab3223a4"
+                                                                         ],
+                                                      "dependsOn":  [
+                                                                        "leaf_1b364f23"
+                                                                    ],
+                                                      "attempt":  0,
+                                                      "maxAttempts":  2,
+                                                      "depth":  2,
+                                                      "createdAt":  "2026-07-04T19:58:06.602Z",
+                                                      "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                                  }
+                                              ],
+                                "approvalGrant":  {
+                                                      "id":  "grant_run_mr6sbapc_mr6sbmu2",
+                                                      "projectRoot":  "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke",
+                                                      "accessProfileId":  "approve_for_me",
+                                                      "permittedOperations":  [
+                                                                                  "write_file",
+                                                                                  "run_command",
+                                                                                  "read_file"
+                                                                              ],
+                                                      "allowedPaths":  [
+                                                                           "index.html",
+                                                                           "src",
+                                                                           "tests",
+                                                                           "public",
+                                                                           "README.md",
+                                                                           "package.json"
+                                                                       ],
+                                                      "deniedPaths":  [
+                                                                          "src-tauri/target",
+                                                                          "node_modules",
+                                                                          "dist",
+                                                                          ".git"
+                                                                      ],
+                                                      "allowedCommands":  [
+                                                                              "npm test",
+                                                                              "npm run build",
+                                                                              "npm run check",
+                                                                              "node "
+                                                                          ],
+                                                      "maxFilesChanged":  10,
+                                                      "maxTaskCount":  20,
+                                                      "maxAttemptsPerLeaf":  2,
+                                                      "approvedAt":  "2026-07-04T19:58:22.298Z",
+                                                      "approvedBy":  "user",
+                                                      "evidence":  "User approved Autonomous Task scope from the Command Center."
+                                                  },
+                                "checkpoints":  [
+                                                    {
+                                                        "type":  "scope_approved",
+                                                        "createdAt":  "2026-07-04T19:58:22.298Z",
+                                                        "summary":  "User approved autonomous scope and side-effect policy.",
+                                                        "evidenceIds":  [
+                                                                            "grant_run_mr6sbapc_mr6sbmu2"
+                                                                        ],
+                                                        "id":  "checkpoint_5c007917",
+                                                        "runId":  "run_mr6sbapc",
+                                                        "graphVersion":  2
+                                                    },
+                                                    {
+                                                        "type":  "task_claimed",
+                                                        "taskId":  "leaf_22edcfa2",
+                                                        "createdAt":  "2026-07-04T19:58:24.308Z",
+                                                        "summary":  "Claimed Extract requirements for planner.",
+                                                        "evidenceIds":  [
+                                                                            "call_19884786"
+                                                                        ],
+                                                        "id":  "checkpoint_1ab9283b",
+                                                        "runId":  "run_mr6sbapc",
+                                                        "graphVersion":  3
+                                                    }
+                                                ],
+                                "modelCallLedger":  [
+                                                        {
+                                                            "id":  "call_19884786",
+                                                            "roleId":  "planner",
+                                                            "modelId":  "qwen2.5:1.5b",
+                                                            "providerId":  "ollama",
+                                                            "endpointUrl":  "http://127.0.0.1:11434",
+                                                            "status":  "scheduled",
+                                                            "taskId":  "leaf_22edcfa2",
+                                                            "startedAt":  "2026-07-04T19:58:24.308Z",
+                                                            "promptTokenEstimate":  1000,
+                                                            "outputTokenBudget":  1000
+                                                        }
+                                                    ],
+                                "readyQueue":  [
+
+                                               ],
+                                "graphVersion":  3,
+                                "activeModelJobCount":  1,
+                                "maxGraphDepth":  4,
+                                "maxLeafTasks":  20,
+                                "maxPlanRevisions":  2,
+                                "planRevisionCount":  0,
+                                "createdAt":  "2026-07-04T19:58:06.602Z",
+                                "updatedAt":  "2026-07-04T19:58:24.308Z"
+                            },
+                "createdAt":  "2026-07-04T19:58:06.602Z",
+                "updatedAt":  "2026-07-04T19:58:24.308Z"
+            },
+    "toolResults":  [
+
+                    ],
+    "toolActions":  [
+
+                    ],
+    "payload":  {
+                    "kind":  "cluex.autonomousRun",
+                    "version":  1,
+                    "runId":  "run_mr6sbapc",
+                    "projectId":  "project_wave04a_h1_smoke",
+                    "goal":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+                    "status":  "running",
+                    "roleProfiles":  [
+                                         {
+                                             "roleId":  "chat",
+                                             "providerId":  "ollama",
+                                             "endpointUrl":  "http://127.0.0.1:11434",
+                                             "modelId":  "qwen2.5:1.5b",
+                                             "displayName":  "chat:qwen2.5:1.5b",
+                                             "enabled":  true,
+                                             "contextLimit":  4096,
+                                             "outputLimit":  1024,
+                                             "temperature":  0.1,
+                                             "firstTokenTimeoutMs":  30000,
+                                             "totalTimeoutMs":  180000,
+                                             "maxAttempts":  1,
+                                             "memoryClass":  "small",
+                                             "capabilities":  {
+                                                                  "coding":  "unknown",
+                                                                  "planning":  "unknown",
+                                                                  "reviewing":  "unknown",
+                                                                  "chat":  "supported",
+                                                                  "localOnly":  true,
+                                                                  "estimatedMemoryMb":  1841,
+                                                                  "source":  "provider_metadata"
+                                                              },
+                                             "resourceState":  "model_recommended",
+                                             "lastHealthState":  "unknown",
+                                             "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                         },
+                                         {
+                                             "roleId":  "planner",
+                                             "providerId":  "ollama",
+                                             "endpointUrl":  "http://127.0.0.1:11434",
+                                             "modelId":  "qwen2.5:1.5b",
+                                             "displayName":  "planner:qwen2.5:1.5b",
+                                             "enabled":  true,
+                                             "contextLimit":  4096,
+                                             "outputLimit":  1024,
+                                             "temperature":  0.1,
+                                             "firstTokenTimeoutMs":  30000,
+                                             "totalTimeoutMs":  180000,
+                                             "maxAttempts":  1,
+                                             "memoryClass":  "small",
+                                             "capabilities":  {
+                                                                  "coding":  "unknown",
+                                                                  "planning":  "unknown",
+                                                                  "reviewing":  "unknown",
+                                                                  "chat":  "supported",
+                                                                  "localOnly":  true,
+                                                                  "estimatedMemoryMb":  1841,
+                                                                  "source":  "provider_metadata"
+                                                              },
+                                             "resourceState":  "model_recommended",
+                                             "lastHealthState":  "unknown",
+                                             "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                         },
+                                         {
+                                             "roleId":  "coder",
+                                             "providerId":  "ollama",
+                                             "endpointUrl":  "http://127.0.0.1:11434",
+                                             "modelId":  "qwen2.5:1.5b",
+                                             "displayName":  "coder:qwen2.5:1.5b",
+                                             "enabled":  true,
+                                             "contextLimit":  4096,
+                                             "outputLimit":  1024,
+                                             "temperature":  0.1,
+                                             "firstTokenTimeoutMs":  30000,
+                                             "totalTimeoutMs":  180000,
+                                             "maxAttempts":  1,
+                                             "memoryClass":  "small",
+                                             "capabilities":  {
+                                                                  "coding":  "unknown",
+                                                                  "planning":  "unknown",
+                                                                  "reviewing":  "unknown",
+                                                                  "chat":  "supported",
+                                                                  "localOnly":  true,
+                                                                  "estimatedMemoryMb":  1841,
+                                                                  "source":  "provider_metadata"
+                                                              },
+                                             "resourceState":  "model_recommended",
+                                             "lastHealthState":  "unknown",
+                                             "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                         },
+                                         {
+                                             "roleId":  "reviewer",
+                                             "providerId":  "ollama",
+                                             "endpointUrl":  "http://127.0.0.1:11434",
+                                             "modelId":  "qwen2.5:1.5b",
+                                             "displayName":  "reviewer:qwen2.5:1.5b",
+                                             "enabled":  true,
+                                             "contextLimit":  4096,
+                                             "outputLimit":  1024,
+                                             "temperature":  0.1,
+                                             "firstTokenTimeoutMs":  30000,
+                                             "totalTimeoutMs":  180000,
+                                             "maxAttempts":  1,
+                                             "memoryClass":  "small",
+                                             "capabilities":  {
+                                                                  "coding":  "unknown",
+                                                                  "planning":  "unknown",
+                                                                  "reviewing":  "unknown",
+                                                                  "chat":  "supported",
+                                                                  "localOnly":  true,
+                                                                  "estimatedMemoryMb":  1841,
+                                                                  "source":  "provider_metadata"
+                                                              },
+                                             "resourceState":  "model_recommended",
+                                             "lastHealthState":  "unknown",
+                                             "updatedAt":  "2026-07-04T19:58:02.553Z"
+                                         }
+                                     ],
+                    "requirements":  [
+                                         {
+                                             "id":  "req_6fa44ff",
+                                             "text":  "Wave 4A H",
+                                             "mandatory":  true,
+                                             "source":  "user_prompt",
+                                             "coveredByTaskIds":  [
+                                                                      "leaf_22edcfa2",
+                                                                      "leaf_a9b8621a",
+                                                                      "leaf_fc8ee542"
+                                                                  ],
+                                             "status":  "implemented"
+                                         },
+                                         {
+                                             "id":  "req_18c87935",
+                                             "text":  "packaged Benchmark A: create index.html with an inventory demo heading",
+                                             "mandatory":  true,
+                                             "source":  "derived",
+                                             "coveredByTaskIds":  [
+                                                                      "leaf_e55671a6"
+                                                                  ],
+                                             "status":  "implemented"
+                                         },
+                                         {
+                                             "id":  "req_96205523",
+                                             "text":  "create package.json with a test script",
+                                             "mandatory":  true,
+                                             "source":  "derived",
+                                             "coveredByTaskIds":  [
+                                                                      "leaf_8c8a2b54"
+                                                                  ],
+                                             "status":  "implemented"
+                                         },
+                                         {
+                                             "id":  "req_ab3223a4",
+                                             "text":  "run npm test for validation.",
+                                             "mandatory":  true,
+                                             "source":  "derived",
+                                             "coveredByTaskIds":  [
+                                                                      "leaf_1b364f23",
+                                                                      "leaf_16a67e09"
+                                                                  ],
+                                             "status":  "implemented"
+                                         }
+                                     ],
+                    "taskGraph":  [
+                                      {
+                                          "id":  "goal_4ec54c97",
+                                          "type":  "goal",
+                                          "title":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin",
+                                          "description":  "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+                                          "status":  "queued",
+                                          "roleId":  "planner",
+                                          "requirementIds":  [
+                                                                 "req_6fa44ff",
+                                                                 "req_18c87935",
+                                                                 "req_96205523",
+                                                                 "req_ab3223a4"
+                                                             ],
+                                          "dependsOn":  [
+
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  1,
+                                          "depth":  0,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "phase_7500e9f3",
+                                          "parentId":  "goal_4ec54c97",
+                                          "type":  "phase",
+                                          "title":  "Safe implementation phase",
+                                          "description":  "Execute approved work as sequential, checkpointed leaves.",
+                                          "status":  "queued",
+                                          "roleId":  "planner",
+                                          "requirementIds":  [
+                                                                 "req_6fa44ff",
+                                                                 "req_18c87935",
+                                                                 "req_96205523",
+                                                                 "req_ab3223a4"
+                                                             ],
+                                          "dependsOn":  [
+
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  1,
+                                          "depth":  1,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "leaf_22edcfa2",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Extract requirements",
+                                          "description":  "Extract requirements",
+                                          "status":  "running",
+                                          "roleId":  "planner",
+                                          "requirementIds":  [
+                                                                 "req_6fa44ff"
+                                                             ],
+                                          "dependsOn":  [
+
+                                                        ],
+                                          "attempt":  1,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:24.308Z",
+                                          "startedAt":  "2026-07-04T19:58:24.308Z"
+                                      },
+                                      {
+                                          "id":  "leaf_a9b8621a",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Plan safe implementation",
+                                          "description":  "Plan safe implementation",
+                                          "status":  "queued",
+                                          "roleId":  "planner",
+                                          "requirementIds":  [
+                                                                 "req_6fa44ff"
+                                                             ],
+                                          "dependsOn":  [
+                                                            "leaf_22edcfa2"
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "leaf_fc8ee542",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Implement: Wave 4A H",
+                                          "description":  "Implement: Wave 4A H",
+                                          "status":  "queued",
+                                          "roleId":  "coder",
+                                          "requirementIds":  [
+                                                                 "req_6fa44ff"
+                                                             ],
+                                          "dependsOn":  [
+                                                            "leaf_a9b8621a"
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "leaf_e55671a6",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Implement: packaged Benchmark A: create index.html with an inventory demo heading",
+                                          "description":  "Implement: packaged Benchmark A: create index.html with an inventory demo heading",
+                                          "status":  "queued",
+                                          "roleId":  "coder",
+                                          "requirementIds":  [
+                                                                 "req_18c87935"
+                                                             ],
+                                          "dependsOn":  [
+                                                            "leaf_fc8ee542"
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "leaf_8c8a2b54",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Implement: create package.json with a test script",
+                                          "description":  "Implement: create package.json with a test script",
+                                          "status":  "queued",
+                                          "roleId":  "coder",
+                                          "requirementIds":  [
+                                                                 "req_96205523"
+                                                             ],
+                                          "dependsOn":  [
+                                                            "leaf_e55671a6"
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "leaf_1b364f23",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Implement: run npm test for validation.",
+                                          "description":  "Implement: run npm test for validation.",
+                                          "status":  "queued",
+                                          "roleId":  "coder",
+                                          "requirementIds":  [
+                                                                 "req_ab3223a4"
+                                                             ],
+                                          "dependsOn":  [
+                                                            "leaf_8c8a2b54"
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      },
+                                      {
+                                          "id":  "leaf_16a67e09",
+                                          "parentId":  "phase_7500e9f3",
+                                          "type":  "leaf",
+                                          "title":  "Validate and review final state",
+                                          "description":  "Validate and review final state",
+                                          "status":  "queued",
+                                          "roleId":  "reviewer",
+                                          "requirementIds":  [
+                                                                 "req_ab3223a4"
+                                                             ],
+                                          "dependsOn":  [
+                                                            "leaf_1b364f23"
+                                                        ],
+                                          "attempt":  0,
+                                          "maxAttempts":  2,
+                                          "depth":  2,
+                                          "createdAt":  "2026-07-04T19:58:06.602Z",
+                                          "updatedAt":  "2026-07-04T19:58:22.298Z"
+                                      }
+                                  ],
+                    "approvalGrant":  {
+                                          "id":  "grant_run_mr6sbapc_mr6sbmu2",
+                                          "projectRoot":  "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke",
+                                          "accessProfileId":  "approve_for_me",
+                                          "permittedOperations":  [
+                                                                      "write_file",
+                                                                      "run_command",
+                                                                      "read_file"
+                                                                  ],
+                                          "allowedPaths":  [
+                                                               "index.html",
+                                                               "src",
+                                                               "tests",
+                                                               "public",
+                                                               "README.md",
+                                                               "package.json"
+                                                           ],
+                                          "deniedPaths":  [
+                                                              "src-tauri/target",
+                                                              "node_modules",
+                                                              "dist",
+                                                              ".git"
+                                                          ],
+                                          "allowedCommands":  [
+                                                                  "npm test",
+                                                                  "npm run build",
+                                                                  "npm run check",
+                                                                  "node "
+                                                              ],
+                                          "maxFilesChanged":  10,
+                                          "maxTaskCount":  20,
+                                          "maxAttemptsPerLeaf":  2,
+                                          "approvedAt":  "2026-07-04T19:58:22.298Z",
+                                          "approvedBy":  "user",
+                                          "evidence":  "User approved Autonomous Task scope from the Command Center."
+                                      },
+                    "checkpoints":  [
+                                        {
+                                            "type":  "scope_approved",
+                                            "createdAt":  "2026-07-04T19:58:22.298Z",
+                                            "summary":  "User approved autonomous scope and side-effect policy.",
+                                            "evidenceIds":  [
+                                                                "grant_run_mr6sbapc_mr6sbmu2"
+                                                            ],
+                                            "id":  "checkpoint_5c007917",
+                                            "runId":  "run_mr6sbapc",
+                                            "graphVersion":  2
+                                        },
+                                        {
+                                            "type":  "task_claimed",
+                                            "taskId":  "leaf_22edcfa2",
+                                            "createdAt":  "2026-07-04T19:58:24.308Z",
+                                            "summary":  "Claimed Extract requirements for planner.",
+                                            "evidenceIds":  [
+                                                                "call_19884786"
+                                                            ],
+                                            "id":  "checkpoint_1ab9283b",
+                                            "runId":  "run_mr6sbapc",
+                                            "graphVersion":  3
+                                        }
+                                    ],
+                    "modelCallLedger":  [
+                                            {
+                                                "id":  "call_19884786",
+                                                "roleId":  "planner",
+                                                "modelId":  "qwen2.5:1.5b",
+                                                "providerId":  "ollama",
+                                                "endpointUrl":  "http://127.0.0.1:11434",
+                                                "status":  "scheduled",
+                                                "taskId":  "leaf_22edcfa2",
+                                                "startedAt":  "2026-07-04T19:58:24.308Z",
+                                                "promptTokenEstimate":  1000,
+                                                "outputTokenBudget":  1000
+                                            }
+                                        ],
+                    "readyQueue":  [
+
+                                   ],
+                    "graphVersion":  3,
+                    "activeModelJobCount":  1,
+                    "maxGraphDepth":  4,
+                    "maxLeafTasks":  20,
+                    "maxPlanRevisions":  2,
+                    "planRevisionCount":  0,
+                    "createdAt":  "2026-07-04T19:58:06.602Z",
+                    "updatedAt":  "2026-07-04T19:58:24.308Z"
+                }
+}

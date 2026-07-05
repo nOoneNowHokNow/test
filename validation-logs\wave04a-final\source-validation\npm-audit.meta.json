@@ -1,0 +1,5 @@
+{
+    "exitCode":  0,
+    "command":  "npm audit --audit-level=moderate",
+    "endedAt":  "2026-07-04T15:14:25.1352273Z"
+}

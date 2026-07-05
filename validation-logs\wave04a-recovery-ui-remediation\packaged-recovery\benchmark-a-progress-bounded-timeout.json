@@ -1,0 +1,406 @@
+{
+  "beforeSend": {
+    "run": {
+      "id": "run_mr7vy0q4",
+      "status": "cancelled",
+      "summary": "Recovered from startup with no replay.",
+      "payloadStatus": "cancelled",
+      "blocker": "Recovered from startup with no replay.",
+      "activeModelJobCount": 0,
+      "readyQueueLength": 0,
+      "leaves": [
+        {
+          "id": "leaf_5f93e998",
+          "status": "interrupted",
+          "title": "Extract requirements",
+          "blocker": "Interrupted before checkpoint."
+        },
+        {
+          "id": "leaf_b2aecca8",
+          "status": "cancelled",
+          "title": "Plan safe implementation"
+        },
+        {
+          "id": "leaf_c4ed396",
+          "status": "cancelled",
+          "title": "Implement: Wave 4A recovery packaged scenario: create a tiny HTML inventory demo"
+        },
+        {
+          "id": "leaf_90254ec2",
+          "status": "cancelled",
+          "title": "Implement: propose validation"
+        },
+        {
+          "id": "leaf_8fbe5909",
+          "status": "cancelled",
+          "title": "Implement: but do not claim execution."
+        },
+        {
+          "id": "leaf_9146020a",
+          "status": "cancelled",
+          "title": "Validate and review final state"
+        }
+      ],
+      "graphVersion": 6,
+      "toolActions": 0,
+      "toolResults": 0
+    },
+    "freeMb": 6074
+  },
+  "created": {
+    "id": "run_mr7w06jy",
+    "status": "waiting_for_approval",
+    "summary": "Autonomous task graph is waiting for explicit scope approval.",
+    "payloadStatus": "waiting_approval",
+    "activeModelJobCount": 0,
+    "readyQueueLength": 0,
+    "leaves": [
+      {
+        "id": "leaf_df91e21c",
+        "status": "waiting_approval",
+        "title": "Extract requirements"
+      },
+      {
+        "id": "leaf_193b297c",
+        "status": "waiting_approval",
+        "title": "Plan safe implementation"
+      },
+      {
+        "id": "leaf_cadd5542",
+        "status": "waiting_approval",
+        "title": "Implement: Benchmark A: create a tiny inventory demo in index.html"
+      },
+      {
+        "id": "leaf_1921f2d4",
+        "status": "waiting_approval",
+        "title": "Implement: create package.json with an npm test script"
+      },
+      {
+        "id": "leaf_2723774e",
+        "status": "waiting_approval",
+        "title": "Implement: include accessible controls"
+      },
+      {
+        "id": "leaf_8df112e8",
+        "status": "waiting_approval",
+        "title": "Implement: localStorage persistence in the generated demo only"
+      },
+      {
+        "id": "leaf_4f27f5e3",
+        "status": "waiting_approval",
+        "title": "Implement: search/filter behavior"
+      },
+      {
+        "id": "leaf_73396775",
+        "status": "waiting_approval",
+        "title": "Implement: CSV export"
+      },
+      {
+        "id": "leaf_4128f0a2",
+        "status": "waiting_approval",
+        "title": "Implement: README usage notes"
+      },
+      {
+        "id": "leaf_afcf5031",
+        "status": "waiting_approval",
+        "title": "Implement: run npm test for validation."
+      },
+      {
+        "id": "leaf_bc834206",
+        "status": "waiting_approval",
+        "title": "Validate and review final state"
+      }
+    ],
+    "graphVersion": 1,
+    "toolActions": 0,
+    "toolResults": 0
+  },
+  "afterApprove": {
+    "run": {
+      "id": "run_mr7w06jy",
+      "status": "queued",
+      "summary": "Autonomous run queued.",
+      "payloadStatus": "queued",
+      "activeModelJobCount": 0,
+      "readyQueueLength": 1,
+      "leaves": [
+        {
+          "id": "leaf_df91e21c",
+          "status": "ready",
+          "title": "Extract requirements"
+        },
+        {
+          "id": "leaf_193b297c",
+          "status": "queued",
+          "title": "Plan safe implementation"
+        },
+        {
+          "id": "leaf_cadd5542",
+          "status": "queued",
+          "title": "Implement: Benchmark A: create a tiny inventory demo in index.html"
+        },
+        {
+          "id": "leaf_1921f2d4",
+          "status": "queued",
+          "title": "Implement: create package.json with an npm test script"
+        },
+        {
+          "id": "leaf_2723774e",
+          "status": "queued",
+          "title": "Implement: include accessible controls"
+        },
+        {
+          "id": "leaf_8df112e8",
+          "status": "queued",
+          "title": "Implement: localStorage persistence in the generated demo only"
+        },
+        {
+          "id": "leaf_4f27f5e3",
+          "status": "queued",
+          "title": "Implement: search/filter behavior"
+        },
+        {
+          "id": "leaf_73396775",
+          "status": "queued",
+          "title": "Implement: CSV export"
+        },
+        {
+          "id": "leaf_4128f0a2",
+          "status": "queued",
+          "title": "Implement: README usage notes"
+        },
+        {
+          "id": "leaf_afcf5031",
+          "status": "queued",
+          "title": "Implement: run npm test for validation."
+        },
+        {
+          "id": "leaf_bc834206",
+          "status": "queued",
+          "title": "Validate and review final state"
+        }
+      ],
+      "graphVersion": 2,
+      "toolActions": 0,
+      "toolResults": 0
+    },
+    "freeMb": 6076
+  },
+  "final": {
+    "id": "run_mr7w06jy",
+    "status": "running",
+    "summary": "Autonomous run running.",
+    "payloadStatus": "running",
+    "activeModelJobCount": 0,
+    "readyQueueLength": 0,
+    "leaves": [
+      {
+        "id": "leaf_df91e21c",
+        "status": "queued",
+        "title": "Extract requirements",
+        "blocker": "One automatic repair attempt is queued from observed validation/reviewer evidence."
+      },
+      {
+        "id": "leaf_193b297c",
+        "status": "queued",
+        "title": "Plan safe implementation"
+      },
+      {
+        "id": "leaf_cadd5542",
+        "status": "queued",
+        "title": "Implement: Benchmark A: create a tiny inventory demo in index.html"
+      },
+      {
+        "id": "leaf_1921f2d4",
+        "status": "queued",
+        "title": "Implement: create package.json with an npm test script"
+      },
+      {
+        "id": "leaf_2723774e",
+        "status": "queued",
+        "title": "Implement: include accessible controls"
+      },
+      {
+        "id": "leaf_8df112e8",
+        "status": "queued",
+        "title": "Implement: localStorage persistence in the generated demo only"
+      },
+      {
+        "id": "leaf_4f27f5e3",
+        "status": "queued",
+        "title": "Implement: search/filter behavior"
+      },
+      {
+        "id": "leaf_73396775",
+        "status": "queued",
+        "title": "Implement: CSV export"
+      },
+      {
+        "id": "leaf_4128f0a2",
+        "status": "queued",
+        "title": "Implement: README usage notes"
+      },
+      {
+        "id": "leaf_afcf5031",
+        "status": "queued",
+        "title": "Implement: run npm test for validation."
+      },
+      {
+        "id": "leaf_bc834206",
+        "status": "queued",
+        "title": "Validate and review final state"
+      }
+    ],
+    "graphVersion": 4,
+    "toolActions": 5,
+    "toolResults": 0
+  },
+  "leafAttempts": [
+    {
+      "index": 0,
+      "before": {
+        "run": {
+          "id": "run_mr7w06jy",
+          "status": "queued",
+          "summary": "Autonomous run queued.",
+          "payloadStatus": "queued",
+          "activeModelJobCount": 0,
+          "readyQueueLength": 1,
+          "leaves": [
+            {
+              "id": "leaf_df91e21c",
+              "status": "ready",
+              "title": "Extract requirements"
+            },
+            {
+              "id": "leaf_193b297c",
+              "status": "queued",
+              "title": "Plan safe implementation"
+            },
+            {
+              "id": "leaf_cadd5542",
+              "status": "queued",
+              "title": "Implement: Benchmark A: create a tiny inventory demo in index.html"
+            },
+            {
+              "id": "leaf_1921f2d4",
+              "status": "queued",
+              "title": "Implement: create package.json with an npm test script"
+            },
+            {
+              "id": "leaf_2723774e",
+              "status": "queued",
+              "title": "Implement: include accessible controls"
+            },
+            {
+              "id": "leaf_8df112e8",
+              "status": "queued",
+              "title": "Implement: localStorage persistence in the generated demo only"
+            },
+            {
+              "id": "leaf_4f27f5e3",
+              "status": "queued",
+              "title": "Implement: search/filter behavior"
+            },
+            {
+              "id": "leaf_73396775",
+              "status": "queued",
+              "title": "Implement: CSV export"
+            },
+            {
+              "id": "leaf_4128f0a2",
+              "status": "queued",
+              "title": "Implement: README usage notes"
+            },
+            {
+              "id": "leaf_afcf5031",
+              "status": "queued",
+              "title": "Implement: run npm test for validation."
+            },
+            {
+              "id": "leaf_bc834206",
+              "status": "queued",
+              "title": "Validate and review final state"
+            }
+          ],
+          "graphVersion": 2,
+          "toolActions": 0,
+          "toolResults": 0
+        },
+        "freeMb": 6077
+      },
+      "after": {
+        "id": "run_mr7w06jy",
+        "status": "running",
+        "summary": "Autonomous run running.",
+        "payloadStatus": "running",
+        "activeModelJobCount": 0,
+        "readyQueueLength": 0,
+        "leaves": [
+          {
+            "id": "leaf_df91e21c",
+            "status": "queued",
+            "title": "Extract requirements",
+            "blocker": "One automatic repair attempt is queued from observed validation/reviewer evidence."
+          },
+          {
+            "id": "leaf_193b297c",
+            "status": "queued",
+            "title": "Plan safe implementation"
+          },
+          {
+            "id": "leaf_cadd5542",
+            "status": "queued",
+            "title": "Implement: Benchmark A: create a tiny inventory demo in index.html"
+          },
+          {
+            "id": "leaf_1921f2d4",
+            "status": "queued",
+            "title": "Implement: create package.json with an npm test script"
+          },
+          {
+            "id": "leaf_2723774e",
+            "status": "queued",
+            "title": "Implement: include accessible controls"
+          },
+          {
+            "id": "leaf_8df112e8",
+            "status": "queued",
+            "title": "Implement: localStorage persistence in the generated demo only"
+          },
+          {
+            "id": "leaf_4f27f5e3",
+            "status": "queued",
+            "title": "Implement: search/filter behavior"
+          },
+          {
+            "id": "leaf_73396775",
+            "status": "queued",
+            "title": "Implement: CSV export"
+          },
+          {
+            "id": "leaf_4128f0a2",
+            "status": "queued",
+            "title": "Implement: README usage notes"
+          },
+          {
+            "id": "leaf_afcf5031",
+            "status": "queued",
+            "title": "Implement: run npm test for validation."
+          },
+          {
+            "id": "leaf_bc834206",
+            "status": "queued",
+            "title": "Validate and review final state"
+          }
+        ],
+        "graphVersion": 4,
+        "toolActions": 5,
+        "toolResults": 0
+      },
+      "timedOut": true,
+      "freeMb": 6459
+    }
+  ],
+  "bodyText": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Recovery Remediation\ncoding\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nReviewer cannot pass because mandatory validation evidence is absent or failed. Resource snapshot: tauri-native, 6078 MB available.\nSQLite active\nProject\nWave 4A Recovery Remediation\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-recovery-remediation\nSelect project\nWave 4A Recovery Remediation\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nYou\n\nBenchmark A: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\n\nCluex\n\nReviewer cannot pass because mandatory validation evidence is absent or failed.\n\nCurrent task activity\n30s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nBenchmark A: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\nrunning\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/11 leaves\ngraph v4\n0 ready\n3 checkpoints\nphase: pending\n\nLast checkpoint: task_failed - Reviewer cannot pass because mandatory validation evidence is absent or failed.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nReviewer cannot pass because mandatory validation evidence is absent or failed. Resource snapshot: tauri-native, 6078 MB available.\nWaiting for approval\nAdvanced details"
+}

@@ -1,0 +1,28 @@
+{
+  "keys": [
+    "cluex.projectBrain.storageMode.v1",
+    "cluex.localModelSettings.v1",
+    "cluex.projectBrain.v1"
+  ],
+  "storageModeRaw": "{\"mode\":\"sqlite\",\"updatedAt\":\"2026-07-05T08:30:55.173Z\"}",
+  "selectedProjectIdRaw": null,
+  "brainSummary": {
+    "projects": [
+      {
+        "id": "project_wave04a_benchmark_a",
+        "name": "Wave 4A Benchmark A",
+        "status": "coding"
+      },
+      {
+        "id": "project_wave04a_medium",
+        "name": "Wave 4A Medium Task",
+        "status": "coding"
+      },
+      {
+        "id": "project_wave04a_survival",
+        "name": "Wave 4A Survival Shooter",
+        "status": "coding"
+      }
+    ]
+  }
+}

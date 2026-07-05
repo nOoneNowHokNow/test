@@ -1,0 +1,299 @@
+# Cluex Codex Execution Contract v1
+
+Status: Authoritative
+Applies to: All implementation tasks after Wave 1 Pass A R3
+Supersedes: Any older completion or PASS definitions that conflict with this document
+
+## 1. Purpose
+
+This document controls how Codex implements, validates, reports, and closes work in Cluex.
+
+The objective is to complete the smallest production-usable vertical slice with verifiable evidence, rather than creating broad horizontal groundwork that is not connected end to end.
+
+## 2. Vertical Slice Rule
+
+Every implementation task must close one production path:
+
+```text
+user or application entry
+→ production orchestrator
+→ policy and approval
+→ durable persistence
+→ native or external operation
+→ observed result persistence
+→ UI-visible outcome
+→ restart or recovery behavior
+→ executable validation
+```
+
+A task is not complete when it only adds:
+
+```text
+types
+schemas
+migrations
+helpers
+repository methods
+mock adapters
+test fixtures
+documentation
+```
+
+Those changes count only when they are used by the required production path in the same task.
+
+## 3. Horizontal Work
+
+Horizontal changes are allowed only when required by the active vertical slice.
+
+Every new abstraction must have:
+
+```text
+at least one production caller
+at least one executable test
+a clearly named owner
+no parallel production authority
+```
+
+Do not add future-facing framework code that is not required by the current acceptance criteria.
+
+## 4. Task Contract
+
+Every task must define before implementation:
+
+```text
+Objective
+Current Context
+Single Production Scenario
+Scope
+Allowed Changes
+Forbidden Changes
+Existing Behavior to Preserve
+Acceptance Criteria
+Required Execution Layer per Criterion
+Validation Commands
+Deliverables
+Mandatory Stop Conditions
+```
+
+Acceptance criteria are frozen when implementation begins.
+
+New criteria may be added only for:
+
+```text
+credible security defect
+credible data-loss condition
+unreachable production path
+material contradiction with durable state
+```
+
+Other improvements must be recorded as deferred recommendations.
+
+## 5. Definition of PASS
+
+Allowed statuses:
+
+```text
+PASS
+PASS WITH LIMITATIONS
+PARTIAL
+BLOCKED
+FAILED
+NOT VERIFIED
+```
+
+A criterion is PASS only when all are true:
+
+```text
+the production implementation exists
+the exact executable test exists
+the test exercises the required execution layer
+the test assertions prove the requirement
+the authoritative test command passes
+the evidence identifies the exact test file and test name
+```
+
+Source inspection alone cannot produce PASS when executable testing is practical.
+
+A unit or helper test cannot satisfy a requirement that explicitly requires:
+
+```text
+frontend orchestration
+repository integration
+native integration
+real filesystem behavior
+real process behavior
+restart recovery
+packaged application behavior
+```
+
+## 6. Evidence Levels
+
+```text
+unit
+frontend-orchestration
+repository-integration
+native-integration
+migration-integration
+filesystem-integration
+process-integration
+packaged-smoke
+```
+
+Each acceptance criterion must declare its minimum evidence level before implementation.
+
+Codex and the independent reviewer must use that same level.
+
+## 7. Machine-Readable Gate
+
+Each task must include:
+
+```text
+task-contract.json
+acceptance-matrix.json
+```
+
+Each acceptance entry must contain:
+
+```text
+caseId
+requirement
+minimumExecutionLayer
+testFile
+testName
+status
+notes
+```
+
+The repository must provide:
+
+```text
+node tools/check-task-gate.mjs task-contract.json acceptance-matrix.json
+```
+
+The checker must fail when:
+
+```text
+a required case is missing
+status is not PASS
+test file is missing
+test name is missing
+minimum execution layer is not met
+notes contradict PASS
+validation results are missing
+```
+
+Wording such as the following is incompatible with PASS:
+
+```text
+inspection only
+future target
+stronger proof remains
+not exercised end to end
+assumed covered
+indirectly covered
+```
+
+## 8. Production Authority
+
+Every domain must have one production authority.
+
+UI components may initiate work but must not own:
+
+```text
+durable state
+approval state
+execution claims
+terminal results
+recovery
+final aggregation
+```
+
+Compatibility code must be marked:
+
+```text
+test-only
+migration-only
+historical
+```
+
+Parallel production authorities are forbidden.
+
+## 9. Validation Process
+
+During implementation:
+
+```text
+run focused tests
+run affected build or type checks
+do not create a review ZIP
+do not create packaged evidence unless required by the task
+```
+
+At task closure:
+
+```text
+run the complete required validation set once
+update the acceptance matrix
+run the task-gate checker
+create one review package when required
+verify it from clean extraction
+```
+
+Do not add test counts from separate executions together.
+
+Report every run separately.
+
+## 10. Independent Review
+
+The independent reviewer must evaluate only:
+
+```text
+the frozen acceptance criteria
+the declared execution layers
+security defects
+data-loss defects
+production wiring
+evidence accuracy
+```
+
+The reviewer must not add quality improvements as new blockers.
+
+When a criterion fails, the reviewer must identify:
+
+```text
+caseId
+exact source path
+exact test path
+missing assertion or production connection
+minimum correction required
+```
+
+## 11. Stop Conditions
+
+Codex may stop before completion only when:
+
+```text
+an accepted security invariant must be weakened
+a destructive migration is unavoidable
+a credible unresolved data-loss condition exists
+the requested behavior creates arbitrary unsafe execution
+two materially different product behaviors require user selection
+```
+
+Implementation complexity, test failures, missing fixtures, or session length are not architecture blockers.
+
+## 12. Closure Rule
+
+A task is complete only when:
+
+```text
+the vertical production slice works end to end
+all frozen acceptance criteria are PASS
+the task-gate checker passes
+the required validation commands pass
+the report matches the actual evidence
+```
+
+After closure, stop.
+
+Do not begin the next task automatically.

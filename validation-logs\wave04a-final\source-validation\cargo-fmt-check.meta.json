@@ -1,0 +1,5 @@
+{
+    "exitCode":  0,
+    "command":  "cargo fmt --manifest-path src-tauri\\Cargo.toml --check",
+    "endedAt":  "2026-07-04T15:14:23.3393847Z"
+}

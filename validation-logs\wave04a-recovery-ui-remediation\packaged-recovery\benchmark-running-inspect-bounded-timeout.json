@@ -1,0 +1,82 @@
+{
+  "freeMb": 6421,
+  "id": "run_mr7w06jy",
+  "status": "running",
+  "payloadStatus": "running",
+  "activeModelJobCount": 0,
+  "leaves": [
+    {
+      "id": "leaf_df91e21c",
+      "title": "Extract requirements",
+      "status": "queued",
+      "blocker": "One automatic repair attempt is queued from observed validation/reviewer evidence."
+    },
+    {
+      "id": "leaf_193b297c",
+      "title": "Plan safe implementation",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_cadd5542",
+      "title": "Implement: Benchmark A: create a tiny inventory demo in index.html",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_1921f2d4",
+      "title": "Implement: create package.json with an npm test script",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_2723774e",
+      "title": "Implement: include accessible controls",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_8df112e8",
+      "title": "Implement: localStorage persistence in the generated demo only",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_4f27f5e3",
+      "title": "Implement: search/filter behavior",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_73396775",
+      "title": "Implement: CSV export",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_4128f0a2",
+      "title": "Implement: README usage notes",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_afcf5031",
+      "title": "Implement: run npm test for validation.",
+      "status": "queued"
+    },
+    {
+      "id": "leaf_bc834206",
+      "title": "Validate and review final state",
+      "status": "queued"
+    }
+  ],
+  "latestLedger": [
+    {
+      "completedAt": "2026-07-05T14:29:14.842Z",
+      "endpointUrl": "http://127.0.0.1:11434",
+      "id": "call_14a38170",
+      "modelId": "qwen2.5:1.5b",
+      "outputTokenBudget": 1000,
+      "promptTokenEstimate": 1000,
+      "providerId": "ollama",
+      "reason": "Reviewer cannot pass because mandatory validation evidence is absent or failed.",
+      "roleId": "planner",
+      "startedAt": "2026-07-05T14:29:14.842Z",
+      "status": "failed",
+      "taskId": "leaf_df91e21c"
+    }
+  ],
+  "updatedAt": "2026-07-05T14:29:14.842Z"
+}

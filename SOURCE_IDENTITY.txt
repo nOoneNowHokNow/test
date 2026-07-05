@@ -1,0 +1,2068 @@
+Generated: 2026-07-06T00:04:46.3313746+07:00
+
+=== Git commit ===
+fatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+HEAD
+
+=== Git status ===
+?? .gitattributes
+?? .gitignore
+?? AGENTS.md
+?? CODEX_CODING_CAPABILITY_ENTRY_GATE_REPORT.md
+?? CODEX_TASK_01_ACTION_RELIABILITY_REPORT.md
+?? CODEX_TASK_02_INTEGRATED_WORKFLOW_DURABLE_STATE_REPORT.md
+?? CODEX_WAVE_01_ARCHITECTURE_REVIEW_REMEDIATION_REPORT.md
+?? CODEX_WAVE_01_FINAL_CLOSURE_REPORT.md
+?? CODEX_WAVE_01_PASS_A_DEEP_REMEDIATION_A_CLOSURE_REPORT.md
+?? CODEX_WAVE_01_PASS_A_DEEP_REMEDIATION_A_R3_CLOSURE_REPORT.md
+?? CODEX_WAVE_01_PASS_A_DEEP_REMEDIATION_A_REPORT.md
+?? CODEX_WAVE_01_PASS_A_FINAL_CLOSURE_REPORT.md
+?? CODEX_WAVE_01_PASS_A_REMEDIATION_R2_REPORT.md
+?? CODEX_WAVE_01_PASS_A_REMEDIATION_R3_REPORT.md
+?? CODEX_WAVE_01_PASS_A_REPORT.md
+?? CODEX_WAVE_01_PROJECT_INTELLIGENCE_SAFE_EXECUTION_REPORT.md
+?? CODEX_WAVE_02_OLLAMA_RUNTIME_CLOSURE_REPORT.md
+?? CODEX_WAVE_03_H1_OPTIMIZATION_CLOSURE_REPORT.md
+?? CODEX_WAVE_04A_AGENT_CORE_CLOSURE_REPORT.md
+?? CODEX_WAVE_04A_FINAL_PACKAGED_SMOKE_MATRIX_REPORT.md
+?? CODEX_WAVE_04A_H1_MEMORY_CONSTRAINED_CLOSURE_REPORT.md
+?? Cluex-Codex-Execution-Contract-v1.txt
+?? Cluex-Project-Overview-v2.txt
+?? Cluex-Project-Overview-v3.txt
+?? Cluex-Roadmap-v2.txt
+?? Cluex-Roadmap-v3.txt
+?? HARDWARE_PROFILE_H1.md
+?? NEXT_CODEX_PROMPT.md
+?? PROJECT_OVERVIEW.md
+?? README.md
+?? ROADMAP.md
+?? cluex-wave01-evidence.zip.sha256.txt
+?? cluex-wave01-final-review-r1.zip.sha256.txt
+?? cluex-wave01-final-review-r2.zip.sha256.txt
+?? cluex-wave01-final-review.zip.sha256.txt
+?? cluex-wave01-pass-a-deep-remediation-a-review-r2.zip.sha256.txt
+?? cluex-wave01-pass-a-deep-remediation-a-review-r3.zip.sha256.txt
+?? cluex-wave01-pass-a-r4-deep-audit.md
+?? cluex-wave01-pass-a-review-r2.zip.sha256.txt
+?? cluex-wave01-pass-a-review-r3.zip.sha256.txt
+?? cluex-wave01-pass-a-review-r4.zip.sha256.txt
+?? cluex-wave01-pass-a-review.zip.sha256.txt
+?? coding-capability-entry-gate-acceptance-matrix.json
+?? coding-capability-entry-gate-acceptance-matrix.md
+?? coding-capability-entry-gate-task-contract.json
+?? control-pack-changed-files.txt
+?? control-pack-file-sha256.txt
+?? control-pack-negative-tests.json
+?? control-pack-negative-tests.txt
+?? control-pack-product-source-after.sha256
+?? control-pack-product-source-before.sha256
+?? control-pack-validation.json
+?? control-pack-validation.txt
+?? docs/
+?? git-diff-files.txt
+?? git-diff-stat.txt
+?? git-status-after.txt
+?? git-status-before.txt
+?? index.html
+?? package-lock.json
+?? package.json
+?? pass-a-acceptance-matrix.json
+?? pass-a-acceptance-matrix.md
+?? pass-a-clean-extraction-summary.txt
+?? pass-a-task-contract.json
+?? pass-a-validation-logs/
+?? prompts/
+?? public/
+?? source-file-manifest.txt
+?? source-file-sha256.txt
+?? src-tauri/
+?? src/
+?? task02-evidence/
+?? tasks/
+?? tools/
+?? tsconfig.json
+?? tsconfig.node.json
+?? validation-logs/
+?? validation-output.txt
+?? vite.config.ts
+?? wave01-architecture-map.md
+?? wave01-evidence-architecture-review/
+?? wave01-evidence/
+?? wave01-pass-a-deep-remediation-a-acceptance-matrix.json
+?? wave01-pass-a-deep-remediation-a-acceptance-matrix.md
+?? wave01-pass-a-deep-remediation-a-evidence.txt
+?? wave01-pass-a-deep-remediation-a-r3-acceptance-matrix.json
+?? wave01-pass-a-deep-remediation-a-r3-acceptance-matrix.md
+?? wave01-pass-a-deep-remediation-a-r3-task-contract.json
+?? wave01-pass-a-deep-remediation-a-task-contract.json
+?? wave01-pass-a-final-closure-acceptance-matrix.json
+?? wave01-pass-a-final-closure-acceptance-matrix.md
+?? wave01-pass-a-final-closure-task-contract.json
+?? wave01-pass-b-acceptance-matrix.json
+?? wave01-pass-b-acceptance-matrix.md
+?? wave01-pass-b-task-contract.json
+?? wave01-product-completion-map.md
+?? wave02-acceptance-matrix.json
+?? wave02-acceptance-matrix.md
+?? wave02-task-contract.json
+?? wave03-acceptance-matrix.json
+?? wave03-acceptance-matrix.md
+?? wave03-task-contract.json
+?? wave04a-acceptance-matrix.json
+?? wave04a-acceptance-matrix.md
+?? wave04a-task-contract.json
+
+=== Untracked files ===
+warning: could not open directory 'validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/Windows/INetCache/Content.IE5/': Permission denied
+.gitattributes
+.gitignore
+AGENTS.md
+CODEX_CODING_CAPABILITY_ENTRY_GATE_REPORT.md
+CODEX_TASK_01_ACTION_RELIABILITY_REPORT.md
+CODEX_TASK_02_INTEGRATED_WORKFLOW_DURABLE_STATE_REPORT.md
+CODEX_WAVE_01_ARCHITECTURE_REVIEW_REMEDIATION_REPORT.md
+CODEX_WAVE_01_FINAL_CLOSURE_REPORT.md
+CODEX_WAVE_01_PASS_A_DEEP_REMEDIATION_A_CLOSURE_REPORT.md
+CODEX_WAVE_01_PASS_A_DEEP_REMEDIATION_A_R3_CLOSURE_REPORT.md
+CODEX_WAVE_01_PASS_A_DEEP_REMEDIATION_A_REPORT.md
+CODEX_WAVE_01_PASS_A_FINAL_CLOSURE_REPORT.md
+CODEX_WAVE_01_PASS_A_REMEDIATION_R2_REPORT.md
+CODEX_WAVE_01_PASS_A_REMEDIATION_R3_REPORT.md
+CODEX_WAVE_01_PASS_A_REPORT.md
+CODEX_WAVE_01_PROJECT_INTELLIGENCE_SAFE_EXECUTION_REPORT.md
+CODEX_WAVE_02_OLLAMA_RUNTIME_CLOSURE_REPORT.md
+CODEX_WAVE_03_H1_OPTIMIZATION_CLOSURE_REPORT.md
+CODEX_WAVE_04A_AGENT_CORE_CLOSURE_REPORT.md
+CODEX_WAVE_04A_FINAL_PACKAGED_SMOKE_MATRIX_REPORT.md
+CODEX_WAVE_04A_H1_MEMORY_CONSTRAINED_CLOSURE_REPORT.md
+Cluex-Codex-Execution-Contract-v1.txt
+Cluex-Project-Overview-v2.txt
+Cluex-Project-Overview-v3.txt
+Cluex-Roadmap-v2.txt
+Cluex-Roadmap-v3.txt
+HARDWARE_PROFILE_H1.md
+NEXT_CODEX_PROMPT.md
+PROJECT_OVERVIEW.md
+README.md
+ROADMAP.md
+cluex-wave01-evidence.zip.sha256.txt
+cluex-wave01-final-review-r1.zip.sha256.txt
+cluex-wave01-final-review-r2.zip.sha256.txt
+cluex-wave01-final-review.zip.sha256.txt
+cluex-wave01-pass-a-deep-remediation-a-review-r2.zip.sha256.txt
+cluex-wave01-pass-a-deep-remediation-a-review-r3.zip.sha256.txt
+cluex-wave01-pass-a-r4-deep-audit.md
+cluex-wave01-pass-a-review-r2.zip.sha256.txt
+cluex-wave01-pass-a-review-r3.zip.sha256.txt
+cluex-wave01-pass-a-review-r4.zip.sha256.txt
+cluex-wave01-pass-a-review.zip.sha256.txt
+coding-capability-entry-gate-acceptance-matrix.json
+coding-capability-entry-gate-acceptance-matrix.md
+coding-capability-entry-gate-task-contract.json
+control-pack-changed-files.txt
+control-pack-file-sha256.txt
+control-pack-negative-tests.json
+control-pack-negative-tests.txt
+control-pack-product-source-after.sha256
+control-pack-product-source-before.sha256
+control-pack-validation.json
+control-pack-validation.txt
+docs/00-start-here.md
+docs/01-product-vision.md
+docs/02-prd.md
+docs/03-architecture.md
+docs/04-local-ai-strategy.md
+docs/05-ui-ux-spec.md
+docs/06-data-model.md
+docs/07-security-permissions.md
+docs/08-tooling-and-sandbox.md
+docs/09-testing-strategy.md
+docs/10-performance-low-spec.md
+docs/11-roadmap.md
+docs/12-risk-register.md
+docs/13-codex-operating-manual.md
+docs/14-native-desktop-status.md
+docs/15-command-cancellation-design.md
+docs/16-release-readiness.md
+docs/17-codex-roadmap-detailed-ui-updated.md
+docs/18-codex-control-plane.md
+docs/19-validation-evidence-policy.md
+docs/20-codex-execution-contract.md
+docs/control-document-register.json
+docs/internal-alpha-bug-log.md
+docs/internal-alpha-checklist.md
+docs/internal-alpha-known-limitations.md
+docs/internal-alpha-release-notes.md
+docs/internal-alpha-test-results.md
+docs/local-model-setup-alpha.md
+docs/product-plan-compliance-review.md
+git-diff-files.txt
+git-diff-stat.txt
+git-status-after.txt
+git-status-before.txt
+index.html
+package-lock.json
+package.json
+pass-a-acceptance-matrix.json
+pass-a-acceptance-matrix.md
+pass-a-clean-extraction-summary.txt
+pass-a-task-contract.json
+pass-a-validation-logs/r2-clean-extraction-validation-output.txt
+pass-a-validation-logs/r2-final-clean-extraction-validation-output.txt
+pass-a-validation-logs/r3-authoritative-clean-extraction-validation-output.txt
+pass-a-validation-logs/r3-clean-extraction-validation-output.txt
+pass-a-validation-logs/r3-final-clean-extraction-validation-output.txt
+pass-a-validation-logs/validation-summary.json
+pass-a-validation-logs/validation-summary.txt
+prompts/00-master-codex-prompt.md
+prompts/README.md
+prompts/archive/01-build-mode.md
+prompts/archive/02-fix-mode.md
+prompts/archive/03-review-mode.md
+prompts/archive/04-document-mode.md
+prompts/archive/05-local-ai-agent-prompts.md
+public/brand/cluex-logo-dark.jpg
+public/brand/cluex-logo-light.jpg
+source-file-manifest.txt
+source-file-sha256.txt
+src-tauri/Cargo.lock
+src-tauri/Cargo.toml
+src-tauri/build.rs
+src-tauri/capabilities/default.json
+src-tauri/gen/schemas/acl-manifests.json
+src-tauri/gen/schemas/capabilities.json
+src-tauri/gen/schemas/desktop-schema.json
+src-tauri/gen/schemas/windows-schema.json
+src-tauri/icons/icon.ico
+src-tauri/src/commands/files.rs
+src-tauri/src/commands/local_model.rs
+src-tauri/src/commands/mod.rs
+src-tauri/src/commands/project_brain.rs
+src-tauri/src/commands/project_commands.rs
+src-tauri/src/config.rs
+src-tauri/src/db/mod.rs
+src-tauri/src/db/project_brain.rs
+src-tauri/src/lib.rs
+src-tauri/src/main.rs
+src-tauri/src/process/mod.rs
+src-tauri/src/process/runner.rs
+src-tauri/src/security/command_guard.rs
+src-tauri/src/security/mod.rs
+src-tauri/src/security/path_guard.rs
+src-tauri/src/types.rs
+src-tauri/tauri.conf.json
+src/App.tsx
+src/agentLoop.test.ts
+src/agentLoop.ts
+src/agentLoopPrompt.ts
+src/agentRoles.ts
+src/agents/agentRunTypes.ts
+src/agents/agentSchemas.test.ts
+src/agents/agentSchemas.ts
+src/agents/agentStateMachine.ts
+src/agents/autonomousProductionController.test.ts
+src/agents/autonomousProductionController.ts
+src/agents/autonomousTaskController.test.ts
+src/agents/autonomousTaskController.ts
+src/agents/codingCapabilityEntryGate.test.ts
+src/agents/codingCapabilityGate.test.ts
+src/agents/codingCapabilityGate.ts
+src/agents/coreAgentLoop.test.ts
+src/agents/deterministicFileCreate.test.ts
+src/agents/htmlQualityGuard.test.ts
+src/agents/htmlQualityGuard.ts
+src/agents/intentClassifier.test.ts
+src/agents/intentClassifier.ts
+src/agents/modePipelines.ts
+src/agents/modelModeOrchestrator.test.ts
+src/agents/modelModeOrchestrator.ts
+src/agents/modelOrchestrator.test.ts
+src/agents/modelOrchestrator.ts
+src/agents/modelProfiles.ts
+src/agents/projectContextFiles.test.ts
+src/agents/projectContextFiles.ts
+src/agents/repoContextSelector.ts
+src/agents/roleArtifacts.ts
+src/agents/roleModelProfiles.test.ts
+src/agents/roleModelProfiles.ts
+src/agents/rolePrompts.ts
+src/agents/testAnalyzer.ts
+src/agents/validationLoop.ts
+src/app/AppShell.test.tsx
+src/app/AppShell.tsx
+src/app/navigation.ts
+src/app/visibleModes.test.ts
+src/app/visibleModes.ts
+src/automation.ts
+src/commandEntry.test.ts
+src/commandEntry.ts
+src/commandExecution.test.ts
+src/commandExecution.ts
+src/commandGuards.ts
+src/commandLifecycle.test.ts
+src/commandLifecycle.ts
+src/commandPresentation.test.ts
+src/commandPresentation.ts
+src/commandUiController.test.ts
+src/commandUiController.ts
+src/contentIdentity.test.ts
+src/contentIdentity.ts
+src/data.ts
+src/features/command/AgentRoutingPanel.tsx
+src/features/command/AutomationModePanel.tsx
+src/features/command/CommandCenter.tsx
+src/features/command/approvalLifecycle.test.ts
+src/features/command/approvalLifecycle.ts
+src/features/command/commandWorkflowOrchestration.test.ts
+src/features/command/currentRunPersistence.test.ts
+src/features/command/currentRunPersistence.ts
+src/features/command/executionSummary.test.ts
+src/features/command/executionSummary.ts
+src/features/command/fileChangeBaselineHydration.test.ts
+src/features/command/fileChangeBaselineHydration.ts
+src/features/command/task02TestHooks.test.ts
+src/features/command/task02TestHooks.ts
+src/features/command/validationEntry.test.ts
+src/features/command/validationEntry.ts
+src/features/command/validationPlanOrchestrator.test.ts
+src/features/command/validationPlanOrchestrator.ts
+src/features/command/workflowRunRecovery.test.ts
+src/features/command/workflowRunRecovery.ts
+src/features/files/FileCenterView.tsx
+src/features/history/HistoryPage.tsx
+src/features/output/OutputCenterView.tsx
+src/features/projects/ProjectsPage.tsx
+src/features/projects/TaskBoardPage.tsx
+src/features/projects/WorkspacePage.tsx
+src/features/research/ResearchDocumentsPage.tsx
+src/features/runner/CodeRunnerActivityPanel.tsx
+src/features/runner/ToolActionProposalPanel.tsx
+src/features/settings/AccessPolicyPanel.tsx
+src/features/settings/DefaultGuardrailsPanel.tsx
+src/features/settings/LocalModelEndpointPanel.tsx
+src/features/settings/ProjectBrainBackupsPanel.tsx
+src/features/settings/ProjectBrainStoragePanel.tsx
+src/features/settings/ReleaseReadinessPanel.tsx
+src/features/settings/SettingsPresetPanels.tsx
+src/features/settings/StorageModeGuardPanel.tsx
+src/features/settings/projectBrainStorageHelpers.test.ts
+src/features/settings/projectBrainStorageHelpers.ts
+src/features/task-workspace/AccessSelector.tsx
+src/features/task-workspace/AdvancedRunSettings.tsx
+src/features/task-workspace/AdvancedTaskDetails.tsx
+src/features/task-workspace/AutonomousTaskProgressPanel.tsx
+src/features/task-workspace/CompactRunSettings.test.tsx
+src/features/task-workspace/CompactRunSettings.tsx
+src/features/task-workspace/CurrentRunStatus.tsx
+src/features/task-workspace/ProjectContextBar.tsx
+src/features/task-workspace/TaskApprovalCard.tsx
+src/features/task-workspace/TaskComposer.tsx
+src/features/task-workspace/TaskComposerLayout.test.tsx
+src/features/task-workspace/TaskConversationView.test.tsx
+src/features/task-workspace/TaskConversationView.tsx
+src/features/task-workspace/TaskProgressTimeline.tsx
+src/features/task-workspace/TaskRunPanels.tsx
+src/features/task-workspace/TaskWorkspacePanels.tsx
+src/features/task-workspace/WorkflowModeSelector.tsx
+src/features/task-workspace/taskRunState.test.ts
+src/features/task-workspace/taskRunState.ts
+src/fileCenter.ts
+src/fileChanges.ts
+src/hardware/h1ModelProfile.test.ts
+src/hardware/h1ModelProfile.ts
+src/hardware/h1ResourceSampler.ts
+src/localAi.test.ts
+src/localAi.ts
+src/localAiDiagnostics.test.ts
+src/localAiDiagnostics.ts
+src/localAiProfiles.ts
+src/localAiProxy.test.ts
+src/localDocuments.ts
+src/main.tsx
+src/ollamaChatController.test.ts
+src/ollamaChatController.ts
+src/ollamaProvider.test.ts
+src/ollamaProvider.ts
+src/ollamaRuntimeProvider.test.ts
+src/ollamaRuntimeProvider.ts
+src/outputCenter.ts
+src/policyAudit.ts
+src/policyGuards.ts
+src/projectBrain.test.ts
+src/projectBrain.ts
+src/projectBrainStorageMode.ts
+src/projectIntelligence/commandContracts.ts
+src/projectIntelligence/contextSelection.ts
+src/projectIntelligence/index.ts
+src/projectIntelligence/path.ts
+src/projectIntelligence/projectIntelligence.test.ts
+src/projectIntelligence/rootResolution.ts
+src/projectIntelligence/safeRepoMap.ts
+src/projectIntelligence/templateRegistry.ts
+src/projectIntelligence/types.ts
+src/projectIntelligence/validationDiscovery.ts
+src/projectTemplates.test.ts
+src/projectTemplates.ts
+src/releaseReadiness.ts
+src/repo/ignoreRules.ts
+src/repo/onboardingSummary.ts
+src/repo/repoMap.ts
+src/repo/repoScanner.test.ts
+src/repo/repoScanner.ts
+src/startupProjectBrainController.test.ts
+src/startupProjectBrainController.ts
+src/storage/initialProjectBrain.test.ts
+src/storage/initialProjectBrain.ts
+src/storage/localStorageMigration.ts
+src/storage/projectBrainRepository.test.ts
+src/storage/projectBrainRepository.ts
+src/storage/projectBrainRetention.test.ts
+src/storage/projectBrainRetention.ts
+src/storage/projectBrainStorageTransition.test.ts
+src/storage/projectBrainStorageTransition.ts
+src/storage/projectBrainTypes.ts
+src/storage/startupRecoveryCoordinator.test.ts
+src/storage/startupRecoveryCoordinator.ts
+src/storage/storageMode.ts
+src/styles.css
+src/tauriBackend.ts
+src/toolPermissions.ts
+src/tools/accessPolicy.ts
+src/tools/commandPolicy.test.ts
+src/tools/commandPolicy.ts
+src/tools/diffPreview.ts
+src/tools/securityRiskClassifier.test.ts
+src/tools/securityRiskClassifier.ts
+src/tools/validationPolicy.test.ts
+src/tools/validationPolicy.ts
+src/tools/validationRuns.ts
+src/types.ts
+src/writeContentIdentity.test.ts
+src/writeContentIdentity.ts
+src/writeExecutionGuard.test.ts
+src/writeExecutionGuard.ts
+src/writeGuards.ts
+task02-evidence/W1-final-sqlite-after-fix.json
+task02-evidence/W1-final-sqlite-hash1450.json
+task02-evidence/W1-final-sqlite-raw-rerun.json
+task02-evidence/W1-final-sqlite-raw.json
+task02-evidence/W1-normal-chat/action-proposals.json
+task02-evidence/W1-normal-chat/after-restart-hash10F94.json
+task02-evidence/W1-normal-chat/after-restart.json
+task02-evidence/W1-normal-chat/audit-events.json
+task02-evidence/W1-normal-chat/before-restart-hash10F94.json
+task02-evidence/W1-normal-chat/before-restart.json
+task02-evidence/W1-normal-chat/durable-run.json
+task02-evidence/W1-normal-chat/executable-hash.txt
+task02-evidence/W1-normal-chat/expected-transitions.txt
+task02-evidence/W1-normal-chat/file-change-proposals.json
+task02-evidence/W1-normal-chat/filesystem-after.txt
+task02-evidence/W1-normal-chat/filesystem-before.txt
+task02-evidence/W1-normal-chat/final-state.json
+task02-evidence/W1-normal-chat/ids.json
+task02-evidence/W1-normal-chat/observed-transitions.txt
+task02-evidence/W1-normal-chat/raw-final-hash10F94.json
+task02-evidence/W1-normal-chat/raw-final-hash64C3.json
+task02-evidence/W1-normal-chat/raw-log.txt
+task02-evidence/W1-normal-chat/raw-result-final.json
+task02-evidence/W1-normal-chat/raw-result-latest.json
+task02-evidence/W1-normal-chat/raw-result-rerun.json
+task02-evidence/W1-normal-chat/raw-result.json
+task02-evidence/W1-normal-chat/run-w1-rerun.js
+task02-evidence/W1-normal-chat/run-w1.js
+task02-evidence/W1-normal-chat/runtime.txt
+task02-evidence/W1-normal-chat/setup.txt
+task02-evidence/W1-normal-chat/state.json
+task02-evidence/W1-normal-chat/storage-mode.txt
+task02-evidence/W1-normal-chat/tool-results.json
+task02-evidence/W1-normal-chat/validation-results.json
+task02-evidence/W1-seed-after-fix.json
+task02-evidence/W1-seed-final-hash1450.json
+task02-evidence/W2-existing-file-edit/action-proposals.json
+task02-evidence/W2-existing-file-edit/after-restart-final-hash10F94.json
+task02-evidence/W2-existing-file-edit/after-restart.json
+task02-evidence/W2-existing-file-edit/approve-and-capture.js
+task02-evidence/W2-existing-file-edit/audit-events.json
+task02-evidence/W2-existing-file-edit/before-restart.json
+task02-evidence/W2-existing-file-edit/durable-run.json
+task02-evidence/W2-existing-file-edit/executable-hash.txt
+task02-evidence/W2-existing-file-edit/expected-transitions.txt
+task02-evidence/W2-existing-file-edit/file-change-proposals.json
+task02-evidence/W2-existing-file-edit/filesystem-after.txt
+task02-evidence/W2-existing-file-edit/filesystem-before-hash10F94.json
+task02-evidence/W2-existing-file-edit/filesystem-before.txt
+task02-evidence/W2-existing-file-edit/final-state.json
+task02-evidence/W2-existing-file-edit/ids.json
+task02-evidence/W2-existing-file-edit/observed-transitions.txt
+task02-evidence/W2-existing-file-edit/raw-final-hash10F94.json
+task02-evidence/W2-existing-file-edit/raw-final-hash64C3.json
+task02-evidence/W2-existing-file-edit/raw-log.txt
+task02-evidence/W2-existing-file-edit/raw-result-after-approve.json
+task02-evidence/W2-existing-file-edit/raw-result-fake.json
+task02-evidence/W2-existing-file-edit/raw-result-final.json
+task02-evidence/W2-existing-file-edit/raw-result-latest.json
+task02-evidence/W2-existing-file-edit/raw-result.json
+task02-evidence/W2-existing-file-edit/run-w2-fake.js
+task02-evidence/W2-existing-file-edit/run-w2.js
+task02-evidence/W2-existing-file-edit/runtime.txt
+task02-evidence/W2-existing-file-edit/setup.txt
+task02-evidence/W2-existing-file-edit/storage-mode.txt
+task02-evidence/W2-existing-file-edit/tool-results.json
+task02-evidence/W2-existing-file-edit/validation-results.json
+task02-evidence/W2-filesystem-after-hash1450.txt
+task02-evidence/W2-final-sqlite-hash1450.json
+task02-evidence/W3-three-action-ask/action-proposals.json
+task02-evidence/W3-three-action-ask/after-restart-final-hash10F94.json
+task02-evidence/W3-three-action-ask/after-restart.json
+task02-evidence/W3-three-action-ask/audit-events.json
+task02-evidence/W3-three-action-ask/before-restart.json
+task02-evidence/W3-three-action-ask/durable-run.json
+task02-evidence/W3-three-action-ask/executable-hash.txt
+task02-evidence/W3-three-action-ask/expected-transitions.txt
+task02-evidence/W3-three-action-ask/file-change-proposals.json
+task02-evidence/W3-three-action-ask/filesystem-after-hash10F94.json
+task02-evidence/W3-three-action-ask/filesystem-after.txt
+task02-evidence/W3-three-action-ask/filesystem-before.txt
+task02-evidence/W3-three-action-ask/final-state.json
+task02-evidence/W3-three-action-ask/ids.json
+task02-evidence/W3-three-action-ask/observed-transitions.txt
+task02-evidence/W3-three-action-ask/raw-final-hash10F94.json
+task02-evidence/W3-three-action-ask/raw-final-hash1450-approve-profile.json
+task02-evidence/W3-three-action-ask/raw-final-hash1450-rerun.json
+task02-evidence/W3-three-action-ask/raw-final-hash1450.json
+task02-evidence/W3-three-action-ask/raw-final-hash64C3.json
+task02-evidence/W3-three-action-ask/raw-final-hashFF6D.json
+task02-evidence/W3-three-action-ask/raw-log-final-hash10F94.txt
+task02-evidence/W3-three-action-ask/raw-log.txt
+task02-evidence/W3-three-action-ask/raw-result-final.json
+task02-evidence/W3-three-action-ask/raw-result.json
+task02-evidence/W3-three-action-ask/run-w3.js
+task02-evidence/W3-three-action-ask/runtime.txt
+task02-evidence/W3-three-action-ask/setup.txt
+task02-evidence/W3-three-action-ask/state-after-timeout.json
+task02-evidence/W3-three-action-ask/storage-mode.txt
+task02-evidence/W3-three-action-ask/tool-results.json
+task02-evidence/W3-three-action-ask/validation-results.json
+task02-evidence/W4-full-safe-write/action-proposals.json
+task02-evidence/W4-full-safe-write/after-restart-final-hash10F94.json
+task02-evidence/W4-full-safe-write/after-restart-final-hash1450.json
+task02-evidence/W4-full-safe-write/after-restart.json
+task02-evidence/W4-full-safe-write/audit-events.json
+task02-evidence/W4-full-safe-write/before-restart-final-hash1450.json
+task02-evidence/W4-full-safe-write/before-restart.json
+task02-evidence/W4-full-safe-write/durable-run.json
+task02-evidence/W4-full-safe-write/executable-hash.txt
+task02-evidence/W4-full-safe-write/expected-transitions.txt
+task02-evidence/W4-full-safe-write/file-change-proposals.json
+task02-evidence/W4-full-safe-write/filesystem-after-final-hash1450.json
+task02-evidence/W4-full-safe-write/filesystem-after-hash10F94.json
+task02-evidence/W4-full-safe-write/filesystem-after.txt
+task02-evidence/W4-full-safe-write/filesystem-before.txt
+task02-evidence/W4-full-safe-write/final-state.json
+task02-evidence/W4-full-safe-write/ids.json
+task02-evidence/W4-full-safe-write/observed-transitions.txt
+task02-evidence/W4-full-safe-write/raw-final-hash10F94.json
+task02-evidence/W4-full-safe-write/raw-final-hash1450.json
+task02-evidence/W4-full-safe-write/raw-final-hash64C3.json
+task02-evidence/W4-full-safe-write/raw-final-hashFF6D.json
+task02-evidence/W4-full-safe-write/raw-log-final-hash10F94.txt
+task02-evidence/W4-full-safe-write/raw-log.txt
+task02-evidence/W4-full-safe-write/raw-result.json
+task02-evidence/W4-full-safe-write/run-w4.js
+task02-evidence/W4-full-safe-write/runtime.txt
+task02-evidence/W4-full-safe-write/setup.txt
+task02-evidence/W4-full-safe-write/storage-mode.txt
+task02-evidence/W4-full-safe-write/tool-results.json
+task02-evidence/W4-full-safe-write/validation-results.json
+task02-evidence/W5-validation-failure/action-proposals.json
+task02-evidence/W5-validation-failure/after-restart-final-hash10F94.json
+task02-evidence/W5-validation-failure/after-restart-final-hashFF6D.json
+task02-evidence/W5-validation-failure/after-restart.json
+task02-evidence/W5-validation-failure/audit-events.json
+task02-evidence/W5-validation-failure/before-restart-final-hashFF6D.json
+task02-evidence/W5-validation-failure/before-restart.json
+task02-evidence/W5-validation-failure/durable-run.json
+task02-evidence/W5-validation-failure/executable-hash.txt
+task02-evidence/W5-validation-failure/expected-transitions.txt
+task02-evidence/W5-validation-failure/file-change-proposals.json
+task02-evidence/W5-validation-failure/filesystem-after-code.txt
+task02-evidence/W5-validation-failure/filesystem-after-final-hashFF6D.json
+task02-evidence/W5-validation-failure/filesystem-after-final.json
+task02-evidence/W5-validation-failure/filesystem-after-hash10F94.json
+task02-evidence/W5-validation-failure/filesystem-after.txt
+task02-evidence/W5-validation-failure/filesystem-before.txt
+task02-evidence/W5-validation-failure/final-state.json
+task02-evidence/W5-validation-failure/ids.json
+task02-evidence/W5-validation-failure/observed-transitions.txt
+task02-evidence/W5-validation-failure/raw-final-hash10F94.json
+task02-evidence/W5-validation-failure/raw-final-hash1450.json
+task02-evidence/W5-validation-failure/raw-final-hash64C3.json
+task02-evidence/W5-validation-failure/raw-final-hashFF6D.json
+task02-evidence/W5-validation-failure/raw-log-final-hash10F94.txt
+task02-evidence/W5-validation-failure/raw-log.txt
+task02-evidence/W5-validation-failure/raw-result-code.json
+task02-evidence/W5-validation-failure/raw-result-final.json
+task02-evidence/W5-validation-failure/raw-result-fixed.json
+task02-evidence/W5-validation-failure/raw-result.json
+task02-evidence/W5-validation-failure/run-w5-code.js
+task02-evidence/W5-validation-failure/run-w5.js
+task02-evidence/W5-validation-failure/runtime.txt
+task02-evidence/W5-validation-failure/seed-final.json
+task02-evidence/W5-validation-failure/seed-fixed.json
+task02-evidence/W5-validation-failure/setup.txt
+task02-evidence/W5-validation-failure/storage-mode.txt
+task02-evidence/W5-validation-failure/tool-results.json
+task02-evidence/W5-validation-failure/validation-results.json
+task02-evidence/W6-restart-success/action-proposals.json
+task02-evidence/W6-restart-success/after-restart-final-hash10F94.json
+task02-evidence/W6-restart-success/after-restart-final-hashFF6D.json
+task02-evidence/W6-restart-success/after-restart.json
+task02-evidence/W6-restart-success/audit-events.json
+task02-evidence/W6-restart-success/before-restart-final-hash10F94.json
+task02-evidence/W6-restart-success/before-restart-final-hashFF6D.json
+task02-evidence/W6-restart-success/before-restart.json
+task02-evidence/W6-restart-success/durable-run.json
+task02-evidence/W6-restart-success/executable-hash.txt
+task02-evidence/W6-restart-success/expected-transitions.txt
+task02-evidence/W6-restart-success/file-change-proposals.json
+task02-evidence/W6-restart-success/filesystem-after-restart-hash10F94.json
+task02-evidence/W6-restart-success/filesystem-after-restart-hashFF6D.json
+task02-evidence/W6-restart-success/filesystem-after.json
+task02-evidence/W6-restart-success/filesystem-after.txt
+task02-evidence/W6-restart-success/filesystem-before-restart-hash10F94.json
+task02-evidence/W6-restart-success/filesystem-before-restart-hashFF6D.json
+task02-evidence/W6-restart-success/filesystem-before.json
+task02-evidence/W6-restart-success/filesystem-before.txt
+task02-evidence/W6-restart-success/final-state.json
+task02-evidence/W6-restart-success/ids.json
+task02-evidence/W6-restart-success/localstorage-conflict-written-hash10F94.json
+task02-evidence/W6-restart-success/localstorage-conflict-written-hashFF6D.json
+task02-evidence/W6-restart-success/localstorage-conflict/after-restart.json
+task02-evidence/W6-restart-success/localstorage-conflict/localstorage-conflict-before.json
+task02-evidence/W6-restart-success/localstorage-conflict/localstorage-conflict-injected.json
+task02-evidence/W6-restart-success/localstorage-conflict/sqlite-before-restart.json
+task02-evidence/W6-restart-success/localstorage-conflict/ui-after-restart.txt
+task02-evidence/W6-restart-success/observed-transitions.txt
+task02-evidence/W6-restart-success/raw-final-hash10F94.json
+task02-evidence/W6-restart-success/raw-final-hash64C3.json
+task02-evidence/W6-restart-success/raw-final-hashFF6D.json
+task02-evidence/W6-restart-success/raw-log.txt
+task02-evidence/W6-restart-success/raw-result.json
+task02-evidence/W6-restart-success/run-w6.js
+task02-evidence/W6-restart-success/runtime.txt
+task02-evidence/W6-restart-success/seed.json
+task02-evidence/W6-restart-success/setup.txt
+task02-evidence/W6-restart-success/storage-mode.txt
+task02-evidence/W6-restart-success/tool-results.json
+task02-evidence/W6-restart-success/validation-results.json
+task02-evidence/W7-interruption-before-validation/action-proposals.json
+task02-evidence/W7-interruption-before-validation/after-restart-final-hash10F94.json
+task02-evidence/W7-interruption-before-validation/after-restart-final.json
+task02-evidence/W7-interruption-before-validation/after-restart.json
+task02-evidence/W7-interruption-before-validation/audit-events.json
+task02-evidence/W7-interruption-before-validation/before-kill-final.json
+task02-evidence/W7-interruption-before-validation/before-kill.json
+task02-evidence/W7-interruption-before-validation/before-restart.json
+task02-evidence/W7-interruption-before-validation/control-control1/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-control2/control-result.json
+task02-evidence/W7-interruption-before-validation/control-control2/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-frontend-flags-only/hook-during-result.json
+task02-evidence/W7-interruption-before-validation/control-frontend-flags-only/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-hook-fully-disabled/control-result.json
+task02-evidence/W7-interruption-before-validation/control-hook-fully-disabled/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-hook1/after-restart.json
+task02-evidence/W7-interruption-before-validation/control-hook1/hook-during-result.json
+task02-evidence/W7-interruption-before-validation/control-hook1/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-native-env-only/control-result.json
+task02-evidence/W7-interruption-before-validation/control-native-env-only/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-wrong-project-target/hook-during-result.json
+task02-evidence/W7-interruption-before-validation/control-wrong-project-target/seed-expression.js
+task02-evidence/W7-interruption-before-validation/control-wrong-run-target/hook-during-result.json
+task02-evidence/W7-interruption-before-validation/control-wrong-run-target/seed-expression.js
+task02-evidence/W7-interruption-before-validation/durable-run.json
+task02-evidence/W7-interruption-before-validation/executable-hash.txt
+task02-evidence/W7-interruption-before-validation/expected-transitions.txt
+task02-evidence/W7-interruption-before-validation/file-change-proposals.json
+task02-evidence/W7-interruption-before-validation/filesystem-after-restart-final.json
+task02-evidence/W7-interruption-before-validation/filesystem-after-restart-hash10F94.json
+task02-evidence/W7-interruption-before-validation/filesystem-after-restart.json
+task02-evidence/W7-interruption-before-validation/filesystem-after.txt
+task02-evidence/W7-interruption-before-validation/filesystem-before-final.json
+task02-evidence/W7-interruption-before-validation/filesystem-before-restart-hash10F94.json
+task02-evidence/W7-interruption-before-validation/filesystem-before.json
+task02-evidence/W7-interruption-before-validation/filesystem-before.txt
+task02-evidence/W7-interruption-before-validation/filesystem-side-effect-final.json
+task02-evidence/W7-interruption-before-validation/filesystem-side-effect.json
+task02-evidence/W7-interruption-before-validation/final-state.json
+task02-evidence/W7-interruption-before-validation/ids.json
+task02-evidence/W7-interruption-before-validation/negative-controls/frontend-flags-only/control-summary.json
+task02-evidence/W7-interruption-before-validation/negative-controls/frontend-flags-only/expected.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/frontend-flags-only/observed.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/frontend-flags-only/raw-control-result.json
+task02-evidence/W7-interruption-before-validation/negative-controls/hook-fully-disabled/control-summary.json
+task02-evidence/W7-interruption-before-validation/negative-controls/hook-fully-disabled/expected.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/hook-fully-disabled/observed.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/hook-fully-disabled/raw-control-result.json
+task02-evidence/W7-interruption-before-validation/negative-controls/native-env-only/control-summary.json
+task02-evidence/W7-interruption-before-validation/negative-controls/native-env-only/expected.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/native-env-only/observed.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/native-env-only/raw-control-result.json
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-project-target/control-summary.json
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-project-target/expected.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-project-target/observed.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-project-target/raw-control-result.json
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-run-target/control-summary.json
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-run-target/expected.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-run-target/observed.txt
+task02-evidence/W7-interruption-before-validation/negative-controls/wrong-run-target/raw-control-result.json
+task02-evidence/W7-interruption-before-validation/observed-transitions.txt
+task02-evidence/W7-interruption-before-validation/process-killed-at-final.txt
+task02-evidence/W7-interruption-before-validation/process-killed-at.txt
+task02-evidence/W7-interruption-before-validation/raw-final-hash10F94.json
+task02-evidence/W7-interruption-before-validation/raw-final-hash64C3.json
+task02-evidence/W7-interruption-before-validation/raw-log-final-hash10F94.txt
+task02-evidence/W7-interruption-before-validation/raw-log.txt
+task02-evidence/W7-interruption-before-validation/runtime.txt
+task02-evidence/W7-interruption-before-validation/seed-final.json
+task02-evidence/W7-interruption-before-validation/seed.json
+task02-evidence/W7-interruption-before-validation/setup.txt
+task02-evidence/W7-interruption-before-validation/start-result-final.json
+task02-evidence/W7-interruption-before-validation/start-result.json
+task02-evidence/W7-interruption-before-validation/start-w7.js
+task02-evidence/W7-interruption-before-validation/storage-mode.txt
+task02-evidence/W7-interruption-before-validation/tool-results.json
+task02-evidence/W7-interruption-before-validation/validation-results.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/action-proposals.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/audit-events.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/before-approval.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/durable-run.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/executable-hash.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/expected-transitions.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/external-zero-byte-created.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/file-change-proposals.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/filesystem-after.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/filesystem-before.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/final-state-recovered.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/final-state.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/ids.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/observed-transitions.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/raw-final-hash64C3.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/raw-log.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/runtime.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/setup-seed.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/setup.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/storage-mode.txt
+task02-evidence/W8-stale-approval/A-existing-empty-target/tool-results.json
+task02-evidence/W8-stale-approval/A-existing-empty-target/validation-results.json
+task02-evidence/W8-stale-approval/A-external-empty-created-final.json
+task02-evidence/W8-stale-approval/A-external-empty-created.json
+task02-evidence/W8-stale-approval/A-proposal-final.json
+task02-evidence/W8-stale-approval/A-proposal-rerun.json
+task02-evidence/W8-stale-approval/A-proposal.json
+task02-evidence/W8-stale-approval/A-result-final.json
+task02-evidence/W8-stale-approval/A-result-rerun.json
+task02-evidence/W8-stale-approval/A-result.json
+task02-evidence/W8-stale-approval/A-seed-final.json
+task02-evidence/W8-stale-approval/A-seed-rerun.json
+task02-evidence/W8-stale-approval/A-seed.json
+task02-evidence/W8-stale-approval/A-target-content-after-final.txt
+task02-evidence/W8-stale-approval/B-after-wait.json
+task02-evidence/W8-stale-approval/B-external-content-drift/action-proposals.json
+task02-evidence/W8-stale-approval/B-external-content-drift/after-wait.json
+task02-evidence/W8-stale-approval/B-external-content-drift/audit-events.json
+task02-evidence/W8-stale-approval/B-external-content-drift/before-approval.json
+task02-evidence/W8-stale-approval/B-external-content-drift/durable-run.json
+task02-evidence/W8-stale-approval/B-external-content-drift/executable-hash.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/expected-transitions.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/external-drift-written.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/file-change-proposals.json
+task02-evidence/W8-stale-approval/B-external-content-drift/filesystem-after.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/filesystem-before.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/final-state.json
+task02-evidence/W8-stale-approval/B-external-content-drift/ids.json
+task02-evidence/W8-stale-approval/B-external-content-drift/observed-transitions.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/raw-final-hash64C3.json
+task02-evidence/W8-stale-approval/B-external-content-drift/raw-log.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/runtime.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/setup-seed.json
+task02-evidence/W8-stale-approval/B-external-content-drift/setup.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/storage-mode.txt
+task02-evidence/W8-stale-approval/B-external-content-drift/tool-results.json
+task02-evidence/W8-stale-approval/B-external-content-drift/validation-results.json
+task02-evidence/W8-stale-approval/B-filesystem-before.json
+task02-evidence/W8-stale-approval/B-proposal.json
+task02-evidence/W8-stale-approval/B-result.json
+task02-evidence/W8-stale-approval/B-seed.json
+task02-evidence/W8-stale-approval/B-target-content-after-wait.txt
+task02-evidence/W8-stale-approval/B-target-content-after.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/action-proposals.json
+task02-evidence/W8-stale-approval/C-directory-at-target/audit-events.json
+task02-evidence/W8-stale-approval/C-directory-at-target/before-approval.json
+task02-evidence/W8-stale-approval/C-directory-at-target/durable-run.json
+task02-evidence/W8-stale-approval/C-directory-at-target/executable-hash.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/expected-transitions.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/external-directory-created.json
+task02-evidence/W8-stale-approval/C-directory-at-target/file-change-proposals.json
+task02-evidence/W8-stale-approval/C-directory-at-target/filesystem-after.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/filesystem-before.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/final-state.json
+task02-evidence/W8-stale-approval/C-directory-at-target/ids.json
+task02-evidence/W8-stale-approval/C-directory-at-target/observed-transitions.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/raw-final-hash64C3.json
+task02-evidence/W8-stale-approval/C-directory-at-target/raw-log.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/runtime.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/setup-seed.json
+task02-evidence/W8-stale-approval/C-directory-at-target/setup.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/storage-mode.txt
+task02-evidence/W8-stale-approval/C-directory-at-target/tool-results.json
+task02-evidence/W8-stale-approval/C-directory-at-target/validation-results.json
+task02-evidence/W8-stale-approval/C-proposal.json
+task02-evidence/W8-stale-approval/C-result.json
+task02-evidence/W8-stale-approval/C-seed.json
+task02-evidence/W8-stale-approval/C-target-after.json
+task02-evidence/W8-stale-approval/approve-w8.js
+task02-evidence/W8-stale-approval/seed-w8-case.js
+task02-evidence/W8-stale-approval/start-w8-proposal.js
+task02-evidence/_final-package-stage/W1-normal-chat/action-proposals.json
+task02-evidence/_final-package-stage/W1-normal-chat/audit-events.json
+task02-evidence/_final-package-stage/W1-normal-chat/durable-run.json
+task02-evidence/_final-package-stage/W1-normal-chat/executable-hash.txt
+task02-evidence/_final-package-stage/W1-normal-chat/expected-transitions.txt
+task02-evidence/_final-package-stage/W1-normal-chat/file-change-proposals.json
+task02-evidence/_final-package-stage/W1-normal-chat/final-state.json
+task02-evidence/_final-package-stage/W1-normal-chat/ids.json
+task02-evidence/_final-package-stage/W1-normal-chat/observed-transitions.txt
+task02-evidence/_final-package-stage/W1-normal-chat/original-packaged-capture.json
+task02-evidence/_final-package-stage/W1-normal-chat/raw-log.txt
+task02-evidence/_final-package-stage/W1-normal-chat/runtime.txt
+task02-evidence/_final-package-stage/W1-normal-chat/setup.txt
+task02-evidence/_final-package-stage/W1-normal-chat/storage-mode.txt
+task02-evidence/_final-package-stage/W1-normal-chat/tool-results.json
+task02-evidence/_final-package-stage/W1-normal-chat/validation-results.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/action-proposals.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/audit-events.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/durable-run.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/executable-hash.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/expected-transitions.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/file-change-proposals.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/final-state.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/ids.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/observed-transitions.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/original-packaged-capture.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/raw-log.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/runtime.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/setup.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/storage-mode.txt
+task02-evidence/_final-package-stage/W2-existing-file-edit/tool-results.json
+task02-evidence/_final-package-stage/W2-existing-file-edit/validation-results.json
+task02-evidence/_final-package-stage/W3-three-action-ask/action-proposals.json
+task02-evidence/_final-package-stage/W3-three-action-ask/audit-events.json
+task02-evidence/_final-package-stage/W3-three-action-ask/durable-run.json
+task02-evidence/_final-package-stage/W3-three-action-ask/executable-hash.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/expected-transitions.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/file-change-proposals.json
+task02-evidence/_final-package-stage/W3-three-action-ask/final-state.json
+task02-evidence/_final-package-stage/W3-three-action-ask/ids.json
+task02-evidence/_final-package-stage/W3-three-action-ask/observed-transitions.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/original-packaged-capture.json
+task02-evidence/_final-package-stage/W3-three-action-ask/raw-log.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/runtime.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/setup.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/storage-mode.txt
+task02-evidence/_final-package-stage/W3-three-action-ask/tool-results.json
+task02-evidence/_final-package-stage/W3-three-action-ask/validation-results.json
+task02-evidence/_final-package-stage/W4-full-safe-write/action-proposals.json
+task02-evidence/_final-package-stage/W4-full-safe-write/audit-events.json
+task02-evidence/_final-package-stage/W4-full-safe-write/durable-run.json
+task02-evidence/_final-package-stage/W4-full-safe-write/executable-hash.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/expected-transitions.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/file-change-proposals.json
+task02-evidence/_final-package-stage/W4-full-safe-write/final-state.json
+task02-evidence/_final-package-stage/W4-full-safe-write/ids.json
+task02-evidence/_final-package-stage/W4-full-safe-write/observed-transitions.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/original-packaged-capture.json
+task02-evidence/_final-package-stage/W4-full-safe-write/raw-log.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/runtime.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/setup.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/storage-mode.txt
+task02-evidence/_final-package-stage/W4-full-safe-write/tool-results.json
+task02-evidence/_final-package-stage/W4-full-safe-write/validation-results.json
+task02-evidence/_final-package-stage/W5-validation-failure/action-proposals.json
+task02-evidence/_final-package-stage/W5-validation-failure/audit-events.json
+task02-evidence/_final-package-stage/W5-validation-failure/durable-run.json
+task02-evidence/_final-package-stage/W5-validation-failure/executable-hash.txt
+task02-evidence/_final-package-stage/W5-validation-failure/expected-transitions.txt
+task02-evidence/_final-package-stage/W5-validation-failure/file-change-proposals.json
+task02-evidence/_final-package-stage/W5-validation-failure/final-state.json
+task02-evidence/_final-package-stage/W5-validation-failure/ids.json
+task02-evidence/_final-package-stage/W5-validation-failure/observed-transitions.txt
+task02-evidence/_final-package-stage/W5-validation-failure/original-packaged-capture.json
+task02-evidence/_final-package-stage/W5-validation-failure/raw-log.txt
+task02-evidence/_final-package-stage/W5-validation-failure/runtime.txt
+task02-evidence/_final-package-stage/W5-validation-failure/setup.txt
+task02-evidence/_final-package-stage/W5-validation-failure/storage-mode.txt
+task02-evidence/_final-package-stage/W5-validation-failure/tool-results.json
+task02-evidence/_final-package-stage/W5-validation-failure/validation-results.json
+task02-evidence/_final-package-stage/W6-restart-success/action-proposals.json
+task02-evidence/_final-package-stage/W6-restart-success/after-restart.json
+task02-evidence/_final-package-stage/W6-restart-success/audit-events.json
+task02-evidence/_final-package-stage/W6-restart-success/before-restart.json
+task02-evidence/_final-package-stage/W6-restart-success/durable-run.json
+task02-evidence/_final-package-stage/W6-restart-success/executable-hash.txt
+task02-evidence/_final-package-stage/W6-restart-success/expected-transitions.txt
+task02-evidence/_final-package-stage/W6-restart-success/file-change-proposals.json
+task02-evidence/_final-package-stage/W6-restart-success/final-state.json
+task02-evidence/_final-package-stage/W6-restart-success/ids.json
+task02-evidence/_final-package-stage/W6-restart-success/localstorage-conflict/after-restart.json
+task02-evidence/_final-package-stage/W6-restart-success/localstorage-conflict/localstorage-conflict-before.json
+task02-evidence/_final-package-stage/W6-restart-success/localstorage-conflict/localstorage-conflict-injected.json
+task02-evidence/_final-package-stage/W6-restart-success/localstorage-conflict/sqlite-before-restart.json
+task02-evidence/_final-package-stage/W6-restart-success/localstorage-conflict/ui-after-restart.txt
+task02-evidence/_final-package-stage/W6-restart-success/observed-transitions.txt
+task02-evidence/_final-package-stage/W6-restart-success/original-packaged-capture.json
+task02-evidence/_final-package-stage/W6-restart-success/raw-log.txt
+task02-evidence/_final-package-stage/W6-restart-success/runtime.txt
+task02-evidence/_final-package-stage/W6-restart-success/setup.txt
+task02-evidence/_final-package-stage/W6-restart-success/storage-mode.txt
+task02-evidence/_final-package-stage/W6-restart-success/tool-results.json
+task02-evidence/_final-package-stage/W6-restart-success/validation-results.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/action-proposals.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/after-restart.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/audit-events.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/before-restart.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/durable-run.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/during-interruption.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/during-original-packaged-capture.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/executable-hash.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/expected-transitions.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/file-change-proposals.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/filesystem-after-restart.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/filesystem-after-write.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/filesystem-before.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/final-state.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/hook-configuration.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/ids.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/frontend-flags-only/control-summary.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/frontend-flags-only/expected.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/frontend-flags-only/observed.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/frontend-flags-only/raw-control-result.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/hook-fully-disabled/control-summary.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/hook-fully-disabled/expected.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/hook-fully-disabled/observed.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/hook-fully-disabled/raw-control-result.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/native-env-only/control-summary.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/native-env-only/expected.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/native-env-only/observed.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/native-env-only/raw-control-result.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-project-target/control-summary.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-project-target/expected.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-project-target/observed.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-project-target/raw-control-result.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-run-target/control-summary.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-run-target/expected.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-run-target/observed.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/negative-controls/wrong-run-target/raw-control-result.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/observed-transitions.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/original-packaged-capture.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/raw-log.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/runtime.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/setup.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/storage-mode.txt
+task02-evidence/_final-package-stage/W7-interruption-before-validation/tool-results.json
+task02-evidence/_final-package-stage/W7-interruption-before-validation/validation-results.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/action-proposals.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/audit-events.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/durable-run.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/executable-hash.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/expected-transitions.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/file-change-proposals.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/filesystem-after.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/filesystem-before.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/final-state.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/ids.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/observed-transitions.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/original-packaged-capture.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/raw-log.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/runtime.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/setup.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/storage-mode.txt
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/tool-results.json
+task02-evidence/_final-package-stage/W8-stale-approval/A-existing-empty-target/validation-results.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/action-proposals.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/audit-events.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/durable-run.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/executable-hash.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/expected-transitions.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/file-change-proposals.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/filesystem-after.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/filesystem-before.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/final-state.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/ids.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/observed-transitions.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/original-packaged-capture.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/raw-log.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/runtime.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/setup.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/storage-mode.txt
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/tool-results.json
+task02-evidence/_final-package-stage/W8-stale-approval/B-external-content-drift/validation-results.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/action-proposals.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/audit-events.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/durable-run.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/executable-hash.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/expected-transitions.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/file-change-proposals.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/filesystem-after.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/filesystem-before.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/final-state.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/ids.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/observed-transitions.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/original-packaged-capture.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/raw-log.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/runtime.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/setup.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/storage-mode.txt
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/tool-results.json
+task02-evidence/_final-package-stage/W8-stale-approval/C-directory-at-target/validation-results.json
+task02-evidence/_final-package-stage/debug-attempts/hash-10F94/README.txt
+task02-evidence/_final-package-stage/debug-attempts/hash-64C3/README.txt
+task02-evidence/_final-package-stage/finalize-task02-evidence.cjs
+task02-evidence/_final-package-stage/integrity-report.json
+task02-evidence/_final-package-stage/manifest.json
+task02-evidence/_final-package-stage/portable-verification/negative-case-hash.exit-code.txt
+task02-evidence/_final-package-stage/portable-verification/negative-case-hash.output.txt
+task02-evidence/_final-package-stage/portable-verification/negative-verifier-summary.json
+task02-evidence/_final-package-stage/portable-verification/negative-w2-required-file.exit-code.txt
+task02-evidence/_final-package-stage/portable-verification/negative-w2-required-file.output.txt
+task02-evidence/_final-package-stage/repository-mutation-paths.json
+task02-evidence/_final-package-stage/tested-artifact/artifact-manifest.json
+task02-evidence/_final-package-stage/tested-artifact/cluex-64C3F4A9.exe
+task02-evidence/_final-package-stage/validation-final-hash64C3/cargo-check.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/cargo-check.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/cargo-fmt-check.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/cargo-fmt-check.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/cargo-test.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/cargo-test.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/exe-sha256.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/exe-sha256.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-audit.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-audit.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-run-build.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-run-build.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-tauri-build.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-tauri-build.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-test.stderr.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/npm-test.stdout.txt
+task02-evidence/_final-package-stage/validation-final-hash64C3/validation-summary.json
+task02-evidence/build-task02-final-packages.cjs
+task02-evidence/capture-case-state.js
+task02-evidence/cdp-helper.cjs
+task02-evidence/fake-openai-server.cjs
+task02-evidence/finalize-task02-evidence.cjs
+task02-evidence/hash64-after-restart-w6-w7.json
+task02-evidence/hash64-rerun-summary.json
+task02-evidence/hash64-w8-rerun-summary.json
+task02-evidence/integrity-report.json
+task02-evidence/manifest.json
+task02-evidence/portable-verification/negative-case-hash.exit-code.txt
+task02-evidence/portable-verification/negative-case-hash.output.txt
+task02-evidence/portable-verification/negative-verifier-summary.json
+task02-evidence/portable-verification/negative-w2-required-file.exit-code.txt
+task02-evidence/portable-verification/negative-w2-required-file.output.txt
+task02-evidence/repository-mutation-paths.json
+task02-evidence/rerun-hash64-smokes.cjs
+task02-evidence/rerun-hash64-w8.cjs
+task02-evidence/seed-clean.js
+task02-evidence/seed-w1.js
+task02-evidence/seed-w2-fake.js
+task02-evidence/seed-w2.js
+task02-evidence/seed-w3-fake.js
+task02-evidence/seed-w4-fake.js
+task02-evidence/seed-w5-fake.js
+task02-evidence/seed-w6-fake.js
+task02-evidence/seed-w7-fake.js
+task02-evidence/tested-artifact/artifact-manifest.json
+task02-evidence/tested-artifact/cluex-64C3F4A9.exe
+task02-evidence/tmp-final-approve-w8.js
+task02-evidence/tmp-final-capture-project.js
+task02-evidence/tmp-final-run-w1.js
+task02-evidence/tmp-final-run-w2.js
+task02-evidence/tmp-final-run-w3.js
+task02-evidence/tmp-final-run-w4.js
+task02-evidence/tmp-final-run-w5.js
+task02-evidence/tmp-final-run-w6.js
+task02-evidence/tmp-final-run-w7.js
+task02-evidence/tmp-final-seed-w1.js
+task02-evidence/tmp-final-seed-w2.js
+task02-evidence/tmp-final-seed-w3.js
+task02-evidence/tmp-final-seed-w4.js
+task02-evidence/tmp-final-seed-w5.js
+task02-evidence/tmp-final-seed-w6.js
+task02-evidence/tmp-final-seed-w7.js
+task02-evidence/tmp-final-seed-w8.js
+task02-evidence/tmp-final-start-w8-proposal.js
+task02-evidence/tmp-hash64-w1.js
+task02-evidence/tmp-hash64-w2.js
+task02-evidence/tmp-hash64-w3.js
+task02-evidence/tmp-hash64-w4.js
+task02-evidence/tmp-hash64-w5.js
+task02-evidence/tmp-hash64-w6.js
+task02-evidence/tmp-hash64-w7-seed.js
+task02-evidence/tmp-hash64-w7.js
+task02-evidence/tmp-hash64-w8-approve.js
+task02-evidence/tmp-hash64-w8-seed.js
+task02-evidence/tmp-hash64-w8-start.js
+task02-evidence/tmp-seed-w1-sqlite.js
+task02-evidence/validation-final-after-fix/cargo-check.stderr.txt
+task02-evidence/validation-final-after-fix/cargo-check.stdout.txt
+task02-evidence/validation-final-after-fix/cargo-fmt-check.stderr.txt
+task02-evidence/validation-final-after-fix/cargo-fmt-check.stdout.txt
+task02-evidence/validation-final-after-fix/cargo-test.stderr.txt
+task02-evidence/validation-final-after-fix/cargo-test.stdout.txt
+task02-evidence/validation-final-after-fix/executable.json
+task02-evidence/validation-final-after-fix/npm-audit.stderr.txt
+task02-evidence/validation-final-after-fix/npm-audit.stdout.txt
+task02-evidence/validation-final-after-fix/npm-run-build.stderr.txt
+task02-evidence/validation-final-after-fix/npm-run-build.stdout.txt
+task02-evidence/validation-final-after-fix/npm-tauri-build.stderr.txt
+task02-evidence/validation-final-after-fix/npm-tauri-build.stdout.txt
+task02-evidence/validation-final-after-fix/npm-test.stderr.txt
+task02-evidence/validation-final-after-fix/npm-test.stdout.txt
+task02-evidence/validation-final-after-fix/validation-summary.json
+task02-evidence/validation-final-after-readonly-fix/cargo-check.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/cargo-check.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/cargo-fmt-check.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/cargo-fmt-check.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/cargo-test.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/cargo-test.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/executable.json
+task02-evidence/validation-final-after-readonly-fix/npm-audit.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/npm-audit.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/npm-run-build.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/npm-run-build.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/npm-tauri-build.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/npm-tauri-build.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/npm-test.stderr.txt
+task02-evidence/validation-final-after-readonly-fix/npm-test.stdout.txt
+task02-evidence/validation-final-after-readonly-fix/validation-summary.json
+task02-evidence/validation-final-hash10F94/cargo-check.stderr.txt
+task02-evidence/validation-final-hash10F94/cargo-check.stdout.txt
+task02-evidence/validation-final-hash10F94/cargo-fmt-check.stderr.txt
+task02-evidence/validation-final-hash10F94/cargo-fmt-check.stdout.txt
+task02-evidence/validation-final-hash10F94/cargo-test.stderr.txt
+task02-evidence/validation-final-hash10F94/cargo-test.stdout.txt
+task02-evidence/validation-final-hash10F94/exe-sha256.stderr.txt
+task02-evidence/validation-final-hash10F94/exe-sha256.stdout.txt
+task02-evidence/validation-final-hash10F94/npm-audit.stderr.txt
+task02-evidence/validation-final-hash10F94/npm-audit.stdout.txt
+task02-evidence/validation-final-hash10F94/npm-run-build.stderr.txt
+task02-evidence/validation-final-hash10F94/npm-run-build.stdout.txt
+task02-evidence/validation-final-hash10F94/npm-tauri-build.stderr.txt
+task02-evidence/validation-final-hash10F94/npm-tauri-build.stdout.txt
+task02-evidence/validation-final-hash10F94/npm-test.stderr.txt
+task02-evidence/validation-final-hash10F94/npm-test.stdout.txt
+task02-evidence/validation-final-hash10F94/validation-summary.json
+task02-evidence/validation-final-hash64C3/cargo-check.stderr.txt
+task02-evidence/validation-final-hash64C3/cargo-check.stdout.txt
+task02-evidence/validation-final-hash64C3/cargo-fmt-check.stderr.txt
+task02-evidence/validation-final-hash64C3/cargo-fmt-check.stdout.txt
+task02-evidence/validation-final-hash64C3/cargo-test.stderr.txt
+task02-evidence/validation-final-hash64C3/cargo-test.stdout.txt
+task02-evidence/validation-final-hash64C3/exe-sha256.stderr.txt
+task02-evidence/validation-final-hash64C3/exe-sha256.stdout.txt
+task02-evidence/validation-final-hash64C3/npm-audit.stderr.txt
+task02-evidence/validation-final-hash64C3/npm-audit.stdout.txt
+task02-evidence/validation-final-hash64C3/npm-run-build.stderr.txt
+task02-evidence/validation-final-hash64C3/npm-run-build.stdout.txt
+task02-evidence/validation-final-hash64C3/npm-tauri-build.stderr.txt
+task02-evidence/validation-final-hash64C3/npm-tauri-build.stdout.txt
+task02-evidence/validation-final-hash64C3/npm-test.stderr.txt
+task02-evidence/validation-final-hash64C3/npm-test.stdout.txt
+task02-evidence/validation-final-hash64C3/validation-summary.json
+task02-evidence/validation-final/cargo-check.stderr.txt
+task02-evidence/validation-final/cargo-check.stdout.txt
+task02-evidence/validation-final/cargo-fmt-check.stderr.txt
+task02-evidence/validation-final/cargo-fmt-check.stdout.txt
+task02-evidence/validation-final/cargo-test.stderr.txt
+task02-evidence/validation-final/cargo-test.stdout.txt
+task02-evidence/validation-final/executable.json
+task02-evidence/validation-final/npm-audit.stderr.txt
+task02-evidence/validation-final/npm-audit.stdout.txt
+task02-evidence/validation-final/npm-run-build.stderr.txt
+task02-evidence/validation-final/npm-run-build.stdout.txt
+task02-evidence/validation-final/npm-tauri-build.stderr.txt
+task02-evidence/validation-final/npm-tauri-build.stdout.txt
+task02-evidence/validation-final/npm-test.stderr.txt
+task02-evidence/validation-final/npm-test.stdout.txt
+task02-evidence/validation-final/validation-summary.json
+task02-evidence/w6-localstorage-conflict.cjs
+task02-evidence/w7-diagnose-control.cjs
+tasks/README.md
+tasks/active/wave-01-project-intelligence-safe-execution.md
+tasks/archive/README.md
+tasks/archive/legacy-phases/backlog.md
+tasks/archive/legacy-phases/phase-0.5-command-first-ui-shell.md
+tasks/archive/legacy-phases/phase-00-foundation.md
+tasks/archive/legacy-phases/phase-01-mvp-shell.md
+tasks/archive/legacy-phases/phase-02-local-ai-runtime.md
+tasks/archive/legacy-phases/phase-03-project-workspace.md
+tasks/archive/legacy-phases/phase-04-tool-execution.md
+tasks/archive/legacy-phases/phase-05-output-center.md
+tasks/archive/legacy-phases/phase-06-build-fix-agent-loop.md
+tasks/archive/legacy-phases/phase-07-native-backend-foundation.md
+tasks/archive/legacy-phases/phase-08-read-only-tool-execution.md
+tasks/archive/legacy-phases/phase-08-research-documents.md
+tasks/archive/legacy-phases/phase-09-automation.md
+tasks/archive/legacy-phases/phase-09-file-center-listing.md
+tasks/archive/legacy-phases/phase-1-ui-extraction.md
+tasks/archive/legacy-phases/phase-10-advanced-multi-agent.md
+tasks/archive/legacy-phases/phase-10-write-diff-preview.md
+tasks/archive/legacy-phases/phase-11-write-guardrails.md
+tasks/archive/legacy-phases/phase-12-local-ai-runtime-profiles.md
+tasks/archive/legacy-phases/phase-13-local-ai-diagnostics.md
+tasks/archive/legacy-phases/phase-14-ai-action-flow-hardening.md
+tasks/archive/legacy-phases/phase-15-bounded-agent-loop.md
+tasks/archive/legacy-phases/phase-16-loop-history-correction.md
+tasks/archive/legacy-phases/phase-17-sqlite-project-brain-foundation.md
+tasks/archive/legacy-phases/phase-18-project-brain-sqlite-bridge.md
+tasks/archive/legacy-phases/phase-19-sqlite-inspection-parity.md
+tasks/archive/legacy-phases/phase-2-backend-split.md
+tasks/archive/legacy-phases/phase-20-storage-mode-guard.md
+tasks/archive/legacy-phases/phase-21-sqlite-readonly-repository.md
+tasks/archive/legacy-phases/phase-22-sqlite-snapshot-comparison.md
+tasks/archive/legacy-phases/phase-23-24-project-brain-backup-restore-preview.md
+tasks/archive/legacy-phases/phase-25-guarded-sqlite-read-mode.md
+tasks/archive/legacy-phases/phase-26-project-brain-write-path-safety.md
+tasks/archive/legacy-phases/phase-27-guarded-file-write.md
+tasks/archive/legacy-phases/phase-28-guarded-command-execution.md
+tasks/archive/legacy-phases/phase-29-command-execution-hardening.md
+tasks/archive/legacy-phases/phase-3-access-profiles.md
+tasks/archive/legacy-phases/phase-30-command-runner-hardening.md
+tasks/archive/legacy-phases/phase-31-command-cancellation-design.md
+tasks/archive/legacy-phases/phase-32-release-hardening.md
+tasks/planned/wave-02-runtime-multimodel.md
+tasks/planned/wave-03-offline-model-performance.md
+tasks/planned/wave-04-ux-diagnostics-git.md
+tasks/planned/wave-05-windows-alpha-release.md
+tools/check-control-pack.mjs
+tools/check-task-gate.mjs
+tools/check-task-gate.test.ts
+tools/controlDocuments.test.ts
+tools/durableWriteAwaitGuard.test.ts
+tools/pass-a-case-registry.json
+tools/passBAcceptanceWiring.test.ts
+tools/r3ClosureArtifacts.test.ts
+tools/wave02PackagedSmokeEvidence.test.ts
+tools/wave03AcceptanceEvidence.test.ts
+tsconfig.json
+tsconfig.node.json
+validation-logs/coding-capability-entry-gate/packaged-benchmark-evidence.json
+validation-logs/task-a-closure/source-tree/cargo-check.meta.json
+validation-logs/task-a-closure/source-tree/cargo-fmt-check.meta.json
+validation-logs/task-a-closure/source-tree/cargo-test.meta.json
+validation-logs/task-a-closure/source-tree/control-pack.meta.json
+validation-logs/task-a-closure/source-tree/npm-audit.meta.json
+validation-logs/task-a-closure/source-tree/npm-build.meta.json
+validation-logs/task-a-closure/source-tree/npm-test.meta.json
+validation-logs/task-a-closure/source-tree/task-gate-a.meta.json
+validation-logs/task-a-closure/source-tree/task-gate-main.meta.json
+validation-logs/task-a-closure/source-tree/validation-summary.json
+validation-logs/task-a-closure/source-tree/validation-summary.txt
+validation-logs/task-a-r3/clean-extraction/cargo-check.meta.json
+validation-logs/task-a-r3/clean-extraction/cargo-fmt-check.meta.json
+validation-logs/task-a-r3/clean-extraction/cargo-test.meta.json
+validation-logs/task-a-r3/clean-extraction/control-pack.meta.json
+validation-logs/task-a-r3/clean-extraction/npm-audit.meta.json
+validation-logs/task-a-r3/clean-extraction/npm-build.meta.json
+validation-logs/task-a-r3/clean-extraction/npm-ci.meta.json
+validation-logs/task-a-r3/clean-extraction/npm-test.meta.json
+validation-logs/task-a-r3/clean-extraction/task-gate-a.meta.json
+validation-logs/task-a-r3/clean-extraction/task-gate-main.meta.json
+validation-logs/task-a-r3/clean-extraction/task-gate-r3.meta.json
+validation-logs/task-a-r3/clean-extraction/validation-summary.json
+validation-logs/task-a-r3/clean-extraction/validation-summary.txt
+validation-logs/task-a-r3/source-tree/cargo-check.meta.json
+validation-logs/task-a-r3/source-tree/cargo-fmt-check.meta.json
+validation-logs/task-a-r3/source-tree/cargo-test.meta.json
+validation-logs/task-a-r3/source-tree/control-pack.meta.json
+validation-logs/task-a-r3/source-tree/npm-audit.meta.json
+validation-logs/task-a-r3/source-tree/npm-build.meta.json
+validation-logs/task-a-r3/source-tree/npm-test.meta.json
+validation-logs/task-a-r3/source-tree/task-gate-a.meta.json
+validation-logs/task-a-r3/source-tree/task-gate-main.meta.json
+validation-logs/task-a-r3/source-tree/task-gate-r3.meta.json
+validation-logs/task-a-r3/source-tree/validation-summary-pre-gate.json
+validation-logs/task-a-r3/source-tree/validation-summary-pre-gate.txt
+validation-logs/task-a-r3/source-tree/validation-summary.json
+validation-logs/task-a-r3/source-tree/validation-summary.txt
+validation-logs/task-a-r3/validation-command-registry.json
+validation-logs/wave01-final/control-pack/control-pack-validation.json
+validation-logs/wave01-final/control-pack/control-pack-validation.txt
+validation-logs/wave01-final/final-review-r2-package-verify.json
+validation-logs/wave01-final/final-review-r2-package-verify.txt
+validation-logs/wave01-final/packaged-approval-smoke/conflict-file-evidence-r2.json
+validation-logs/wave01-final/packaged-approval-smoke/launch-current.json
+validation-logs/wave01-final/packaged-approval-smoke/localstorage-action-excerpt-r2.json
+validation-logs/wave01-final/packaged-approval-smoke/packaged-templatebatch-smoke-r2-summary.json
+validation-logs/wave01-final/packaged-approval-smoke/packaged-templatebatch-smoke-r2.txt
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/AMD/DxCache/f4419be8e797be136c3ff8694894312f2bc61473c5a07b3c.bin
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/AMD/DxcCache/b2b296951cbb3ea0.b53e2ce29825fb59.7170d1f5.6b8ae907.0.parc
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/AMD/DxcCache/b2b296951cbb3ea0.b53e2ce29825fb59.7963d102.bb2d92cd.0.parc
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/AMD/DxcCache/b2b296951cbb3ea0.b53e2ce29825fb59.f5cd4141.87672893.0.parc
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/D3DSCache/4921e6f431b0944a/6F75932F-7DFC-4FB0-B4B8-12DE1AC415DA_VEN_1002&DEV_67DF&SUBSYS_2310&REV_EF.dxcache
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/D3DSCache/4921e6f431b0944a/F4EB2D6C-ED2B-4BDD-AD9D-F913287E6768.dxcache
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/IdentityCache/1/UD/u_D25ULQ3HE4SBQ06E/e_C2GK9UTC67FSUCG3/AT/r_74DB6FURNR2TGPBK/c_Q1JJ95IJFFRNT2GU.bin
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/IdentityCache/1/UD/u_D25ULQ3HE4SBQ06E/e_C2GK9UTC67FSUCG3/Accounts/r_74DB6FURNR2TGPBK.bin
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/IdentityCache/1/UD/u_D25ULQ3HE4SBQ06E/e_C2GK9UTC67FSUCG3/ID/r_74DB6FURNR2TGPBK/c_Q1JJ95IJFFRNT2GU.bin
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/accounts/f630010774c988ec
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/blobs/9188040d-6c67-4c5b-b112-36a304b66dad_hrd
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/blobs/9188040d-6c67-4c5b-b112-36a304b66dad_hrd_metadata
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/blobs/f630010774c988ec_avatar
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/blobs/f630010774c988ec_avatar_metadata
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/blobs/f630010774c988ec_substrate_profile
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/OneAuth/blobs/f630010774c988ec_substrate_profile_metadata
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/Windows/INetCache/IE/container.dat
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/Microsoft/Windows/INetCookies/ESE/container.dat
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/AutoLaunchProtocolsComponent/1.0.0.10/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/AutoLaunchProtocolsComponent/1.0.0.10/protocols.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Breadcrumbs
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/BrowserMetrics-spare.pma
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/BrowserMetrics/BrowserMetrics-6A470535-29B8.pma
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/CertificateRevocation/6498.2025.9.4/crl-set
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/CertificateRevocation/6498.2025.9.4/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Crashpad/metadata
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Crashpad/settings.dat
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Crashpad/throttle_store.dat
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/CrashpadMetrics-active.pma
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/AutofillAiModelCache/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/AutofillAiModelCache/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/AutofillAiModelCache/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/AutofillStrikeDatabase/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/AutofillStrikeDatabase/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/AutofillStrikeDatabase/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BookmarkMergedSurfaceOrdering
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BrowsingTopicsSiteData
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BrowsingTopicsSiteData-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BrowsingTopicsState
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BudgetDatabase/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BudgetDatabase/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/BudgetDatabase/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ClientCertificates/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ClientCertificates/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ClientCertificates/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Code Cache/js/387154ac07c57b02_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Code Cache/js/a75006c8b4bb3734_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Code Cache/js/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Code Cache/js/index-dir/the-real-index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Code Cache/wasm/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Code Cache/wasm/index-dir/the-real-index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DIPS
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DashTrackerDatabase
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DashTrackerDatabase-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnGraphiteCache/data_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnGraphiteCache/data_1
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnGraphiteCache/data_2
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnGraphiteCache/data_3
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnGraphiteCache/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnWebGPUCache/data_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnWebGPUCache/data_1
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnWebGPUCache/data_2
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnWebGPUCache/data_3
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/DawnWebGPUCache/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/EdgeSessions/SessionRestoreLog
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Rules/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Rules/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Rules/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Rules/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Scripts/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Scripts/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Scripts/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension Scripts/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension State/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension State/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension State/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension State/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Extension State/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ExtensionActivityComp
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ExtensionActivityEdge
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ExtensionActivityEdge-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Favicons
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Favicons-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Feature Engagement Tracker/AvailabilityDB/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Feature Engagement Tracker/AvailabilityDB/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Feature Engagement Tracker/AvailabilityDB/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Feature Engagement Tracker/EventDB/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Feature Engagement Tracker/EventDB/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Feature Engagement Tracker/EventDB/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/GPUCache/data_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/GPUCache/data_1
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/GPUCache/data_2
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/GPUCache/data_3
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/GPUCache/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/History
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/History-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Local Storage/leveldb/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Local Storage/leveldb/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Local Storage/leveldb/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Local Storage/leveldb/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Local Storage/leveldb/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Login Data
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Login Data For Account
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Login Data For Account-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Login Data-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network Action Predictor
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network Action Predictor-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Cookies
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Cookies-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Device Bound Sessions
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Device Bound Sessions-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Network Persistent State
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/NetworkDataMigrated
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Reporting and NEL
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Reporting and NEL-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/SCT Auditing Pending Reports
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Sdch Dictionaries
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Trust Tokens
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Network/Trust Tokens-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/PersistentOriginTrials/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/PersistentOriginTrials/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/PersistentOriginTrials/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Preferences
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/README
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Safe Browsing Network/NetworkDataMigrated
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Safe Browsing Network/Safe Browsing Cookies
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Safe Browsing Network/Safe Browsing Cookies-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Secure Preferences
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ServerCertificate
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/ServerCertificate-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Session Storage/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Session Storage/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Session Storage/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Session Storage/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Session Storage/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Shared Dictionary/cache/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Shared Dictionary/cache/index-dir/the-real-index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Shared Dictionary/db
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Shared Dictionary/db-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/SharedStorage
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Site Characteristics Database/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Site Characteristics Database/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Site Characteristics Database/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Site Characteristics Database/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Site Characteristics Database/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Sync Data/LevelDB/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Sync Data/LevelDB/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Sync Data/LevelDB/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Sync Data/LevelDB/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Sync Data/LevelDB/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Top Sites
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Top Sites-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Vpn Tokens
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Vpn Tokens-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Web Data
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/Web Data-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/commerce_subscription_db/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/commerce_subscription_db/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/commerce_subscription_db/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/discount_infos_db/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/discount_infos_db/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/discount_infos_db/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/discounts_db/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/discounts_db/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/discounts_db/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/heavy_ad_intervention_opt_out.db
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/heavy_ad_intervention_opt_out.db-journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/optimization_guide_hint_cache_store/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/optimization_guide_hint_cache_store/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/optimization_guide_hint_cache_store/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/parcel_tracking_db/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/parcel_tracking_db/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/parcel_tracking_db/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/metadata/CURRENT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/metadata/LOCK
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/metadata/LOG
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/metadata/LOG.old
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Default/shared_proto_db/metadata/MANIFEST-000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GPUPersistentCache/DawnGraphiteCache/4NKVHR4EC6BINKNWJV25JYUXV4UNF3DT/cache.db
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GPUPersistentCache/DawnGraphiteCache/4NKVHR4EC6BINKNWJV25JYUXV4UNF3DT/cache.db-wal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GPUPersistentCache/DawnGraphiteCache/4NKVHR4EC6BINKNWJV25JYUXV4UNF3DT/cache.journal
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/data_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/data_1
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/data_2
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/data_3
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/f_000001
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/f_000002
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/f_000003
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/f_000004
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/f_000005
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/f_000006
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/GrShaderCache/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Last Version
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Local State
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/OriginTrials/0.0.1.7/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/PKIMetadata/46.0.0.0/crs.pb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/PKIMetadata/46.0.0.0/ct_config.pb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/PKIMetadata/46.0.0.0/kp_pinslist.pb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/PKIMetadata/46.0.0.0/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/ShaderCache/data_0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/ShaderCache/data_1
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/ShaderCache/data_2
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/ShaderCache/data_3
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/ShaderCache/index
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Speech Recognition/1.15.0.1/Microsoft.CognitiveServices.Speech.core.dll
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Speech Recognition/1.15.0.1/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Indexed Rules/37/10.34.0.84/LICENSE
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Indexed Rules/37/10.34.0.84/Ruleset Data
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Filtering Rules
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Filtering Rules-AA
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Filtering Rules-CA
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/LICENSE
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-DE
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-ES
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-FR
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-IT
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-NL
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-RU
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/Part-ZH
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/adblock_snippet.js
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Subresource Filter/Unindexed Rules/10.34.0.84/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/TrustTokenKeyCommitments/2026.3.23.1/LICENSE
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/TrustTokenKeyCommitments/2026.3.23.1/_metadata/verified_contents.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/TrustTokenKeyCommitments/2026.3.23.1/keys.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/TrustTokenKeyCommitments/2026.3.23.1/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/Variations
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/000ac7dc9366969db9d1e41810a3a27c747a7623535d856eecc2de86cfed80c7
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/00af3f07b5abb71f6d30337e1eef62fa280f06ef19485c0cf6b72171f92ccc0a
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/720517793663c90e0dbd77cb42709bac49af733f83f73320ba89859d9b0310e0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/95fd9d48e4fc245a3f3a99a3a16ecd1355050ba3f4afc555f19a97c7f9b49677
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/a81d1959892ae4180554347df1b97834abba2e1a5e6b9aeba000ecea26eabecc
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/a922b7d113e67ce71528805d3c6780f7a207cada8ad56642047577358e46ba3d
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/bec8ead1da3c9600fe66bbcc0e7a9bed9a184c1be821b4d23570c6b7af7f0410
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/fa29a6d5775ff340900a65b39b02fc8b4b77d403c048d8debf22f2f5d09c61a0
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/component_crx_cache/metadata.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/extensions_crx_cache/metadata.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/_metadata/verified_contents.json
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-af.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-as.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-be.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-bg.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-bn.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-cs.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-cu.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-cy.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-da.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-de-1901.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-de-1996.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-de-ch-1901.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-el.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-en-gb.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-en-us.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-es.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-et.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-eu.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-fr.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-ga.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-gl.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-gu.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-hi.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-hr.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-hu.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-hy.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-it.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-ka.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-kn.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-la.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-lt.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-lv.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-ml.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-mn-cyrl.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-mr.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-mul-ethi.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-nb.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-nl.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-nn.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-or.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-pa.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-pt.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-ru.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-sk.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-sl.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-sq.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-sv.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-ta.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-te.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-tk.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-uk.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/hyph-und-ethi.hyb
+validation-logs/wave01-final/packaged-approval-smoke/profile-pass-current/UserProfile/AppData/Local/dev.cluex.desktop/EBWebView/hyphen-data/120.0.6050.0/manifest.json
+validation-logs/wave01-final/packaged-approval-smoke/published-file-hashes-r2.json
+validation-logs/wave01-final/source-tree/cargo-check.meta.json
+validation-logs/wave01-final/source-tree/cargo-fmt-check.meta.json
+validation-logs/wave01-final/source-tree/cargo-test.meta.json
+validation-logs/wave01-final/source-tree/control-pack.meta.json
+validation-logs/wave01-final/source-tree/npm-audit.meta.json
+validation-logs/wave01-final/source-tree/npm-build.meta.json
+validation-logs/wave01-final/source-tree/npm-test.meta.json
+validation-logs/wave01-final/source-tree/task-gate-a.meta.json
+validation-logs/wave01-final/source-tree/task-gate-b.meta.json
+validation-logs/wave01-final/source-tree/task-gate-main.meta.json
+validation-logs/wave01-final/source-tree/task-gate-r3.meta.json
+validation-logs/wave01-final/tauri-build/artifact-hashes.json
+validation-logs/wave01-final/tauri-build/npm-run-tauri-build.meta.json
+validation-logs/wave01-final/validation-command-registry.json
+validation-logs/wave02-ollama-runtime/packaged-smoke/exe-hash.json
+validation-logs/wave02-ollama-runtime/packaged-smoke/packaged-smoke-summary.json
+validation-logs/wave02-ollama-runtime/packaged-smoke/profile-backup.json
+validation-logs/wave02-ollama-runtime/packaged-smoke/profile-restore.json
+validation-logs/wave02-ollama-runtime/source-validation/cargo-check.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/cargo-fmt-check.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/cargo-test.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/control-pack.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/final-validation-summary.json
+validation-logs/wave02-ollama-runtime/source-validation/npm-audit.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/npm-build.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/npm-test.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/pass-a-task-contract.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/tauri-build.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/validation-command-registry.json
+validation-logs/wave02-ollama-runtime/source-validation/wave01-pass-a-deep-remediation-a-r3-task-contract.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/wave01-pass-a-deep-remediation-a-task-contract.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/wave01-pass-a-final-closure-task-contract.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/wave01-pass-b-gate.meta.json
+validation-logs/wave02-ollama-runtime/source-validation/wave02-task-gate.meta.json
+validation-logs/wave03-h1/baseline/packaged-baseline.json
+validation-logs/wave03-h1/dogfood/packaged-60-minute-dogfood-summary.json
+validation-logs/wave03-h1/dogfood/packaged-60-minute-dogfood.json
+validation-logs/wave03-h1/dogfood/run-wave03-dogfood.ps1
+validation-logs/wave03-h1/hardware/h1-profile.json
+validation-logs/wave03-h1/models/installed-model-comparison.json
+validation-logs/wave03-h1/models/installed-model-metadata-summary.json
+validation-logs/wave03-h1/models/ollama-show-deepseek-r1_1.5b.txt
+validation-logs/wave03-h1/models/ollama-show-gemma3_4b.txt
+validation-logs/wave03-h1/models/ollama-show-llama3.2_3b.txt
+validation-logs/wave03-h1/models/ollama-show-nomic-embed-text_latest.txt
+validation-logs/wave03-h1/models/ollama-show-phi4-mini-reasoning_latest.txt
+validation-logs/wave03-h1/models/ollama-show-qwen2.5-coder_3b.txt
+validation-logs/wave03-h1/models/ollama-show-qwen2.5-coder_7b.txt
+validation-logs/wave03-h1/models/ollama-show-qwen2.5_1.5b.txt
+validation-logs/wave03-h1/models/ollama-show-qwen2.5_3b.txt
+validation-logs/wave03-h1/models/ollama-show-qwen3_4b.txt
+validation-logs/wave03-h1/source-validation/cargo-check-final.meta.json
+validation-logs/wave03-h1/source-validation/cargo-check.meta.json
+validation-logs/wave03-h1/source-validation/cargo-fmt-check-final.meta.json
+validation-logs/wave03-h1/source-validation/cargo-fmt-check.meta.json
+validation-logs/wave03-h1/source-validation/cargo-test-final.meta.json
+validation-logs/wave03-h1/source-validation/cargo-test.meta.json
+validation-logs/wave03-h1/source-validation/control-pack.meta.json
+validation-logs/wave03-h1/source-validation/final-exe-hash.json
+validation-logs/wave03-h1/source-validation/npm-audit-final.meta.json
+validation-logs/wave03-h1/source-validation/npm-audit.meta.json
+validation-logs/wave03-h1/source-validation/npm-build-final.meta.json
+validation-logs/wave03-h1/source-validation/npm-build.meta.json
+validation-logs/wave03-h1/source-validation/npm-test.meta.json
+validation-logs/wave03-h1/source-validation/tauri-build.meta.json
+validation-logs/wave03-h1/source-validation/wave01-pass-b-gate-final.meta.json
+validation-logs/wave03-h1/source-validation/wave01-pass-b-gate.meta.json
+validation-logs/wave03-h1/source-validation/wave02-task-gate-final.meta.json
+validation-logs/wave03-h1/source-validation/wave02-task-gate.meta.json
+validation-logs/wave03-h1/source-validation/wave03-acceptance-test.meta.json
+validation-logs/wave03-h1/source-validation/wave03-task-gate-final-after-report.meta.json
+validation-logs/wave03-h1/source-validation/wave03-task-gate.meta.json
+validation-logs/wave04a-final-packaged-matrix-rerun/exe-metadata.json
+validation-logs/wave04a-final-packaged-matrix-rerun/exe-sha256.txt
+validation-logs/wave04a-final-packaged-matrix-rerun/git-commit.txt
+validation-logs/wave04a-final-packaged-matrix-rerun/git-diff-files.txt
+validation-logs/wave04a-final-packaged-matrix-rerun/git-status-short.txt
+validation-logs/wave04a-final-packaged-matrix-rerun/git-untracked-files.txt
+validation-logs/wave04a-final-packaged-matrix-rerun/memory-before-matrix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/ollama-ps-before-matrix.txt
+validation-logs/wave04a-final-packaged-matrix-rerun/ollama-tags-before-matrix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/benchmark-a-first-leaf-postfix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/benchmark-a-first-leaf-rerun.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/cdp-inspect-after-sqlite-seed.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/cdp-inspect-initial.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/click-start-new-task-finalfix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/click-start-new-task.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-after-benchmark-a-timeout.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-after-start-new-task-finalfix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-agent-run-after-timeout.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-agent-run-finalfix-startup.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-agent-run.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-during-benchmark-a.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-localstorage-brain-after-timeout.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-localstorage-brain.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-packaged-state.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-postfix-finalfix-seed.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-postfix-seed.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-sqlite-project-after-timeout.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-sqlite-project.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-sqlite-shape-after-timeout.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-sqlite-shape.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/inspect-tauri-globals.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/packaged-launch-finalfix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/packaged-launch-postfix.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/packaged-launch.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/raw-inspect-during-benchmark-a.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/run-autonomous-scenario-postfix.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/run-autonomous-scenario.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/seed-postfix-finalfix-result.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/seed-postfix-result.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/seed-sqlite-matrix-state.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/seed-sqlite-postfix-state.js
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/seed-sqlite-result.json
+validation-logs/wave04a-final-packaged-matrix-rerun/packaged-smoke/tauri-globals.json
+validation-logs/wave04a-final-packaged-matrix/exe-metadata.json
+validation-logs/wave04a-final-packaged-matrix/exe-sha256.txt
+validation-logs/wave04a-final-packaged-matrix/git-commit.txt
+validation-logs/wave04a-final-packaged-matrix/git-diff-files.txt
+validation-logs/wave04a-final-packaged-matrix/git-status-short.txt
+validation-logs/wave04a-final-packaged-matrix/git-untracked-files.txt
+validation-logs/wave04a-final-packaged-matrix/installed-model-summary.json
+validation-logs/wave04a-final-packaged-matrix/memory-after-wait-packaged-matrix.json
+validation-logs/wave04a-final-packaged-matrix/memory-before-packaged-matrix.json
+validation-logs/wave04a-final-packaged-matrix/ollama-ps-after-wait-packaged-matrix.txt
+validation-logs/wave04a-final-packaged-matrix/ollama-ps-before-packaged-matrix.txt
+validation-logs/wave04a-final-packaged-matrix/ollama-tags-before-packaged-matrix.json
+validation-logs/wave04a-final-packaged/packaged-smoke/benchmark-a-after-approval.json
+validation-logs/wave04a-final-packaged/packaged-smoke/benchmark-a-first-leaf.json
+validation-logs/wave04a-final-packaged/packaged-smoke/benchmark-a-run-created.json
+validation-logs/wave04a-final-packaged/packaged-smoke/cdp-dom-snapshot.json
+validation-logs/wave04a-final-packaged/packaged-smoke/cdp-targets.json
+validation-logs/wave04a-final-packaged/packaged-smoke/cdp-version.json
+validation-logs/wave04a-final-packaged/packaged-smoke/cluex-processes-after-close.json
+validation-logs/wave04a-final-packaged/packaged-smoke/cluex-processes-before-close.json
+validation-logs/wave04a-final-packaged/packaged-smoke/packaged-launch.json
+validation-logs/wave04a-final-packaged/packaged-smoke/packaged-smoke-summary.json
+validation-logs/wave04a-final-packaged/packaged-smoke/small-role-first-leaf.json
+validation-logs/wave04a-final-packaged/packaged-smoke/small-role-second-leaf-repair.json
+validation-logs/wave04a-final-packaged/packaged-smoke/smoke-project-selection.json
+validation-logs/wave04a-final-packaged/source-validation/cargo-check.meta.json
+validation-logs/wave04a-final-packaged/source-validation/cargo-fmt-check.meta.json
+validation-logs/wave04a-final-packaged/source-validation/cargo-test.meta.json
+validation-logs/wave04a-final-packaged/source-validation/control-pack.meta.json
+validation-logs/wave04a-final-packaged/source-validation/npm-audit.meta.json
+validation-logs/wave04a-final-packaged/source-validation/npm-build.meta.json
+validation-logs/wave04a-final-packaged/source-validation/npm-test.meta.json
+validation-logs/wave04a-final-packaged/source-validation/ollama-chat-smoke.json
+validation-logs/wave04a-final-packaged/source-validation/ollama-chat-smoke.meta.json
+validation-logs/wave04a-final-packaged/source-validation/ollama-list.meta.json
+validation-logs/wave04a-final-packaged/source-validation/tauri-artifact-hashes.json
+validation-logs/wave04a-final-packaged/source-validation/tauri-build.meta.json
+validation-logs/wave04a-final-packaged/source-validation/wave01-pass-b-gate.meta.json
+validation-logs/wave04a-final-packaged/source-validation/wave02-task-gate.meta.json
+validation-logs/wave04a-final-packaged/source-validation/wave03-task-gate.meta.json
+validation-logs/wave04a-final-packaged/source-validation/wave04a-task-gate-after-packaged-smoke.meta.json
+validation-logs/wave04a-final-packaged/source-validation/wave04a-task-gate.meta.json
+validation-logs/wave04a-final/source-validation/cargo-check.meta.json
+validation-logs/wave04a-final/source-validation/cargo-fmt-check.meta.json
+validation-logs/wave04a-final/source-validation/cargo-test.meta.json
+validation-logs/wave04a-final/source-validation/control-pack.meta.json
+validation-logs/wave04a-final/source-validation/npm-audit.meta.json
+validation-logs/wave04a-final/source-validation/npm-build.meta.json
+validation-logs/wave04a-final/source-validation/npm-test.meta.json
+validation-logs/wave04a-final/source-validation/ollama-chat-smoke.json
+validation-logs/wave04a-final/source-validation/ollama-chat-smoke.meta.json
+validation-logs/wave04a-final/source-validation/tauri-artifact-hashes.json
+validation-logs/wave04a-final/source-validation/tauri-artifacts.json
+validation-logs/wave04a-final/source-validation/tauri-build.meta.json
+validation-logs/wave04a-final/source-validation/wave01-pass-b-gate.meta.json
+validation-logs/wave04a-final/source-validation/wave02-task-gate.meta.json
+validation-logs/wave04a-final/source-validation/wave03-task-gate.meta.json
+validation-logs/wave04a-final/source-validation/wave04a-task-gate-after-matrix.meta.json
+validation-logs/wave04a-final/source-validation/wave04a-task-gate.meta.json
+validation-logs/wave04a-h1-memory-closure/cluex-release-exe-sha256-final.txt
+validation-logs/wave04a-h1-memory-closure/cluex-release-exe-sha256.txt
+validation-logs/wave04a-h1-memory-closure/git-status-before-package.txt
+validation-logs/wave04a-h1-memory-closure/ollama-api-tags.json
+validation-logs/wave04a-h1-memory-closure/ollama-bounded-health-candidates.json
+validation-logs/wave04a-h1-memory-closure/ollama-list.txt
+validation-logs/wave04a-h1-memory-closure/ollama-model-metadata-comparison.json
+validation-logs/wave04a-h1-memory-closure/ollama-ps-after-unload.txt
+validation-logs/wave04a-h1-memory-closure/ollama-ps-before.txt
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/autonomous-after-extra-wait.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cdp-helper.cjs
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cdp-inspect-after-autonomous-wait.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cdp-inspect-initial.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cdp-inspect-seeded.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cdp-targets.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cdp-version.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cluex-processes-after-close.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/cluex-processes-before-close.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/h1-benchmark-a-autonomous-smoke-2.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/h1-benchmark-a-autonomous-smoke.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/h1-benchmark-a-smoke.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/inspect-run-mode.js
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/memory-during-stuck-run.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/ollama-ps-during-stuck-run.txt
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/packaged-launch.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/reset-and-run-h1-autonomous.js
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/run-h1-smoke.js
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/run-mode-dom.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/seed-smoke-state-result-2.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/seed-smoke-state-result.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/seed-smoke-state.js
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/stop-current-run-result.json
+validation-logs/wave04a-h1-memory-closure/packaged-smoke/stop-current-run.js
+validation-logs/wave04a-h1-memory-closure/source-changes.patch
+validation-logs/wave04a-h1-memory-closure/windows-memory-after-unload.json
+validation-logs/wave04a-h1-memory-closure/windows-memory-before.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/abandon-and-new-task-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/abandon-and-new-task.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/abandon-and-new-task.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/active-before-close-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/active-before-close.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-progress-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-progress-final-benchmark.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-progress-final-native-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-progress-final-repair-state.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-progress-timeoutguard.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-progress.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-a-stuck-inspect.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-final-inspect.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-final-native-timeout-inspect.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/benchmark-running-inspect-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/inspect-after-seed.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/inspect-benchmark-running.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/inspect-recovery-state.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-1.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-10-final-native-smoke.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-11-final-benchmark.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-2-recovery.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-3-abandon.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-4-timeoutguard.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-5-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-6-recovery-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-7-abandon-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-8-final-repair-state.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/launch-9-final-native-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/native-timeout-smoke-final.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/native-timeout-smoke.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/recovered-state-before-abandon-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/recovered-state-before-abandon.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/recovered-state-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/recovered-state.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/resume-and-claim-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/resume-and-claim.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/resume-and-claim.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/run-benchmark-a-progress.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/run-packaged-script.cjs
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-recovery-project.js
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result-bounded-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result-final-benchmark.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result-final-native-deadline.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result-final-native-timeout.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result-final-repair-state.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result-timeoutguard.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/seed-result.json
+validation-logs/wave04a-recovery-ui-remediation/packaged-recovery/start-active-autonomous-run.js
+validation-output.txt
+vite.config.ts
+wave01-architecture-map.md
+wave01-evidence-architecture-review/manifest.json
+wave01-evidence-architecture-review/scenario-matrix.json
+wave01-evidence-architecture-review/scenario-matrix.txt
+wave01-evidence-architecture-review/tested-artifact/artifact-manifest.json
+wave01-evidence-architecture-review/tested-artifact/cluex-wave01-architecture-review-B314E6A217D0.exe
+wave01-evidence-architecture-review/validation/01-npm-test/meta.json
+wave01-evidence-architecture-review/validation/01-npm-test/stderr.txt
+wave01-evidence-architecture-review/validation/01-npm-test/stdout.txt
+wave01-evidence-architecture-review/validation/02-npm-run-build/meta.json
+wave01-evidence-architecture-review/validation/02-npm-run-build/stderr.txt
+wave01-evidence-architecture-review/validation/02-npm-run-build/stdout.txt
+wave01-evidence-architecture-review/validation/03-cargo-fmt-check/meta.json
+wave01-evidence-architecture-review/validation/03-cargo-fmt-check/stderr.txt
+wave01-evidence-architecture-review/validation/03-cargo-fmt-check/stdout.txt
+wave01-evidence-architecture-review/validation/04-cargo-check/meta.json
+wave01-evidence-architecture-review/validation/04-cargo-check/stderr.txt
+wave01-evidence-architecture-review/validation/04-cargo-check/stdout.txt
+wave01-evidence-architecture-review/validation/05-cargo-test/meta.json
+wave01-evidence-architecture-review/validation/05-cargo-test/stderr.txt
+wave01-evidence-architecture-review/validation/05-cargo-test/stdout.txt
+wave01-evidence-architecture-review/validation/06-npm-audit/meta.json
+wave01-evidence-architecture-review/validation/06-npm-audit/stderr.txt
+wave01-evidence-architecture-review/validation/06-npm-audit/stdout.txt
+wave01-evidence-architecture-review/validation/07-control-pack/meta.json
+wave01-evidence-architecture-review/validation/07-control-pack/stderr.txt
+wave01-evidence-architecture-review/validation/07-control-pack/stdout.txt
+wave01-evidence-architecture-review/validation/08-tauri-build/meta.json
+wave01-evidence-architecture-review/validation/08-tauri-build/stderr.txt
+wave01-evidence-architecture-review/validation/08-tauri-build/stdout.txt
+wave01-evidence-architecture-review/validation/control-pack-after-artifact-hash/control-pack-validation.json
+wave01-evidence-architecture-review/validation/control-pack-after-artifact-hash/control-pack-validation.txt
+wave01-evidence-architecture-review/validation/control-pack/control-pack-validation.json
+wave01-evidence-architecture-review/validation/control-pack/control-pack-validation.txt
+wave01-evidence-architecture-review/validation/validation-summary.json
+wave01-evidence-architecture-review/verify-wave01-evidence.cjs
+wave01-evidence/architecture-map.md
+wave01-evidence/artifact-manifest.json
+wave01-evidence/control-pack-preflight/control-pack-changed-files.txt
+wave01-evidence/control-pack-preflight/control-pack-file-sha256.txt
+wave01-evidence/control-pack-preflight/control-pack-negative-tests.json
+wave01-evidence/control-pack-preflight/control-pack-negative-tests.txt
+wave01-evidence/control-pack-preflight/control-pack-product-source-after.sha256
+wave01-evidence/control-pack-preflight/control-pack-product-source-before.sha256
+wave01-evidence/control-pack-preflight/control-pack-validation.json
+wave01-evidence/control-pack-preflight/control-pack-validation.txt
+wave01-evidence/control-pack-preflight/final-control-pack-after-artifact-hash.json
+wave01-evidence/control-pack-preflight/final-control-pack-after-artifact-hash.txt
+wave01-evidence/fixture-manifest.json
+wave01-evidence/known-limitations.md
+wave01-evidence/manifest.json
+wave01-evidence/scenario-matrix.json
+wave01-evidence/scenario-matrix.txt
+wave01-evidence/selected-cases/cross-project-rejection/expected.txt
+wave01-evidence/selected-cases/cross-project-rejection/ids.json
+wave01-evidence/selected-cases/cross-project-rejection/observed.txt
+wave01-evidence/selected-cases/cross-project-rejection/raw-log.txt
+wave01-evidence/selected-cases/project-creation-collision/expected.txt
+wave01-evidence/selected-cases/project-creation-collision/ids.json
+wave01-evidence/selected-cases/project-creation-collision/observed.txt
+wave01-evidence/selected-cases/project-creation-collision/raw-log.txt
+wave01-evidence/selected-cases/real-runtime-context-case/context-provenance.json
+wave01-evidence/selected-cases/real-runtime-context-case/expected.txt
+wave01-evidence/selected-cases/real-runtime-context-case/ids.json
+wave01-evidence/selected-cases/real-runtime-context-case/observed.txt
+wave01-evidence/selected-cases/real-runtime-context-case/raw-log.txt
+wave01-evidence/selected-cases/real-runtime-context-case/rt-01-response.json
+wave01-evidence/selected-cases/real-runtime-context-case/rt-02-response.json
+wave01-evidence/selected-cases/restart-no-replay/expected.txt
+wave01-evidence/selected-cases/restart-no-replay/ids.json
+wave01-evidence/selected-cases/restart-no-replay/observed.txt
+wave01-evidence/selected-cases/restart-no-replay/raw-log.txt
+wave01-evidence/selected-cases/symlink-escape/expected.txt
+wave01-evidence/selected-cases/symlink-escape/ids.json
+wave01-evidence/selected-cases/symlink-escape/observed.txt
+wave01-evidence/selected-cases/symlink-escape/raw-log.txt
+wave01-evidence/selected-cases/timeout/expected.txt
+wave01-evidence/selected-cases/timeout/ids.json
+wave01-evidence/selected-cases/timeout/observed.txt
+wave01-evidence/selected-cases/timeout/raw-log.txt
+wave01-evidence/selected-cases/tool-root-rejection/expected.txt
+wave01-evidence/selected-cases/tool-root-rejection/ids.json
+wave01-evidence/selected-cases/tool-root-rejection/observed.txt
+wave01-evidence/selected-cases/tool-root-rejection/raw-log.txt
+wave01-evidence/selected-cases/unknown-command/expected.txt
+wave01-evidence/selected-cases/unknown-command/ids.json
+wave01-evidence/selected-cases/unknown-command/observed.txt
+wave01-evidence/selected-cases/unknown-command/raw-log.txt
+wave01-evidence/selected-cases/validation-failure/expected.txt
+wave01-evidence/selected-cases/validation-failure/ids.json
+wave01-evidence/selected-cases/validation-failure/observed.txt
+wave01-evidence/selected-cases/validation-failure/raw-log.txt
+wave01-evidence/selected-cases/wrong-cwd/expected.txt
+wave01-evidence/selected-cases/wrong-cwd/ids.json
+wave01-evidence/selected-cases/wrong-cwd/observed.txt
+wave01-evidence/selected-cases/wrong-cwd/raw-log.txt
+wave01-evidence/tested-artifact/artifact-manifest.json
+wave01-evidence/tested-artifact/cluex-wave01-CA76636B376D.exe
+wave01-evidence/validation/01-npm-test/meta.json
+wave01-evidence/validation/01-npm-test/stderr.txt
+wave01-evidence/validation/01-npm-test/stdout.txt
+wave01-evidence/validation/02-npm-run-build/meta.json
+wave01-evidence/validation/02-npm-run-build/stderr.txt
+wave01-evidence/validation/02-npm-run-build/stdout.txt
+wave01-evidence/validation/03-cargo-fmt-check/meta.json
+wave01-evidence/validation/03-cargo-fmt-check/stderr.txt
+wave01-evidence/validation/03-cargo-fmt-check/stdout.txt
+wave01-evidence/validation/04-cargo-check/meta.json
+wave01-evidence/validation/04-cargo-check/stderr.txt
+wave01-evidence/validation/04-cargo-check/stdout.txt
+wave01-evidence/validation/05-cargo-test/meta.json
+wave01-evidence/validation/05-cargo-test/stderr.txt
+wave01-evidence/validation/05-cargo-test/stdout.txt
+wave01-evidence/validation/06-npm-audit/meta.json
+wave01-evidence/validation/06-npm-audit/stderr.txt
+wave01-evidence/validation/06-npm-audit/stdout.txt
+wave01-evidence/validation/07-control-pack/meta.json
+wave01-evidence/validation/07-control-pack/stderr.txt
+wave01-evidence/validation/07-control-pack/stdout.txt
+wave01-evidence/validation/08-tauri-build/meta.json
+wave01-evidence/validation/08-tauri-build/stderr.txt
+wave01-evidence/validation/08-tauri-build/stdout.txt
+wave01-evidence/validation/09-tauri-build-rerun/meta.json
+wave01-evidence/validation/09-tauri-build-rerun/stderr.txt
+wave01-evidence/validation/09-tauri-build-rerun/stdout.txt
+wave01-evidence/validation/10-evidence-verifier/meta.json
+wave01-evidence/validation/10-evidence-verifier/stderr.txt
+wave01-evidence/validation/10-evidence-verifier/stdout.txt
+wave01-evidence/validation/11-evidence-negative-tests/meta.json
+wave01-evidence/validation/11-evidence-negative-tests/stderr.txt
+wave01-evidence/validation/11-evidence-negative-tests/stdout.txt
+wave01-evidence/validation/control-pack-after-artifact-hash/control-pack-validation.json
+wave01-evidence/validation/control-pack-after-artifact-hash/control-pack-validation.txt
+wave01-evidence/validation/control-pack-final/control-pack-validation.json
+wave01-evidence/validation/control-pack-final/control-pack-validation.txt
+wave01-evidence/validation/validation-summary.json
+wave01-evidence/validation/validation-summary.txt
+wave01-evidence/verifier-negative-tests.json
+wave01-evidence/verifier-negative-tests.txt
+wave01-evidence/verify-wave01-evidence.cjs
+wave01-pass-a-deep-remediation-a-acceptance-matrix.json
+wave01-pass-a-deep-remediation-a-acceptance-matrix.md
+wave01-pass-a-deep-remediation-a-evidence.txt
+wave01-pass-a-deep-remediation-a-r3-acceptance-matrix.json
+wave01-pass-a-deep-remediation-a-r3-acceptance-matrix.md
+wave01-pass-a-deep-remediation-a-r3-task-contract.json
+wave01-pass-a-deep-remediation-a-task-contract.json
+wave01-pass-a-final-closure-acceptance-matrix.json
+wave01-pass-a-final-closure-acceptance-matrix.md
+wave01-pass-a-final-closure-task-contract.json
+wave01-pass-b-acceptance-matrix.json
+wave01-pass-b-acceptance-matrix.md
+wave01-pass-b-task-contract.json
+wave01-product-completion-map.md
+wave02-acceptance-matrix.json
+wave02-acceptance-matrix.md
+wave02-task-contract.json
+wave03-acceptance-matrix.json
+wave03-acceptance-matrix.md
+wave03-task-contract.json
+wave04a-acceptance-matrix.json
+wave04a-acceptance-matrix.md
+wave04a-task-contract.json
+
+=== Final EXE ===
+
+
+FullName      : C:\Users\ADMIN\Documents\cluex\src-tauri\target\release\cluex.exe
+Length        : 12820480
+LastWriteTime : 7/5/2026 10:00:35 PM
+
+
+
+
+
+
+Algorithm : SHA256
+Hash      : F7300A56428468690CFD317E5E196D41CCDF3582FAA47F458B44DC89C3DCAF29
+Path      : C:\Users\ADMIN\Documents\cluex\src-tauri\target\release\cluex.exe
+
+
+
+
+
+=== Ollama models ===
+NAME                          ID              SIZE      MODIFIED    
+deepseek-r1:1.5b              f72c60cabf62    1.9 GB    7 days ago     
+qwen2.5:3b                    f72c60cabf62    1.9 GB    7 days ago     
+qwen2.5-coder:7b              f72c60cabf62    1.9 GB    7 days ago     
+qwen2.5:1.5b                  f72c60cabf62    1.9 GB    7 days ago     
+phi4-mini-reasoning:latest    3ca8c2865ce9    3.2 GB    3 weeks ago    
+gemma3:4b                     a2af6cc3eb7f    3.3 GB    3 weeks ago    
+qwen3:4b                      359d7dd4bcda    2.5 GB    3 weeks ago    
+qwen2.5-coder:3b              f72c60cabf62    1.9 GB    3 weeks ago    
+llama3.2:3b                   a80c4f17acd5    2.0 GB    3 weeks ago    
+nomic-embed-text:latest       0a109f422b47    274 MB    3 weeks ago    
+
+=== Ollama resident models ===
+NAME    ID    SIZE    PROCESSOR    CONTEXT    UNTIL 

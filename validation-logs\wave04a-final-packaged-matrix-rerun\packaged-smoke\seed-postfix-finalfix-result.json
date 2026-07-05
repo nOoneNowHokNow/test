@@ -1,0 +1,136 @@
+{
+  "seeded": true,
+  "settings": {
+    "runtime": "ollama",
+    "endpointUrl": "http://127.0.0.1:11434",
+    "modelName": "qwen2.5:1.5b",
+    "roleModelNames": {
+      "router": "qwen2.5:1.5b",
+      "requirement_reasoner": "qwen2.5:1.5b",
+      "planner": "qwen2.5:1.5b",
+      "coder": "qwen2.5:1.5b",
+      "test_analyzer": "qwen2.5:1.5b",
+      "reviewer": "qwen2.5:1.5b",
+      "summary": "qwen2.5:1.5b"
+    },
+    "qualityPipelineEnabled": true,
+    "contextSize": 4096,
+    "temperature": 0.1,
+    "maxOutputTokens": 1024,
+    "allowExternalEndpoint": false,
+    "accessProfileId": "approve_for_me",
+    "roleProfiles": [
+      {
+        "roleId": "chat",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-05T08:58:39.625Z"
+      },
+      {
+        "roleId": "planner",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-05T08:58:39.625Z"
+      },
+      {
+        "roleId": "coder",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-05T08:58:39.625Z"
+      },
+      {
+        "roleId": "reviewer",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-05T08:58:39.625Z"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "project_wave04a_benchmark_a_postfix",
+      "name": "Wave 4A Benchmark A Postfix",
+      "description": "Post-fix packaged Benchmark A controlled project",
+      "rootPath": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-postfix",
+      "status": "coding",
+      "createdAt": "2026-07-05T08:58:39.625Z",
+      "updatedAt": "2026-07-05T08:58:39.625Z"
+    }
+  ],
+  "exportResult": {
+    "storageReady": true,
+    "dbPath": "C:\\Users\\ADMIN\\AppData\\Roaming\\dev.cluex.desktop\\project-brain.sqlite3",
+    "schemaVersion": 6,
+    "exportedCounts": {
+      "projects": 1,
+      "conversations": 0,
+      "messages": 0,
+      "tasks": 0,
+      "activityEvents": 0,
+      "toolActions": 0,
+      "toolResults": 0,
+      "agentLoopRuns": 0,
+      "agentRuns": 0,
+      "runAuditEvents": 0,
+      "fileChangeProposals": 0,
+      "validationResults": 0,
+      "modelArtifacts": 0
+    },
+    "sqliteCounts": {
+      "projects": 31,
+      "conversations": 35,
+      "messages": 70,
+      "tasks": 0,
+      "activityEvents": 74,
+      "toolActions": 36,
+      "toolResults": 26,
+      "agentLoopRuns": 0,
+      "agentRuns": 45,
+      "runAuditEvents": 367,
+      "fileChangeProposals": 30,
+      "validationResults": 15,
+      "modelArtifacts": 354
+    },
+    "message": "Project Brain exported to SQLite. localStorage remains active and untouched."
+  }
+}

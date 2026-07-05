@@ -1,0 +1,13 @@
+{
+  "elapsedMs": 5288,
+  "result": {
+    "requestId": "native_timeout_smoke_1783263674276",
+    "outcome": "total_timeout",
+    "errorCode": "total_timeout",
+    "safeMessage": "The model response exceeded the configured timeout.",
+    "diagnosticSummary": "Ollama stream exceeded the configured total timeout of 5000 ms.",
+    "retryable": true,
+    "firstTokenLatencyMs": null,
+    "totalDurationMs": 5281
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "href": "http://tauri.localhost/",
+  "title": "Cluex",
+  "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A H1 Memory Smoke\ncoding\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nlocalStorage\nProject\nWave 4A H1 Memory Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke\nSelect project\nWave 4A H1 Memory Smoke\nNew project\nArchive\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details",
+  "tauriKeys": [],
+  "tauriInternals": [
+    "plugins"
+  ],
+  "localStorage": {
+    "cluex.projectBrain.storageMode.v1": "{\"mode\":\"localStorage\",\"updatedAt\":\"2026-07-04T19:55:31.147Z\"}",
+    "cluex.localModelSettings.v1": "{\"runtime\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelName\":\"qwen2.5:1.5b\",\"roleModelNames\":{\"router\":\"qwen2.5:1.5b\",\"requirement_reasoner\":\"qwen2.5:1.5b\",\"planner\":\"qwen2.5:1.5b\",\"coder\":\"qwen2.5:1.5b\",\"test_analyzer\":\"qwen2.5:1.5b\",\"reviewer\":\"qwen2.5:1.5b\",\"summary\":\"qwen2.5:1.5b\"},\"qualityPipelineEnabled\":true,\"contextSize\":4096,\"temperature\":0.1,\"maxOutputTokens\":1024,\"allowExternalEndpoint\":false,\"accessProfileId\":\"approve_for_me\",\"roleProfiles\":[{\"roleId\":\"chat\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:55:31.147Z\"},{\"roleId\":\"planner\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:55:31.147Z\"},{\"roleId\":\"coder\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:55:31.147Z\"},{\"roleId\":\"reviewer\",\"providerId\":\"ollama\",\"endpointUrl\":\"http://127.0.0.1:11434\",\"modelId\":\"qwen2.5:1.5b\",\"enabled\":true,\"contextLimit\":4096,\"outputLimit\":1024,\"temperature\":0.1,\"firstTokenTimeoutMs\":30000,\"totalTimeoutMs\":180000,\"maxAttempts\":1,\"memoryClass\":\"small\",\"lastHealthState\":\"unknown\",\"updatedAt\":\"2026-07-04T19:55:31.147Z\"}]}",
+    "cluex.projectBrain.v1": "{\"projects\":[{\"id\":\"project_wave04a_h1_smoke\",\"name\":\"Wave 4A H1 Memory Smoke\",\"description\":\"Packaged H1 smoke project\",\"rootPath\":\"C:\\\\Users\\\\ADMIN\\\\Documents\\\\cluex-wave04a-h1-smoke\",\"status\":\"coding\",\"createdAt\":\"2026-07-04T19:55:31.147Z\",\"updatedAt\":\"2026-07-04T19:55:31.147Z\"}],\"conversations\":[],\"messages\":[],\"tasks\":[],\"activityEvents\":[],\"toolActions\":[],\"toolResults\":[],\"agentLoopRuns\":[],\"agentRuns\":[],\"runAuditEvents\":[],\"fileChangeProposals\":[],\"validationResults\":[],\"modelArtifacts\":[],\"automationDefinitions\":[],\"agentJobs\":[],\"roleEvaluations\":[]}"
+  },
+  "buttons": [
+    {
+      "index": 0,
+      "text": "New task",
+      "disabled": false
+    },
+    {
+      "index": 1,
+      "text": "New Task",
+      "disabled": false
+    },
+    {
+      "index": 2,
+      "text": "Projects",
+      "disabled": false
+    },
+    {
+      "index": 3,
+      "text": "History",
+      "disabled": false
+    },
+    {
+      "index": 4,
+      "text": "Settings",
+      "disabled": false
+    },
+    {
+      "index": 5,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 6,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 7,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 8,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 9,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 10,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 11,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 12,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 13,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 14,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 15,
+      "text": "Wave 4A H1 Memory Smoke\ncoding",
+      "disabled": false
+    },
+    {
+      "index": 16,
+      "text": "New project",
+      "disabled": false
+    },
+    {
+      "index": 17,
+      "text": "Archive",
+      "disabled": false
+    },
+    {
+      "index": 18,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "index": 19,
+      "text": "",
+      "disabled": true
+    }
+  ],
+  "textareas": [
+    {
+      "index": 0,
+      "value": "",
+      "placeholder": "Tell Cluex what to do..."
+    }
+  ]
+}
