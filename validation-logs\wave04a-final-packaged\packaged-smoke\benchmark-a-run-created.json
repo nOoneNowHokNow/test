@@ -1,0 +1,113 @@
+{
+  "input": {
+    "mode": "autonomous",
+    "permission": "approve_for_me",
+    "task": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, include semantic HTML shell, include product list area, include add product form, include edit product behavior, include delete product behavior, include stock quantity display, include low stock warning, include search filter, include category filter, include sales summary area, include localStorage persistence in the generated demo only, include responsive CSS, include accessible labels, include empty state, include sample data button, include CSV export button, include validation messages, include README.md usage notes, run npm test for validation when safe",
+    "sendDisabled": false
+  },
+  "click": {
+    "disabled": false,
+    "text": ""
+  },
+  "snapshot": {
+    "uiText": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Packaged Smoke\ncoding\nCluex MVP\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nAutonomous task graph persisted; approval required before execution.\nlocalStorage\nProject\nWave 4A Packaged Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\nSelect project\nWave 4A Packaged Smoke\nCluex MVP\nNew project\nArchive\nRemove\nYou\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, include semantic HTML shell, include product list area, include add product form, include edit product behavior, include delete product behavior, include stock quantity display, include low stock warning, include search filter, include category filter, include sales summary area, include localStorage persistence in the generated demo only, include responsive CSS, include accessible labels, include empty state, include sample data button, include CSV export button, include validation messages, include README.md usage notes, run npm test for validation when safe\n\nCluex\n\nAutonomous task graph created and stored in Project Brain. Approve the scope and policy before Cluex runs any leaf task.\n\nCurrent task activity\n0s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, include semantic HTML shell, include product list area, include add product form, include edit product behavior, include delete product behavior, include stock quantity display, include low stock warning, include search filter, include category filter, include sales summary area, include localStorage persistence in the generated demo only, include responsive CSS, include accessible labels, include empty state, include sample data button, include CSV export button, include validation messages, include README.md usage notes, run npm test for validation when safe\nwaiting_approval\nchat\nqwen2.5:3b\nollama / fallback_estimate\nmodel_may_be_slow\nplanner\nqwen2.5:3b\nollama / fallback_estimate\nmodel_may_be_slow\ncoder\nqwen2.5-coder:3b\nollama / fallback_estimate\nmodel_may_be_slow\nreviewer\nqwen2.5-coder:7b\nollama / fallback_estimate\nmodel_may_be_slow\n0/23 leaves\ngraph v1\n0 ready\n0 checkpoints\nphase: pending\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nAutonomous task graph persisted; approval required before execution.\nWaiting for approval\nAdvanced details",
+    "runCount": 1,
+    "run": {
+      "id": "run_mr6m0i1b",
+      "status": "waiting_for_approval",
+      "mode": "autonomous",
+      "pipelineMode": "autonomous",
+      "summary": "Autonomous task graph is waiting for explicit scope approval.",
+      "instruction": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, include semantic HTML "
+    },
+    "payload": {
+      "kind": "cluex.autonomousRun",
+      "status": "waiting_approval",
+      "leafCount": 23,
+      "maxLeafTasks": 60,
+      "requirementCount": 20,
+      "readyQueueLength": 0,
+      "checkpointCount": 0,
+      "firstLeaves": [
+        {
+          "title": "Extract requirements",
+          "status": "waiting_approval",
+          "dependsOn": [],
+          "roleId": "planner"
+        },
+        {
+          "title": "Plan safe implementation",
+          "status": "waiting_approval",
+          "dependsOn": [
+            "leaf_9af3d5ac"
+          ],
+          "roleId": "planner"
+        },
+        {
+          "title": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "status": "waiting_approval",
+          "dependsOn": [
+            "leaf_fc5756ec"
+          ],
+          "roleId": "coder"
+        },
+        {
+          "title": "Implement: include semantic HTML shell",
+          "status": "waiting_approval",
+          "dependsOn": [
+            "leaf_16ce5d3b"
+          ],
+          "roleId": "coder"
+        },
+        {
+          "title": "Implement: include product list area",
+          "status": "waiting_approval",
+          "dependsOn": [
+            "leaf_956b76ba"
+          ],
+          "roleId": "coder"
+        },
+        {
+          "title": "Implement: include add product form",
+          "status": "waiting_approval",
+          "dependsOn": [
+            "leaf_1e828030"
+          ],
+          "roleId": "coder"
+        }
+      ]
+    },
+    "buttons": [
+      {
+        "i": 24,
+        "text": "Approve scope",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "i": 25,
+        "text": "Run next leaf",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "i": 26,
+        "text": "Pause",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "i": 27,
+        "text": "Resume",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "i": 28,
+        "text": "Stop",
+        "aria": null,
+        "disabled": false
+      }
+    ]
+  }
+}

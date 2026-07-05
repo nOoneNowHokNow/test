@@ -1,0 +1,50 @@
+{
+  "approve": {
+    "exists": true,
+    "disabled": false
+  },
+  "snapshot": {
+    "uiText": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Packaged Smoke\ncoding\nCluex MVP\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nAutonomous task graph persisted; approval required before execution.\nlocalStorage\nProject\nWave 4A Packaged Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\nSelect project\nWave 4A Packaged Smoke\nCluex MVP\nNew project\nArchive\nRemove\nYou\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, include semantic HTML shell, include product list area, include add product form, include edit product behavior, include delete product behavior, include stock quantity display, include low stock warning, include search filter, include category filter, include sales summary area, include localStorage persistence in the generated demo only, include responsive CSS, include accessible labels, include empty state, include sample data button, include CSV export button, include validation messages, include README.md usage notes, run npm test for validation when safe\n\nCluex\n\nAutonomous task graph created and stored in Project Brain. Approve the scope and policy before Cluex runs any leaf task.\n\nCurrent task activity\n1m 5s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, include semantic HTML shell, include product list area, include add product form, include edit product behavior, include delete product behavior, include stock quantity display, include low stock warning, include search filter, include category filter, include sales summary area, include localStorage persistence in the generated demo only, include responsive CSS, include accessible labels, include empty state, include sample data button, include CSV export button, include validation messages, include README.md usage notes, run npm test for validation when safe\nqueued\nchat\nqwen2.5:3b\nollama / fallback_estimate\nmodel_may_be_slow\nplanner\nqwen2.5:3b\nollama / fallback_estimate\nmodel_may_be_slow\ncoder\nqwen2.5-coder:3b\nollama / fallback_estimate\nmodel_may_be_slow\nreviewer\nqwen2.5-coder:7b\nollama / fallback_estimate\nmodel_may_be_slow\n0/23 leaves\ngraph v2\n1 ready\n1 checkpoints\nphase: pending\nCurrent leaf\nExtract requirements\nready\nvalidation: pending\nreviewer: pending\n\nLast checkpoint: scope_approved - User approved autonomous scope and side-effect policy.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nAutonomous task graph persisted; approval required before execution.\nWaiting for approval\nAdvanced details",
+    "run": {
+      "id": "run_mr6m0i1b",
+      "status": "queued",
+      "summary": "Autonomous run queued."
+    },
+    "payload": {
+      "status": "queued",
+      "readyQueueLength": 1,
+      "checkpointCount": 1,
+      "leafStatuses": {
+        "ready": 1,
+        "queued": 22
+      }
+    },
+    "buttons": [
+      {
+        "i": 24,
+        "text": "Approve scope",
+        "disabled": true
+      },
+      {
+        "i": 25,
+        "text": "Run next leaf",
+        "disabled": false
+      },
+      {
+        "i": 26,
+        "text": "Pause",
+        "disabled": false
+      },
+      {
+        "i": 27,
+        "text": "Resume",
+        "disabled": true
+      },
+      {
+        "i": 28,
+        "text": "Stop",
+        "disabled": false
+      }
+    ]
+  }
+}

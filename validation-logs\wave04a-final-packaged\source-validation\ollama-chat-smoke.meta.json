@@ -1,0 +1,5 @@
+{
+    "exitCode":  0,
+    "command":  "Invoke-RestMethod Ollama /v1/chat/completions qwen2.5-coder:3b",
+    "endedAt":  "2026-07-04T16:57:42.2450461Z"
+}

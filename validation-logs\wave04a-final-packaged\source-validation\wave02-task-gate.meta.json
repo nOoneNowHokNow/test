@@ -1,0 +1,5 @@
+{
+    "exitCode":  0,
+    "command":  "node tools/check-task-gate.mjs wave02-task-contract.json wave02-acceptance-matrix.json",
+    "endedAt":  "2026-07-04T16:54:45.5425724Z"
+}

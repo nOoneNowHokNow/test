@@ -1,0 +1,33 @@
+{
+  "url": "http://tauri.localhost/",
+  "title": "Cluex",
+  "storageMode": null,
+  "selectedProjectId": null,
+  "memory": {
+    "availableMemoryBytes": 6330454016,
+    "capturedAtUnixMs": 1783240479181,
+    "source": "windows-global-memory-status-ex",
+    "totalMemoryBytes": 17043533824
+  },
+  "sendDisabled": true,
+  "statusText": [
+    "W7 interruption before validation final",
+    "W7 interruption before validation final",
+    "W5 validation failure final",
+    "SQLite active",
+    "W7 interruption before validation final",
+    "W7 interruption before validation final",
+    "W5 validation failure final",
+    "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.",
+    "Classifying the task and checking the active project.",
+    "Reading the active project",
+    "Validation has not run yet.",
+    "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.",
+    "1 checkpoints",
+    "validation: pending",
+    "Last checkpoint: scope_approved - User approved autonomous scope and side-effect policy.",
+    "Pause",
+    "Resume"
+  ],
+  "brainSummary": null
+}

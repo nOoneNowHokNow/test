@@ -1,0 +1,8 @@
+{
+    "done":  true,
+    "endedAt":  "2026-07-04T15:15:46.0674324Z",
+    "exitCode":  0,
+    "command":  "ollama api chat qwen2.5-coder:3b",
+    "responsePreview":  "ready",
+    "model":  "qwen2.5-coder:3b"
+}

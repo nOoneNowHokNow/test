@@ -1,0 +1,15 @@
+{
+    "value":  [
+                  {
+                      "description":  "",
+                      "devtoolsFrontendUrl":  "https://aka.ms/docs-landing-page/serve_rev/@d8414318246f5132427f455636044b6f79c4e03f/inspector.html?ws=127.0.0.1:9222/devtools/page/241B93D307EF246CC4BD6AE6982B54C6",
+                      "faviconUrl":  "http://tauri.localhost/brand/cluex-logo-dark.jpg",
+                      "id":  "241B93D307EF246CC4BD6AE6982B54C6",
+                      "title":  "Cluex",
+                      "type":  "page",
+                      "url":  "http://tauri.localhost/",
+                      "webSocketDebuggerUrl":  "ws://127.0.0.1:9222/devtools/page/241B93D307EF246CC4BD6AE6982B54C6"
+                  }
+              ],
+    "Count":  1
+}

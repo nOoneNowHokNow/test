@@ -1,0 +1,1025 @@
+{
+  "prompt": "Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.",
+  "beforeSend": {
+    "label": "before-send",
+    "memory": {
+      "label": "before-send",
+      "availableMemoryMb": 8334,
+      "totalMemoryMb": 16254,
+      "source": "windows-global-memory-status-ex",
+      "capturedAtUnixMs": 1783241251269
+    },
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nSettings saved locally\nSQLite active\nProject\nWave 4A Benchmark A Postfix\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-postfix\nSelect project\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nSettings saved locally\nAdvanced details",
+    "run": {
+      "id": "run_mr7j8rhy",
+      "status": "running",
+      "summary": "Autonomous run running.",
+      "payloadStatus": "running",
+      "readyQueueLength": 0,
+      "checkpointCount": 2,
+      "activeModelJobCount": 1,
+      "roleProfiles": [
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "chat:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "chat",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "planner:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "planner",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "coder:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "coder",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "reviewer:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "reviewer",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        }
+      ],
+      "leafStatuses": {
+        "running": 1,
+        "queued": 10
+      },
+      "leaves": [
+        {
+          "id": "leaf_867bc37",
+          "title": "Extract requirements",
+          "status": "running",
+          "attempt": 1,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_caeaa0df",
+          "title": "Plan safe implementation",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4e2b0bba",
+          "title": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_3975c667",
+          "title": "Implement: create package.json with an npm test script",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_9e0a9091",
+          "title": "Implement: include accessible controls",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_e4ca194b",
+          "title": "Implement: localStorage persistence in the generated demo only",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4ee998de",
+          "title": "Implement: search/filter behavior",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_d7a4564",
+          "title": "Implement: CSV export",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_54c5f43",
+          "title": "Implement: README usage notes",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_81690e0c",
+          "title": "Implement: run npm test for validation.",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_c343c721",
+          "title": "Validate and review final state",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        }
+      ],
+      "checkpoints": [
+        {
+          "createdAt": "2026-07-05T08:31:58.884Z",
+          "evidenceIds": [
+            "grant_run_mr7j8rhy_mr7j8s6c"
+          ],
+          "graphVersion": 2,
+          "id": "checkpoint_1fd770b8",
+          "runId": "run_mr7j8rhy",
+          "summary": "User approved autonomous scope and side-effect policy.",
+          "type": "scope_approved"
+        },
+        {
+          "createdAt": "2026-07-05T08:32:00.968Z",
+          "evidenceIds": [
+            "call_d1854f92"
+          ],
+          "graphVersion": 3,
+          "id": "checkpoint_6d2bb119",
+          "runId": "run_mr7j8rhy",
+          "summary": "Claimed Extract requirements for planner.",
+          "taskId": "leaf_867bc37",
+          "type": "task_claimed"
+        }
+      ],
+      "modelCallLedger": [
+        {
+          "endpointUrl": "http://127.0.0.1:11434",
+          "id": "call_d1854f92",
+          "modelId": "qwen2.5:1.5b",
+          "outputTokenBudget": 1000,
+          "promptTokenEstimate": 1000,
+          "providerId": "ollama",
+          "roleId": "planner",
+          "startedAt": "2026-07-05T08:32:00.968Z",
+          "status": "scheduled",
+          "taskId": "leaf_867bc37"
+        }
+      ]
+    },
+    "toolActions": [],
+    "toolResults": [],
+    "activityEvents": []
+  },
+  "afterCreate": {
+    "label": "after-create-timeout",
+    "memory": {
+      "label": "after-create-timeout",
+      "availableMemoryMb": 8385,
+      "totalMemoryMb": 16254,
+      "source": "windows-global-memory-status-ex",
+      "capturedAtUnixMs": 1783241282839
+    },
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nAutonomous task graph persisted with 10 installed model metadata records and 8326 MB available.\nSQLite active\nProject\nWave 4A Benchmark A Postfix\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-postfix\nSelect project\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nYou\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\n\nCluex\n\nAutonomous task graph created and stored in Project Brain. Approve the scope and policy before Cluex runs any leaf task.\n\nCurrent task activity\n0s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\nwaiting_approval\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/11 leaves\ngraph v1\n0 ready\n0 checkpoints\nphase: pending\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nAutonomous task graph persisted with 10 installed model metadata records and 8326 MB available.\nWaiting for approval\nAdvanced details",
+    "run": {
+      "id": "run_mr7j8rhy",
+      "status": "running",
+      "summary": "Autonomous run running.",
+      "payloadStatus": "running",
+      "readyQueueLength": 0,
+      "checkpointCount": 2,
+      "activeModelJobCount": 1,
+      "roleProfiles": [
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "chat:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "chat",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "planner:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "planner",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "coder:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "coder",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "reviewer:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "reviewer",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        }
+      ],
+      "leafStatuses": {
+        "running": 1,
+        "queued": 10
+      },
+      "leaves": [
+        {
+          "id": "leaf_867bc37",
+          "title": "Extract requirements",
+          "status": "running",
+          "attempt": 1,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_caeaa0df",
+          "title": "Plan safe implementation",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4e2b0bba",
+          "title": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_3975c667",
+          "title": "Implement: create package.json with an npm test script",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_9e0a9091",
+          "title": "Implement: include accessible controls",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_e4ca194b",
+          "title": "Implement: localStorage persistence in the generated demo only",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4ee998de",
+          "title": "Implement: search/filter behavior",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_d7a4564",
+          "title": "Implement: CSV export",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_54c5f43",
+          "title": "Implement: README usage notes",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_81690e0c",
+          "title": "Implement: run npm test for validation.",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_c343c721",
+          "title": "Validate and review final state",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        }
+      ],
+      "checkpoints": [
+        {
+          "createdAt": "2026-07-05T08:31:58.884Z",
+          "evidenceIds": [
+            "grant_run_mr7j8rhy_mr7j8s6c"
+          ],
+          "graphVersion": 2,
+          "id": "checkpoint_1fd770b8",
+          "runId": "run_mr7j8rhy",
+          "summary": "User approved autonomous scope and side-effect policy.",
+          "type": "scope_approved"
+        },
+        {
+          "createdAt": "2026-07-05T08:32:00.968Z",
+          "evidenceIds": [
+            "call_d1854f92"
+          ],
+          "graphVersion": 3,
+          "id": "checkpoint_6d2bb119",
+          "runId": "run_mr7j8rhy",
+          "summary": "Claimed Extract requirements for planner.",
+          "taskId": "leaf_867bc37",
+          "type": "task_claimed"
+        }
+      ],
+      "modelCallLedger": [
+        {
+          "endpointUrl": "http://127.0.0.1:11434",
+          "id": "call_d1854f92",
+          "modelId": "qwen2.5:1.5b",
+          "outputTokenBudget": 1000,
+          "promptTokenEstimate": 1000,
+          "providerId": "ollama",
+          "roleId": "planner",
+          "startedAt": "2026-07-05T08:32:00.968Z",
+          "status": "scheduled",
+          "taskId": "leaf_867bc37"
+        }
+      ]
+    },
+    "toolActions": [],
+    "toolResults": [],
+    "activityEvents": []
+  },
+  "afterApprove": {
+    "label": "after-approve",
+    "memory": {
+      "label": "after-approve",
+      "availableMemoryMb": 8311,
+      "totalMemoryMb": 16254,
+      "source": "windows-global-memory-status-ex",
+      "capturedAtUnixMs": 1783241284906
+    },
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nAutonomous task graph persisted with 10 installed model metadata records and 8326 MB available.\nSQLite active\nProject\nWave 4A Benchmark A Postfix\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-postfix\nSelect project\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nYou\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\n\nCluex\n\nAutonomous task graph created and stored in Project Brain. Approve the scope and policy before Cluex runs any leaf task.\n\nCurrent task activity\n32s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\nqueued\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/11 leaves\ngraph v2\n1 ready\n1 checkpoints\nphase: pending\nCurrent leaf\nExtract requirements\nready\nvalidation: pending\nreviewer: pending\n\nLast checkpoint: scope_approved - User approved autonomous scope and side-effect policy.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nAutonomous task graph persisted with 10 installed model metadata records and 8326 MB available.\nWaiting for approval\nAdvanced details",
+    "run": {
+      "id": "run_mr7j8rhy",
+      "status": "running",
+      "summary": "Autonomous run running.",
+      "payloadStatus": "running",
+      "readyQueueLength": 0,
+      "checkpointCount": 2,
+      "activeModelJobCount": 1,
+      "roleProfiles": [
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "chat:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "chat",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "planner:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "planner",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "coder:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "coder",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "reviewer:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "reviewer",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        }
+      ],
+      "leafStatuses": {
+        "running": 1,
+        "queued": 10
+      },
+      "leaves": [
+        {
+          "id": "leaf_867bc37",
+          "title": "Extract requirements",
+          "status": "running",
+          "attempt": 1,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_caeaa0df",
+          "title": "Plan safe implementation",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4e2b0bba",
+          "title": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_3975c667",
+          "title": "Implement: create package.json with an npm test script",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_9e0a9091",
+          "title": "Implement: include accessible controls",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_e4ca194b",
+          "title": "Implement: localStorage persistence in the generated demo only",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4ee998de",
+          "title": "Implement: search/filter behavior",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_d7a4564",
+          "title": "Implement: CSV export",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_54c5f43",
+          "title": "Implement: README usage notes",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_81690e0c",
+          "title": "Implement: run npm test for validation.",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_c343c721",
+          "title": "Validate and review final state",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        }
+      ],
+      "checkpoints": [
+        {
+          "createdAt": "2026-07-05T08:31:58.884Z",
+          "evidenceIds": [
+            "grant_run_mr7j8rhy_mr7j8s6c"
+          ],
+          "graphVersion": 2,
+          "id": "checkpoint_1fd770b8",
+          "runId": "run_mr7j8rhy",
+          "summary": "User approved autonomous scope and side-effect policy.",
+          "type": "scope_approved"
+        },
+        {
+          "createdAt": "2026-07-05T08:32:00.968Z",
+          "evidenceIds": [
+            "call_d1854f92"
+          ],
+          "graphVersion": 3,
+          "id": "checkpoint_6d2bb119",
+          "runId": "run_mr7j8rhy",
+          "summary": "Claimed Extract requirements for planner.",
+          "taskId": "leaf_867bc37",
+          "type": "task_claimed"
+        }
+      ],
+      "modelCallLedger": [
+        {
+          "endpointUrl": "http://127.0.0.1:11434",
+          "id": "call_d1854f92",
+          "modelId": "qwen2.5:1.5b",
+          "outputTokenBudget": 1000,
+          "promptTokenEstimate": 1000,
+          "providerId": "ollama",
+          "roleId": "planner",
+          "startedAt": "2026-07-05T08:32:00.968Z",
+          "status": "scheduled",
+          "taskId": "leaf_867bc37"
+        }
+      ]
+    },
+    "toolActions": [],
+    "toolResults": [],
+    "activityEvents": []
+  },
+  "afterFirstLeaf": {
+    "label": "after-first-leaf-timeout",
+    "memory": {
+      "label": "after-first-leaf-timeout",
+      "availableMemoryMb": 6334,
+      "totalMemoryMb": 16254,
+      "source": "windows-global-memory-status-ex",
+      "capturedAtUnixMs": 1783241526412
+    },
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nAutonomous task graph persisted with 10 installed model metadata records and 8326 MB available.\nSQLite active\nProject\nWave 4A Benchmark A Postfix\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-benchmark-a-postfix\nSelect project\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nYou\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\n\nCluex\n\nAutonomous task graph created and stored in Project Brain. Approve the scope and policy before Cluex runs any leaf task.\n\nCurrent task activity\n32s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A Benchmark A packaged run: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\nqueued\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/11 leaves\ngraph v2\n1 ready\n1 checkpoints\nphase: pending\nCurrent leaf\nExtract requirements\nready\nvalidation: pending\nreviewer: pending\n\nLast checkpoint: scope_approved - User approved autonomous scope and side-effect policy.\n\nwrite_file requires content or contentPreview.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nAutonomous task graph persisted with 10 installed model metadata records and 8326 MB available.\nWaiting for approval\nAdvanced details",
+    "run": {
+      "id": "run_mr7j8rhy",
+      "status": "running",
+      "summary": "Autonomous run running.",
+      "payloadStatus": "running",
+      "readyQueueLength": 0,
+      "checkpointCount": 2,
+      "activeModelJobCount": 1,
+      "roleProfiles": [
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "chat:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "chat",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "planner:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "planner",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "coder:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "coder",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        },
+        {
+          "capabilities": {
+            "chat": "supported",
+            "coding": "unknown",
+            "estimatedMemoryMb": 1841,
+            "localOnly": true,
+            "planning": "unknown",
+            "reviewing": "unknown",
+            "source": "provider_metadata"
+          },
+          "contextLimit": 4096,
+          "displayName": "reviewer:qwen2.5:1.5b",
+          "enabled": true,
+          "endpointUrl": "http://127.0.0.1:11434",
+          "firstTokenTimeoutMs": 30000,
+          "lastHealthState": "unknown",
+          "maxAttempts": 1,
+          "memoryClass": "small",
+          "modelId": "qwen2.5:1.5b",
+          "outputLimit": 1024,
+          "providerId": "ollama",
+          "resourceState": "model_recommended",
+          "roleId": "reviewer",
+          "temperature": 0.1,
+          "totalTimeoutMs": 180000,
+          "updatedAt": "2026-07-05T08:30:55.173Z"
+        }
+      ],
+      "leafStatuses": {
+        "running": 1,
+        "queued": 10
+      },
+      "leaves": [
+        {
+          "id": "leaf_867bc37",
+          "title": "Extract requirements",
+          "status": "running",
+          "attempt": 1,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_caeaa0df",
+          "title": "Plan safe implementation",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4e2b0bba",
+          "title": "Implement: Wave 4A Benchmark A packaged run: create a tiny inventory demo in index.html",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_3975c667",
+          "title": "Implement: create package.json with an npm test script",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_9e0a9091",
+          "title": "Implement: include accessible controls",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_e4ca194b",
+          "title": "Implement: localStorage persistence in the generated demo only",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_4ee998de",
+          "title": "Implement: search/filter behavior",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_d7a4564",
+          "title": "Implement: CSV export",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_54c5f43",
+          "title": "Implement: README usage notes",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_81690e0c",
+          "title": "Implement: run npm test for validation.",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        },
+        {
+          "id": "leaf_c343c721",
+          "title": "Validate and review final state",
+          "status": "queued",
+          "attempt": 0,
+          "maxAttempts": 2
+        }
+      ],
+      "checkpoints": [
+        {
+          "createdAt": "2026-07-05T08:31:58.884Z",
+          "evidenceIds": [
+            "grant_run_mr7j8rhy_mr7j8s6c"
+          ],
+          "graphVersion": 2,
+          "id": "checkpoint_1fd770b8",
+          "runId": "run_mr7j8rhy",
+          "summary": "User approved autonomous scope and side-effect policy.",
+          "type": "scope_approved"
+        },
+        {
+          "createdAt": "2026-07-05T08:32:00.968Z",
+          "evidenceIds": [
+            "call_d1854f92"
+          ],
+          "graphVersion": 3,
+          "id": "checkpoint_6d2bb119",
+          "runId": "run_mr7j8rhy",
+          "summary": "Claimed Extract requirements for planner.",
+          "taskId": "leaf_867bc37",
+          "type": "task_claimed"
+        }
+      ],
+      "modelCallLedger": [
+        {
+          "endpointUrl": "http://127.0.0.1:11434",
+          "id": "call_d1854f92",
+          "modelId": "qwen2.5:1.5b",
+          "outputTokenBudget": 1000,
+          "promptTokenEstimate": 1000,
+          "providerId": "ollama",
+          "roleId": "planner",
+          "startedAt": "2026-07-05T08:32:00.968Z",
+          "status": "scheduled",
+          "taskId": "leaf_867bc37"
+        }
+      ]
+    },
+    "toolActions": [],
+    "toolResults": [],
+    "activityEvents": []
+  },
+  "runResultDone": false,
+  "runResultTimeoutMs": 240000
+}

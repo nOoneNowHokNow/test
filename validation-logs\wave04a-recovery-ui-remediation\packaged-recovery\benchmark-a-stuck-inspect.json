@@ -1,0 +1,78 @@
+{
+  "memoryFreeMb": 6061,
+  "run": {
+    "id": "run_mr7v3as2",
+    "status": "running",
+    "summary": "Autonomous run running.",
+    "completedAt": null,
+    "payloadStatus": "running",
+    "activeModelJobCount": 1,
+    "readyQueueLength": 0,
+    "runningLeaves": [
+      "leaf_49af48e3"
+    ],
+    "interruptedLeaves": [],
+    "graphVersion": 3,
+    "latestLedger": [
+      {
+        "endpointUrl": "http://127.0.0.1:11434",
+        "id": "call_6b3f5e3a",
+        "modelId": "qwen2.5:1.5b",
+        "outputTokenBudget": 1000,
+        "promptTokenEstimate": 1000,
+        "providerId": "ollama",
+        "roleId": "planner",
+        "startedAt": "2026-07-05T14:03:40.630Z",
+        "status": "scheduled",
+        "taskId": "leaf_49af48e3"
+      }
+    ]
+  },
+  "recoveryButtons": [
+    {
+      "text": "Run next leaf",
+      "title": "",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "Pause",
+      "title": "",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "Resume",
+      "title": "",
+      "aria": null,
+      "disabled": true
+    },
+    {
+      "text": "Stop",
+      "title": "",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "",
+      "title": "Send",
+      "aria": "Send",
+      "disabled": true
+    }
+  ],
+  "textareas": [
+    {
+      "value": "Propose minimal file edits and validation commands for implementation tasks.",
+      "placeholder": ""
+    },
+    {
+      "value": "Coder output matched the current mode.",
+      "placeholder": ""
+    },
+    {
+      "value": "",
+      "placeholder": "Tell Cluex what to do..."
+    }
+  ],
+  "bodyText": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Recovery Remediation\ncoding\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nAutonomous task graph persisted with 10 installed model metadata records and 5942 MB available.\nSQLite active\nProject\nWave 4A Recovery Remediation\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-recovery-remediation\nSelect project\nWave 4A Recovery Remediation\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\nYou\n\nBenchmark A: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\n\nCluex\n\nAutonomous task graph created and stored in Project Brain. Approve the scope and policy before Cluex runs any leaf task.\n\nCurrent task activity\n1s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nBenchmark A: create a tiny inventory demo in index.html, create package.json with an npm test script, include accessible controls, localStorage persistence in the generated demo only, search/filter behavior, CSV export, README usage notes, and run npm test for validation.\nqueued\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/11 leaves\ngraph v2\n1 ready\n1 checkpoints\nphase: pending\nCurrent leaf\nExtract requirements\nready\nvalidation: pending\nreviewer: pending\n\nLast checkpoint: scope_approved - User approved autonomous scope and side-effect policy.\n\nFile path must be relative or inside the active project root.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nAutonomous task graph persisted with 10 installed model metadata records and 5942 MB available.\nWaiting for approval\nAdvanced details"
+}

@@ -1,0 +1,31 @@
+{
+    "verdict":  "partial_packaged_smoke",
+    "exePath":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\cluex.exe",
+    "exeSha256":  "45C3C93F8F7634B56E8EDDEA95875CAF251CEA06003E7742A92127293FCCBCB6",
+    "cdpTarget":  "http://tauri.localhost/",
+    "smokeProjectRoot":  "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke",
+    "evidenceFiles":  [
+                          "validation-logs/wave04a-final-packaged/packaged-smoke/smoke-project-selection.json",
+                          "validation-logs/wave04a-final-packaged/packaged-smoke/benchmark-a-run-created.json",
+                          "validation-logs/wave04a-final-packaged/packaged-smoke/benchmark-a-after-approval.json",
+                          "validation-logs/wave04a-final-packaged/packaged-smoke/benchmark-a-first-leaf.json",
+                          "validation-logs/wave04a-final-packaged/packaged-smoke/small-role-first-leaf.json",
+                          "validation-logs/wave04a-final-packaged/packaged-smoke/small-role-second-leaf-repair.json"
+                      ],
+    "observations":  {
+                         "benchmarkAGraphCreated":  true,
+                         "benchmarkALeafCount":  23,
+                         "benchmarkAReadyAfterApproval":  1,
+                         "liveH1SamplerSource":  "tauri-native",
+                         "benchmarkABlockedByMemoryMb":  3755,
+                         "benchmarkABlockedReason":  "qwen2.5:3b needs about 4500 MB free memory.",
+                         "smallRoleLeafWritesSucceeded":  true,
+                         "smallRoleObservedHashesCaptured":  true,
+                         "smallRoleRepairQueuedForMissingValidation":  true,
+                         "smallRoleSecondRunBlockedByMemoryMb":  1153,
+                         "smallRoleSecondRunBlockedReason":  "qwen2.5:1.5b needs about 2500 MB free memory.",
+                         "benchmarkAPass":  false,
+                         "mediumCodingTaskPass":  false,
+                         "survivalShooterComparisonPass":  false
+                     }
+}

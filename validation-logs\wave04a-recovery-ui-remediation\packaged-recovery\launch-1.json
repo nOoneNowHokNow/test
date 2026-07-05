@@ -1,0 +1,8 @@
+{
+    "port":  9450,
+    "exe":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\cluex.exe",
+    "pid":  19648,
+    "sha256":  "0BECADD59B665B57511B2A0ED6A430E1EC21799291B35BED4D942F1D2F568144",
+    "launchedAt":  "2026-07-05T21:00:31.9798794+07:00",
+    "launchEnv":  "WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS"
+}

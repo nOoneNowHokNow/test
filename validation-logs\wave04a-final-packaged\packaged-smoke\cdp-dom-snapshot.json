@@ -1,0 +1,189 @@
+{
+  "title": "Cluex",
+  "url": "http://tauri.localhost/",
+  "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nCluex MVP\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nlocalStorage\nProject\nCluex MVP\nC:\\Users\\ADMIN\\Documents\\cluex\nSelect project\nCluex MVP\nNew project\nArchive\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details",
+  "buttons": [
+    {
+      "i": 0,
+      "text": "New task",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 1,
+      "text": "New Task",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 2,
+      "text": "Projects",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 3,
+      "text": "History",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 4,
+      "text": "Settings",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 5,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 6,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 7,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 8,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 9,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 10,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 11,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 12,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 13,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 14,
+      "text": "",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 15,
+      "text": "Cluex MVP\nplanning",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 16,
+      "text": "New project",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 17,
+      "text": "Archive",
+      "aria": null,
+      "title": null,
+      "disabled": false
+    },
+    {
+      "i": 18,
+      "text": "",
+      "aria": "Attach context",
+      "title": "Attach context",
+      "disabled": false
+    },
+    {
+      "i": 19,
+      "text": "",
+      "aria": "Send",
+      "title": "Send",
+      "disabled": true
+    }
+  ],
+  "inputs": [
+    {
+      "i": 0,
+      "tag": "INPUT",
+      "type": "text",
+      "value": "",
+      "placeholder": "Filter projects...",
+      "aria": "Filter projects"
+    },
+    {
+      "i": 1,
+      "tag": "SELECT",
+      "type": "select-one",
+      "value": "project_9c7484f2-4007-4527-80df-2a876347ae6e",
+      "placeholder": null,
+      "aria": "Project"
+    },
+    {
+      "i": 2,
+      "tag": "TEXTAREA",
+      "type": "textarea",
+      "value": "",
+      "placeholder": "Tell Cluex what to do...",
+      "aria": "Task"
+    },
+    {
+      "i": 3,
+      "tag": "SELECT",
+      "type": "select-one",
+      "value": "default",
+      "placeholder": null,
+      "aria": "Run mode"
+    },
+    {
+      "i": 4,
+      "tag": "SELECT",
+      "type": "select-one",
+      "value": "approve_for_me",
+      "placeholder": null,
+      "aria": "Permissions"
+    }
+  ]
+}

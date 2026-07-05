@@ -1,0 +1,249 @@
+{
+  "rootKeys": [
+    "projects",
+    "conversations",
+    "messages",
+    "tasks",
+    "activityEvents",
+    "toolActions",
+    "toolResults",
+    "agentLoopRuns",
+    "agentRuns",
+    "runAuditEvents",
+    "fileChangeProposals",
+    "validationResults",
+    "modelArtifacts"
+  ],
+  "rootDescription": {
+    "projects": {
+      "type": "array",
+      "length": 30,
+      "sampleKeys": [
+        "id",
+        "name",
+        "description",
+        "rootPath",
+        "status",
+        "archivedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "conversations": {
+      "type": "array",
+      "length": 35,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "title",
+        "mode",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "messages": {
+      "type": "array",
+      "length": 70,
+      "sampleKeys": [
+        "id",
+        "conversationId",
+        "role",
+        "content",
+        "model",
+        "createdAt"
+      ]
+    },
+    "tasks": {
+      "type": "array",
+      "length": 0,
+      "sampleKeys": []
+    },
+    "activityEvents": {
+      "type": "array",
+      "length": 74,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "taskId",
+        "eventType",
+        "summary",
+        "payload",
+        "createdAt"
+      ]
+    },
+    "toolActions": {
+      "type": "array",
+      "length": 36,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "runId",
+        "type",
+        "title",
+        "path",
+        "rawPath",
+        "displayPath",
+        "projectRoot",
+        "cwd",
+        "command",
+        "executable",
+        "argv",
+        "actionId",
+        "validationPlanId",
+        "rootResolutionRevision",
+        "indexRevision",
+        "environmentPolicyId",
+        "timeoutMs",
+        "maxOutputBytes",
+        "riskClass",
+        "riskReasons",
+        "grounding",
+        "templateId",
+        "templateVersion",
+        "templateVariables",
+        "plannedFiles",
+        "plannedContentHashes",
+        "observedContentHashes",
+        "templateDirectories",
+        "stagingDirectory",
+        "cleanupStatus",
+        "batchExecutionStatus",
+        "publicationResult",
+        "validationResultId",
+        "recoveryStatus",
+        "executionAttempt",
+        "executionStatus",
+        "lastExecutionResultId",
+        "approvedAt",
+        "updatedAt",
+        "startedAt",
+        "finishedAt",
+        "contentPreview",
+        "reason",
+        "status",
+        "validationMessage",
+        "createdAt",
+        "resolvedAt"
+      ]
+    },
+    "toolResults": {
+      "type": "array",
+      "length": 26,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "runId",
+        "proposalId",
+        "actionId",
+        "actionType",
+        "status",
+        "summary",
+        "output",
+        "stdout",
+        "stderr",
+        "stdoutTruncated",
+        "stderrTruncated",
+        "exitCode",
+        "path",
+        "sizeBytes",
+        "durationMs",
+        "terminationReason",
+        "startedAt",
+        "finishedAt",
+        "error",
+        "createdAt"
+      ]
+    },
+    "agentLoopRuns": {
+      "type": "array",
+      "length": 0,
+      "sampleKeys": []
+    },
+    "agentRuns": {
+      "type": "array",
+      "length": 44,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "instruction",
+        "intent",
+        "mode",
+        "status",
+        "summary",
+        "accessProfileId",
+        "pipelineMode",
+        "pipelineSummary",
+        "payload",
+        "createdAt",
+        "updatedAt",
+        "completedAt"
+      ]
+    },
+    "runAuditEvents": {
+      "type": "array",
+      "length": 365,
+      "sampleKeys": [
+        "id",
+        "runId",
+        "projectId",
+        "type",
+        "message",
+        "createdAt",
+        "metadata"
+      ]
+    },
+    "fileChangeProposals": {
+      "type": "array",
+      "length": 30,
+      "sampleKeys": [
+        "id",
+        "runId",
+        "projectId",
+        "actionId",
+        "kind",
+        "relativePath",
+        "absolutePath",
+        "beforeContent",
+        "baselineStatus",
+        "baselineObservedAt",
+        "afterContent",
+        "reason",
+        "risk",
+        "status",
+        "createdAt",
+        "appliedAt",
+        "error"
+      ]
+    },
+    "validationResults": {
+      "type": "array",
+      "length": 15,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "runId",
+        "command",
+        "status",
+        "exitCode",
+        "summary",
+        "importantLines",
+        "outputPreview",
+        "createdAt"
+      ]
+    },
+    "modelArtifacts": {
+      "type": "array",
+      "length": 354,
+      "sampleKeys": [
+        "id",
+        "projectId",
+        "runId",
+        "role",
+        "artifactType",
+        "summary",
+        "payloadPreview",
+        "createdAt"
+      ]
+    }
+  }
+}

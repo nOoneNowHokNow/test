@@ -1,0 +1,432 @@
+[
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\cluex.exe",
+        "Length":  12809216,
+        "LastWriteTime":  "\/Date(1783178296216)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\nsis\\Cluex_0.1.0_x64-setup.exe",
+        "Length":  3186632,
+        "LastWriteTime":  "\/Date(1783178296166)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\nsis\\Cluex_0.1.0_x64-setup.exe",
+        "Length":  3186632,
+        "LastWriteTime":  "\/Date(1783178296166)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\deps\\cluex.exe",
+        "Length":  12809216,
+        "LastWriteTime":  "\/Date(1783178287459)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\msi\\Cluex_0.1.0_x64_en-US.msi",
+        "Length":  4505600,
+        "LastWriteTime":  "\/Date(1783178280130)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\msi\\Cluex_0.1.0_x64_en-US.msi",
+        "Length":  4505600,
+        "LastWriteTime":  "\/Date(1783178280130)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cluex-37878de7fd1cf9e6\\build-script-build.exe",
+        "Length":  9693184,
+        "LastWriteTime":  "\/Date(1781533926818)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cluex-37878de7fd1cf9e6\\build_script_build-37878de7fd1cf9e6.exe",
+        "Length":  9693184,
+        "LastWriteTime":  "\/Date(1781533926818)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-4d5bbe4f6aee0cc5\\build_script_build-4d5bbe4f6aee0cc5.exe",
+        "Length":  5302272,
+        "LastWriteTime":  "\/Date(1781533926681)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-4d5bbe4f6aee0cc5\\build-script-build.exe",
+        "Length":  5302272,
+        "LastWriteTime":  "\/Date(1781533926681)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libsqlite3-sys-3206e58e86847950\\build_script_build-3206e58e86847950.exe",
+        "Length":  1372672,
+        "LastWriteTime":  "\/Date(1781163816065)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libsqlite3-sys-3206e58e86847950\\build-script-build.exe",
+        "Length":  1372672,
+        "LastWriteTime":  "\/Date(1781163816065)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zerocopy-f2a6353f0fd16756\\build-script-build.exe",
+        "Length":  307712,
+        "LastWriteTime":  "\/Date(1781163814489)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zerocopy-f2a6353f0fd16756\\build_script_build-f2a6353f0fd16756.exe",
+        "Length":  307712,
+        "LastWriteTime":  "\/Date(1781163814489)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\ahash-05bd04b5cdb63db2\\build_script_build-05bd04b5cdb63db2.exe",
+        "Length":  302592,
+        "LastWriteTime":  "\/Date(1781163814237)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\ahash-05bd04b5cdb63db2\\build-script-build.exe",
+        "Length":  302592,
+        "LastWriteTime":  "\/Date(1781163814237)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-b61b42fc8d22abd1\\build_script_build-b61b42fc8d22abd1.exe",
+        "Length":  274944,
+        "LastWriteTime":  "\/Date(1781118456133)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-b61b42fc8d22abd1\\build-script-build.exe",
+        "Length":  274944,
+        "LastWriteTime":  "\/Date(1781118456133)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-wry-08b7167c61e37b5e\\build_script_build-08b7167c61e37b5e.exe",
+        "Length":  134144,
+        "LastWriteTime":  "\/Date(1781118455873)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-wry-08b7167c61e37b5e\\build-script-build.exe",
+        "Length":  134144,
+        "LastWriteTime":  "\/Date(1781118455873)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\wry-723e77b633b43c1a\\build-script-build.exe",
+        "Length":  214016,
+        "LastWriteTime":  "\/Date(1781118448892)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\wry-723e77b633b43c1a\\build_script_build-723e77b633b43c1a.exe",
+        "Length":  214016,
+        "LastWriteTime":  "\/Date(1781118448892)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-acbaf86ab9d53186\\build-script-build.exe",
+        "Length":  134144,
+        "LastWriteTime":  "\/Date(1781118446781)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-acbaf86ab9d53186\\build_script_build-acbaf86ab9d53186.exe",
+        "Length":  134144,
+        "LastWriteTime":  "\/Date(1781118446781)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cookie-dbb596505fcaee59\\build_script_build-dbb596505fcaee59.exe",
+        "Length":  297984,
+        "LastWriteTime":  "\/Date(1781118411029)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cookie-dbb596505fcaee59\\build-script-build.exe",
+        "Length":  297984,
+        "LastWriteTime":  "\/Date(1781118411029)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crossbeam-utils-a0953d0b4aff1e04\\build_script_build-a0953d0b4aff1e04.exe",
+        "Length":  166912,
+        "LastWriteTime":  "\/Date(1781118402907)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crossbeam-utils-a0953d0b4aff1e04\\build-script-build.exe",
+        "Length":  166912,
+        "LastWriteTime":  "\/Date(1781118402907)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\webview2-com-sys-65300f5c6eec004f\\build_script_build-65300f5c6eec004f.exe",
+        "Length":  173568,
+        "LastWriteTime":  "\/Date(1781118396301)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\webview2-com-sys-65300f5c6eec004f\\build-script-build.exe",
+        "Length":  173568,
+        "LastWriteTime":  "\/Date(1781118396301)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crc32fast-5cf39d9de880e97b\\build_script_build-5cf39d9de880e97b.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118391149)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crc32fast-5cf39d9de880e97b\\build-script-build.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118391149)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-c05e4add69e91d96\\build-script-build.exe",
+        "Length":  132096,
+        "LastWriteTime":  "\/Date(1781118367791)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-c05e4add69e91d96\\build_script_build-c05e4add69e91d96.exe",
+        "Length":  132096,
+        "LastWriteTime":  "\/Date(1781118367791)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\generic-array-b1f0cd5fcff2164f\\build-script-build.exe",
+        "Length":  285184,
+        "LastWriteTime":  "\/Date(1781118366998)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\generic-array-b1f0cd5fcff2164f\\build_script_build-b1f0cd5fcff2164f.exe",
+        "Length":  285184,
+        "LastWriteTime":  "\/Date(1781118366998)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\schemars-938b75e6494d3a51\\build-script-build.exe",
+        "Length":  134656,
+        "LastWriteTime":  "\/Date(1781118356816)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\schemars-938b75e6494d3a51\\build_script_build-938b75e6494d3a51.exe",
+        "Length":  134656,
+        "LastWriteTime":  "\/Date(1781118356816)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\vswhom-sys-9d05a69244a7ec9f\\build_script_build-9d05a69244a7ec9f.exe",
+        "Length":  1100288,
+        "LastWriteTime":  "\/Date(1781118356747)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\vswhom-sys-9d05a69244a7ec9f\\build-script-build.exe",
+        "Length":  1100288,
+        "LastWriteTime":  "\/Date(1781118356747)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\selectors-d2b5fbaaf5214658\\build-script-build.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118352784)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\selectors-d2b5fbaaf5214658\\build_script_build-d2b5fbaaf5214658.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118352784)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\camino-d98a469d8cbfba77\\build_script_build-d98a469d8cbfba77.exe",
+        "Length":  268800,
+        "LastWriteTime":  "\/Date(1781118352294)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\camino-d98a469d8cbfba77\\build-script-build.exe",
+        "Length":  268800,
+        "LastWriteTime":  "\/Date(1781118352294)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\indexmap-c50d6b077e4e2577\\build-script-build.exe",
+        "Length":  355840,
+        "LastWriteTime":  "\/Date(1781118348688)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\indexmap-c50d6b077e4e2577\\build_script_build-c50d6b077e4e2577.exe",
+        "Length":  355840,
+        "LastWriteTime":  "\/Date(1781118348688)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\web_atoms-ccf2a88969d37fc5\\build-script-build.exe",
+        "Length":  752128,
+        "LastWriteTime":  "\/Date(1781118348549)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\web_atoms-ccf2a88969d37fc5\\build_script_build-ccf2a88969d37fc5.exe",
+        "Length":  752128,
+        "LastWriteTime":  "\/Date(1781118348549)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-917c98e4c6a2272c\\build_script_build-917c98e4c6a2272c.exe",
+        "Length":  132096,
+        "LastWriteTime":  "\/Date(1781118343603)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-917c98e4c6a2272c\\build-script-build.exe",
+        "Length":  132096,
+        "LastWriteTime":  "\/Date(1781118343603)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-a5f5d87d8fa20d4c\\build-script-build.exe",
+        "Length":  145920,
+        "LastWriteTime":  "\/Date(1781118343052)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-a5f5d87d8fa20d4c\\build_script_build-a5f5d87d8fa20d4c.exe",
+        "Length":  145920,
+        "LastWriteTime":  "\/Date(1781118343052)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libc-0a2bc7520328e6f5\\build-script-build.exe",
+        "Length":  305152,
+        "LastWriteTime":  "\/Date(1781118342592)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libc-0a2bc7520328e6f5\\build_script_build-0a2bc7520328e6f5.exe",
+        "Length":  305152,
+        "LastWriteTime":  "\/Date(1781118342592)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\anyhow-0a971e4ce632f731\\build_script_build-0a971e4ce632f731.exe",
+        "Length":  298496,
+        "LastWriteTime":  "\/Date(1781118342243)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\anyhow-0a971e4ce632f731\\build-script-build.exe",
+        "Length":  298496,
+        "LastWriteTime":  "\/Date(1781118342243)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-a1897f792b2268c0\\build_script_build-a1897f792b2268c0.exe",
+        "Length":  272896,
+        "LastWriteTime":  "\/Date(1781118341360)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-a1897f792b2268c0\\build-script-build.exe",
+        "Length":  272896,
+        "LastWriteTime":  "\/Date(1781118341360)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-61fcb5faaba2b6c2\\build-script-build.exe",
+        "Length":  285696,
+        "LastWriteTime":  "\/Date(1781118340736)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-61fcb5faaba2b6c2\\build_script_build-61fcb5faaba2b6c2.exe",
+        "Length":  285696,
+        "LastWriteTime":  "\/Date(1781118340736)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\erased-serde-0a1c4a5afbf80be7\\build-script-build.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118340412)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\erased-serde-0a1c4a5afbf80be7\\build_script_build-0a1c4a5afbf80be7.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118340412)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\windows_x86_64_msvc-caa5f5ab497e3d0f\\build-script-build.exe",
+        "Length":  140800,
+        "LastWriteTime":  "\/Date(1781118340318)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\windows_x86_64_msvc-caa5f5ab497e3d0f\\build_script_build-caa5f5ab497e3d0f.exe",
+        "Length":  140800,
+        "LastWriteTime":  "\/Date(1781118340318)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\typeid-52111b61474cc938\\build-script-build.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118338777)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\typeid-52111b61474cc938\\build_script_build-52111b61474cc938.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118338777)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-b48e6e27baecd671\\build-script-build.exe",
+        "Length":  272896,
+        "LastWriteTime":  "\/Date(1781118338238)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-b48e6e27baecd671\\build_script_build-b48e6e27baecd671.exe",
+        "Length":  272896,
+        "LastWriteTime":  "\/Date(1781118338238)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-943723d5e1027835\\build_script_build-943723d5e1027835.exe",
+        "Length":  314368,
+        "LastWriteTime":  "\/Date(1781118338062)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-943723d5e1027835\\build-script-build.exe",
+        "Length":  314368,
+        "LastWriteTime":  "\/Date(1781118338062)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\parking_lot_core-b9dfcc524f1195b4\\build_script_build-b9dfcc524f1195b4.exe",
+        "Length":  145920,
+        "LastWriteTime":  "\/Date(1781118337568)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\parking_lot_core-b9dfcc524f1195b4\\build-script-build.exe",
+        "Length":  145920,
+        "LastWriteTime":  "\/Date(1781118337568)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-7e8095949e7d621f\\build-script-build.exe",
+        "Length":  275456,
+        "LastWriteTime":  "\/Date(1781118337529)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-7e8095949e7d621f\\build_script_build-7e8095949e7d621f.exe",
+        "Length":  275456,
+        "LastWriteTime":  "\/Date(1781118337529)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zmij-b1f2dd3e54315272\\build_script_build-b1f2dd3e54315272.exe",
+        "Length":  257024,
+        "LastWriteTime":  "\/Date(1781118337276)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zmij-b1f2dd3e54315272\\build-script-build.exe",
+        "Length":  257024,
+        "LastWriteTime":  "\/Date(1781118337276)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\proc-macro2-9c6ec1fc716deea2\\build_script_build-9c6ec1fc716deea2.exe",
+        "Length":  301568,
+        "LastWriteTime":  "\/Date(1781118337275)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\proc-macro2-9c6ec1fc716deea2\\build-script-build.exe",
+        "Length":  301568,
+        "LastWriteTime":  "\/Date(1781118337275)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-05afb5026b86640e\\build-script-build.exe",
+        "Length":  275456,
+        "LastWriteTime":  "\/Date(1781118337184)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-05afb5026b86640e\\build_script_build-05afb5026b86640e.exe",
+        "Length":  275456,
+        "LastWriteTime":  "\/Date(1781118337184)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\quote-6132ba8fa122e9a5\\build-script-build.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118337165)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\quote-6132ba8fa122e9a5\\build_script_build-6132ba8fa122e9a5.exe",
+        "Length":  253440,
+        "LastWriteTime":  "\/Date(1781118337165)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_properties_data-89a4641265c29914\\build_script_build-89a4641265c29914.exe",
+        "Length":  131072,
+        "LastWriteTime":  "\/Date(1781118337132)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_properties_data-89a4641265c29914\\build-script-build.exe",
+        "Length":  131072,
+        "LastWriteTime":  "\/Date(1781118337132)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_normalizer_data-e0e61e6bbcbd3e60\\build-script-build.exe",
+        "Length":  131072,
+        "LastWriteTime":  "\/Date(1781118337016)\/"
+    },
+    {
+        "FullName":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_normalizer_data-e0e61e6bbcbd3e60\\build_script_build-e0e61e6bbcbd3e60.exe",
+        "Length":  131072,
+        "LastWriteTime":  "\/Date(1781118337016)\/"
+    }
+]

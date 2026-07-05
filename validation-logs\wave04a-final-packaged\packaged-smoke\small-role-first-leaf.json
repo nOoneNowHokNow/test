@@ -1,0 +1,335 @@
+{
+  "setup": {
+    "runtime": "ollama",
+    "endpointUrl": "http://127.0.0.1:11434",
+    "modelName": "qwen2.5:1.5b",
+    "allowExternalEndpoint": false,
+    "accessProfileId": "approve_for_me",
+    "contextSize": 4096,
+    "temperature": 0.1,
+    "maxOutputTokens": 1024,
+    "qualityPipelineEnabled": true,
+    "roleModelNames": {
+      "router": "qwen2.5:1.5b",
+      "requirement_reasoner": "qwen2.5:1.5b",
+      "planner": "qwen2.5:1.5b",
+      "coder": "qwen2.5:1.5b",
+      "test_analyzer": "qwen2.5:1.5b",
+      "reviewer": "qwen2.5:1.5b",
+      "summary": "qwen2.5:1.5b"
+    },
+    "roleProfiles": [
+      {
+        "roleId": "chat",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-04T17:05:00.405Z"
+      },
+      {
+        "roleId": "planner",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-04T17:05:00.405Z"
+      },
+      {
+        "roleId": "coder",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-04T17:05:00.405Z"
+      },
+      {
+        "roleId": "reviewer",
+        "providerId": "ollama",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "modelId": "qwen2.5:1.5b",
+        "enabled": true,
+        "contextLimit": 4096,
+        "outputLimit": 1024,
+        "temperature": 0.1,
+        "firstTokenTimeoutMs": 30000,
+        "totalTimeoutMs": 180000,
+        "maxAttempts": 1,
+        "memoryClass": "small",
+        "lastHealthState": "unknown",
+        "updatedAt": "2026-07-04T17:05:00.405Z"
+      }
+    ]
+  },
+  "startNew": {
+    "exists": true,
+    "disabled": false
+  },
+  "create": {
+    "disabled": false
+  },
+  "approveAndRun": {
+    "approveExists": true,
+    "approveDisabled": false
+  },
+  "run": {
+    "runExists": true,
+    "runDisabled": false
+  },
+  "snapshot": {
+    "uiText": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Packaged Smoke\ncoding\nCluex MVP\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nReviewer cannot pass because mandatory validation evidence is absent or failed. Resource snapshot: tauri-native, 3671 MB available.\nlocalStorage\nProject\nWave 4A Packaged Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\nSelect project\nWave 4A Packaged Smoke\nCluex MVP\nNew project\nArchive\nRemove\nYou\n\nWave 4A small packaged execution smoke: create index.html with one heading, write README.md with usage notes, run npm test only if safe.\n\nCluex\n\nReviewer cannot pass because mandatory validation evidence is absent or failed.\n\nCurrent task activity\n19s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nSelecting the smallest useful project context.\n\nPlanning\n\nTurning the request into a bounded local plan.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nAutonomous task graph is waiting for explicit scope and side-effect approval.\n\nStart new task\nAdvanced task details\n\nAUTONOMOUS TASK\n\nWave 4A small packaged execution smoke: create index.html with one heading, write README.md with usage notes, run npm test only if safe.\nrunning\nchat\nqwen2.5:1.5b\nollama / fallback_estimate\nmodel_may_be_slow\nplanner\nqwen2.5:1.5b\nollama / fallback_estimate\nmodel_may_be_slow\ncoder\nqwen2.5:1.5b\nollama / fallback_estimate\nmodel_may_be_slow\nreviewer\nqwen2.5:1.5b\nollama / fallback_estimate\nmodel_may_be_slow\n0/6 leaves\ngraph v4\n0 ready\n3 checkpoints\nphase: pending\n\nLast checkpoint: task_failed - Reviewer cannot pass because mandatory validation evidence is absent or failed.\n\nTask graph and final evidence\nApprove scope\nRun next leaf\nPause\nResume\nStop\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nReviewer cannot pass because mandatory validation evidence is absent or failed. Resource snapshot: tauri-native, 3671 MB available.\nWaiting for approval\nAdvanced details",
+    "run": {
+      "id": "run_mr6m4r12",
+      "status": "running",
+      "summary": "Autonomous run running.",
+      "instruction": "Wave 4A small packaged execution smoke: create index.html with one heading, write README.md with usage notes, run npm test only if safe."
+    },
+    "payload": {
+      "status": "running",
+      "readyQueueLength": 0,
+      "checkpointCount": 3,
+      "activeModelJobCount": 0,
+      "leafCount": 6,
+      "leafStatuses": {
+        "queued": 6
+      },
+      "checkpoints": [
+        {
+          "type": "scope_approved",
+          "createdAt": "2026-07-04T17:05:06.960Z",
+          "summary": "User approved autonomous scope and side-effect policy.",
+          "evidenceIds": [
+            "grant_run_mr6m4r12_mr6m4tqo"
+          ],
+          "id": "checkpoint_e2e47070",
+          "runId": "run_mr6m4r12",
+          "graphVersion": 2
+        },
+        {
+          "type": "task_claimed",
+          "taskId": "leaf_4388877f",
+          "createdAt": "2026-07-04T17:05:08.473Z",
+          "summary": "Claimed Extract requirements for planner.",
+          "evidenceIds": [
+            "call_8082cfdb"
+          ],
+          "id": "checkpoint_df1bd29c",
+          "runId": "run_mr6m4r12",
+          "graphVersion": 3
+        },
+        {
+          "type": "task_failed",
+          "taskId": "leaf_4388877f",
+          "createdAt": "2026-07-04T17:05:08.473Z",
+          "summary": "Reviewer cannot pass because mandatory validation evidence is absent or failed.",
+          "evidenceIds": [
+            "validation_missing_leaf_4388877f",
+            "review_leaf_4388877f_missing_validation"
+          ],
+          "modelRequestIds": [
+            "role_planner_run_mr6m4r12_mr6m4uwq"
+          ],
+          "operationEvidence": [
+            {
+              "actionId": "tool_45d3a199-37d2-4cb8-a83b-b324f56d171e",
+              "actionType": "write_file",
+              "observedHashes": {
+                "index.html": "fnv1a_18504d24"
+              },
+              "operationId": "tool_45d3a199-37d2-4cb8-a83b-b324f56d171e",
+              "projectRoot": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke",
+              "proposalContentHash": "fnv1a_18504d24",
+              "relativePaths": [
+                "index.html"
+              ],
+              "resultId": "tool_result_05c5e63d-b5e5-48f0-a006-41531936f3c5",
+              "status": "succeeded",
+              "summary": "Wrote 47 bytes to C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html.",
+              "terminal": true
+            },
+            {
+              "actionId": "tool_4111586a-8a98-481a-84ef-6fd082409d5a",
+              "actionType": "write_file",
+              "observedHashes": {
+                "README.md": "fnv1a_e00f1248"
+              },
+              "operationId": "tool_4111586a-8a98-481a-84ef-6fd082409d5a",
+              "projectRoot": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke",
+              "proposalContentHash": "fnv1a_e00f1248",
+              "relativePaths": [
+                "README.md"
+              ],
+              "resultId": "tool_result_b0e109f0-62b3-4e87-84b5-0026d5ca7480",
+              "status": "succeeded",
+              "summary": "Wrote 94 bytes to C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md.",
+              "terminal": true
+            }
+          ],
+          "requirementStates": [
+            {
+              "id": "req_f2d7459a",
+              "status": "implemented"
+            },
+            {
+              "id": "req_aa88c1fa",
+              "status": "implemented"
+            },
+            {
+              "id": "req_3a46e31f",
+              "status": "implemented"
+            }
+          ],
+          "reviewerResultId": "review_leaf_4388877f_missing_validation",
+          "taskState": "queued",
+          "validationResultIds": [
+            "validation_missing_leaf_4388877f"
+          ],
+          "id": "checkpoint_13314a07",
+          "runId": "run_mr6m4r12",
+          "graphVersion": 4
+        }
+      ],
+      "firstLeaves": [
+        {
+          "title": "Extract requirements",
+          "status": "queued",
+          "attempt": 1,
+          "blocker": "One automatic repair attempt is queued from observed validation/reviewer evidence.",
+          "evidenceSummary": "Reviewer cannot pass because mandatory validation evidence is absent or failed.",
+          "operationEvidence": [
+            {
+              "actionId": "tool_45d3a199-37d2-4cb8-a83b-b324f56d171e",
+              "actionType": "write_file",
+              "observedHashes": {
+                "index.html": "fnv1a_18504d24"
+              },
+              "operationId": "tool_45d3a199-37d2-4cb8-a83b-b324f56d171e",
+              "projectRoot": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke",
+              "proposalContentHash": "fnv1a_18504d24",
+              "relativePaths": [
+                "index.html"
+              ],
+              "resultId": "tool_result_05c5e63d-b5e5-48f0-a006-41531936f3c5",
+              "status": "succeeded",
+              "summary": "Wrote 47 bytes to C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html.",
+              "terminal": true
+            },
+            {
+              "actionId": "tool_4111586a-8a98-481a-84ef-6fd082409d5a",
+              "actionType": "write_file",
+              "observedHashes": {
+                "README.md": "fnv1a_e00f1248"
+              },
+              "operationId": "tool_4111586a-8a98-481a-84ef-6fd082409d5a",
+              "projectRoot": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke",
+              "proposalContentHash": "fnv1a_e00f1248",
+              "relativePaths": [
+                "README.md"
+              ],
+              "resultId": "tool_result_b0e109f0-62b3-4e87-84b5-0026d5ca7480",
+              "status": "succeeded",
+              "summary": "Wrote 94 bytes to C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md.",
+              "terminal": true
+            }
+          ],
+          "validationResultId": "validation_missing_leaf_4388877f",
+          "reviewResultId": "review_leaf_4388877f_missing_validation"
+        },
+        {
+          "title": "Plan safe implementation",
+          "status": "queued",
+          "attempt": 0
+        },
+        {
+          "title": "Implement: Wave 4A small packaged execution smoke: create index.html with one heading",
+          "status": "queued",
+          "attempt": 0
+        },
+        {
+          "title": "Implement: write README.md with usage notes",
+          "status": "queued",
+          "attempt": 0
+        },
+        {
+          "title": "Implement: run npm test only if safe.",
+          "status": "queued",
+          "attempt": 0
+        }
+      ]
+    },
+    "toolActions": [
+      {
+        "id": "tool_4111586a-8a98-481a-84ef-6fd082409d5a",
+        "type": "write_file",
+        "status": "executed",
+        "path": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md",
+        "title": "Write C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md"
+      },
+      {
+        "id": "tool_45d3a199-37d2-4cb8-a83b-b324f56d171e",
+        "type": "write_file",
+        "status": "executed",
+        "path": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html",
+        "title": "Write C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html"
+      }
+    ],
+    "toolResults": [
+      {
+        "projectId": "project_wave04a_packaged_smoke",
+        "actionId": "tool_4111586a-8a98-481a-84ef-6fd082409d5a",
+        "taskId": "leaf_4388877f",
+        "actionType": "write_file",
+        "status": "success",
+        "summary": "Wrote 94 bytes to C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md.",
+        "output": "File written: C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md",
+        "path": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\README.md",
+        "sizeBytes": 94,
+        "proposalContentHash": "fnv1a_e00f1248",
+        "writtenContentHash": "fnv1a_e00f1248",
+        "contentIdentityMatched": true,
+        "id": "tool_result_b0e109f0-62b3-4e87-84b5-0026d5ca7480",
+        "createdAt": "2026-07-04T17:05:22.872Z"
+      },
+      {
+        "projectId": "project_wave04a_packaged_smoke",
+        "actionId": "tool_45d3a199-37d2-4cb8-a83b-b324f56d171e",
+        "taskId": "leaf_4388877f",
+        "actionType": "write_file",
+        "status": "success",
+        "summary": "Wrote 47 bytes to C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html.",
+        "output": "File written: C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html",
+        "path": "C:\\Users\\ADMIN\\Documents\\cluex-wave04a-packaged-smoke\\index.html",
+        "sizeBytes": 47,
+        "proposalContentHash": "fnv1a_18504d24",
+        "writtenContentHash": "fnv1a_18504d24",
+        "contentIdentityMatched": true,
+        "id": "tool_result_05c5e63d-b5e5-48f0-a006-41531936f3c5",
+        "createdAt": "2026-07-04T17:05:22.855Z"
+      }
+    ]
+  }
+}

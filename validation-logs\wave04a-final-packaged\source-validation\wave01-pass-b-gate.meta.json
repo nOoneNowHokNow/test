@@ -1,0 +1,5 @@
+{
+    "exitCode":  0,
+    "command":  "node tools/check-task-gate.mjs wave01-pass-b-task-contract.json wave01-pass-b-acceptance-matrix.json",
+    "endedAt":  "2026-07-04T16:54:45.5260253Z"
+}

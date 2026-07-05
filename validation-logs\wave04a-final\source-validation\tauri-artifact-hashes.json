@@ -1,0 +1,518 @@
+[
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\cluex.exe",
+        "length":  12809216,
+        "lastWriteTime":  "2026-07-04T15:18:16.2163226Z",
+        "sha256":  "A9D4BC301C7FCCA3D5683D4CF87757195B77D7203E9B75BC31E9D531239556AC"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\nsis\\Cluex_0.1.0_x64-setup.exe",
+        "length":  3186632,
+        "lastWriteTime":  "2026-07-04T15:18:16.1662179Z",
+        "sha256":  "F123AD5BBE243FC2B5FCFB96288CC98BC28DC2D9F6681B947BA190D736121B36"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\nsis\\Cluex_0.1.0_x64-setup.exe",
+        "length":  3186632,
+        "lastWriteTime":  "2026-07-04T15:18:16.1662179Z",
+        "sha256":  "F123AD5BBE243FC2B5FCFB96288CC98BC28DC2D9F6681B947BA190D736121B36"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\deps\\cluex.exe",
+        "length":  12809216,
+        "lastWriteTime":  "2026-07-04T15:18:07.4599890Z",
+        "sha256":  "A9D4BC301C7FCCA3D5683D4CF87757195B77D7203E9B75BC31E9D531239556AC"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\msi\\Cluex_0.1.0_x64_en-US.msi",
+        "length":  4505600,
+        "lastWriteTime":  "2026-07-04T15:18:00.1300000Z",
+        "sha256":  "5E4F4EAF441196A0FE8165E0D2E39FBCD520C1D41FB61DCD386747ACC61A3819"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\bundle\\msi\\Cluex_0.1.0_x64_en-US.msi",
+        "length":  4505600,
+        "lastWriteTime":  "2026-07-04T15:18:00.1300000Z",
+        "sha256":  "5E4F4EAF441196A0FE8165E0D2E39FBCD520C1D41FB61DCD386747ACC61A3819"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cluex-37878de7fd1cf9e6\\build-script-build.exe",
+        "length":  9693184,
+        "lastWriteTime":  "2026-06-15T14:32:06.8180498Z",
+        "sha256":  "505EE86C7D52F8BE5FB0215D36A94A66767ABFE88412823D898AB6EB60F1A925"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cluex-37878de7fd1cf9e6\\build_script_build-37878de7fd1cf9e6.exe",
+        "length":  9693184,
+        "lastWriteTime":  "2026-06-15T14:32:06.8180498Z",
+        "sha256":  "505EE86C7D52F8BE5FB0215D36A94A66767ABFE88412823D898AB6EB60F1A925"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-4d5bbe4f6aee0cc5\\build_script_build-4d5bbe4f6aee0cc5.exe",
+        "length":  5302272,
+        "lastWriteTime":  "2026-06-15T14:32:06.6815353Z",
+        "sha256":  "3CB6BC7DCF05C37058CA6080B730FBC2BF996E2A725D89A6A67897F7D5541D32"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-4d5bbe4f6aee0cc5\\build-script-build.exe",
+        "length":  5302272,
+        "lastWriteTime":  "2026-06-15T14:32:06.6815353Z",
+        "sha256":  "3CB6BC7DCF05C37058CA6080B730FBC2BF996E2A725D89A6A67897F7D5541D32"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libsqlite3-sys-3206e58e86847950\\build_script_build-3206e58e86847950.exe",
+        "length":  1372672,
+        "lastWriteTime":  "2026-06-11T07:43:36.0657328Z",
+        "sha256":  "D894B3AEE9E63B715321A4587937C26DC0E8C337418E8AC0A18C4BC8D701D4CA"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libsqlite3-sys-3206e58e86847950\\build-script-build.exe",
+        "length":  1372672,
+        "lastWriteTime":  "2026-06-11T07:43:36.0657328Z",
+        "sha256":  "D894B3AEE9E63B715321A4587937C26DC0E8C337418E8AC0A18C4BC8D701D4CA"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zerocopy-f2a6353f0fd16756\\build-script-build.exe",
+        "length":  307712,
+        "lastWriteTime":  "2026-06-11T07:43:34.4892250Z",
+        "sha256":  "809B9570F97C6EA87FF847AA12A87C1DEB61AE9D70CDD32C0775FBEF07FE87DE"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zerocopy-f2a6353f0fd16756\\build_script_build-f2a6353f0fd16756.exe",
+        "length":  307712,
+        "lastWriteTime":  "2026-06-11T07:43:34.4892250Z",
+        "sha256":  "809B9570F97C6EA87FF847AA12A87C1DEB61AE9D70CDD32C0775FBEF07FE87DE"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\ahash-05bd04b5cdb63db2\\build_script_build-05bd04b5cdb63db2.exe",
+        "length":  302592,
+        "lastWriteTime":  "2026-06-11T07:43:34.2372359Z",
+        "sha256":  "0735CB23674DED0A45456B79A2E1763331C6FEB0855FE94C0ED09D731EE17F18"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\ahash-05bd04b5cdb63db2\\build-script-build.exe",
+        "length":  302592,
+        "lastWriteTime":  "2026-06-11T07:43:34.2372359Z",
+        "sha256":  "0735CB23674DED0A45456B79A2E1763331C6FEB0855FE94C0ED09D731EE17F18"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-b61b42fc8d22abd1\\build_script_build-b61b42fc8d22abd1.exe",
+        "length":  274944,
+        "lastWriteTime":  "2026-06-10T19:07:36.1334213Z",
+        "sha256":  "13219BFE69386581674B1FBAEC514AF26C441216FE3092554070BE5F0BB50B67"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-b61b42fc8d22abd1\\build-script-build.exe",
+        "length":  274944,
+        "lastWriteTime":  "2026-06-10T19:07:36.1334213Z",
+        "sha256":  "13219BFE69386581674B1FBAEC514AF26C441216FE3092554070BE5F0BB50B67"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-wry-08b7167c61e37b5e\\build_script_build-08b7167c61e37b5e.exe",
+        "length":  134144,
+        "lastWriteTime":  "2026-06-10T19:07:35.8734882Z",
+        "sha256":  "BF925A6180FE67CF55DB3E4A4D0CC49FCF1101499B1AB98EA663B56871968905"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-wry-08b7167c61e37b5e\\build-script-build.exe",
+        "length":  134144,
+        "lastWriteTime":  "2026-06-10T19:07:35.8734882Z",
+        "sha256":  "BF925A6180FE67CF55DB3E4A4D0CC49FCF1101499B1AB98EA663B56871968905"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\wry-723e77b633b43c1a\\build-script-build.exe",
+        "length":  214016,
+        "lastWriteTime":  "2026-06-10T19:07:28.8925183Z",
+        "sha256":  "BDD71A54D103F77FA8A35C9D3C86AC819AD6972E670A6585E7B02FE6ABC73B2D"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\wry-723e77b633b43c1a\\build_script_build-723e77b633b43c1a.exe",
+        "length":  214016,
+        "lastWriteTime":  "2026-06-10T19:07:28.8925183Z",
+        "sha256":  "BDD71A54D103F77FA8A35C9D3C86AC819AD6972E670A6585E7B02FE6ABC73B2D"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-acbaf86ab9d53186\\build-script-build.exe",
+        "length":  134144,
+        "lastWriteTime":  "2026-06-10T19:07:26.7817586Z",
+        "sha256":  "99DD81BC65BA4622A3AED4D4260AB8B50E5EB7726DA3CDCD3C0961C3520059E6"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\tauri-runtime-acbaf86ab9d53186\\build_script_build-acbaf86ab9d53186.exe",
+        "length":  134144,
+        "lastWriteTime":  "2026-06-10T19:07:26.7817586Z",
+        "sha256":  "99DD81BC65BA4622A3AED4D4260AB8B50E5EB7726DA3CDCD3C0961C3520059E6"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cookie-dbb596505fcaee59\\build_script_build-dbb596505fcaee59.exe",
+        "length":  297984,
+        "lastWriteTime":  "2026-06-10T19:06:51.0297980Z",
+        "sha256":  "127559C2009A5638941FD78B6362F27C1B1F24F81813DE10BF7E529D40F95B44"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\cookie-dbb596505fcaee59\\build-script-build.exe",
+        "length":  297984,
+        "lastWriteTime":  "2026-06-10T19:06:51.0297980Z",
+        "sha256":  "127559C2009A5638941FD78B6362F27C1B1F24F81813DE10BF7E529D40F95B44"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crossbeam-utils-a0953d0b4aff1e04\\build_script_build-a0953d0b4aff1e04.exe",
+        "length":  166912,
+        "lastWriteTime":  "2026-06-10T19:06:42.9076587Z",
+        "sha256":  "A5F01BE004ADC345F83DAD65CE2E4EB5AC54AD86A6F29BA9805CC649C076F24A"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crossbeam-utils-a0953d0b4aff1e04\\build-script-build.exe",
+        "length":  166912,
+        "lastWriteTime":  "2026-06-10T19:06:42.9076587Z",
+        "sha256":  "A5F01BE004ADC345F83DAD65CE2E4EB5AC54AD86A6F29BA9805CC649C076F24A"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\webview2-com-sys-65300f5c6eec004f\\build_script_build-65300f5c6eec004f.exe",
+        "length":  173568,
+        "lastWriteTime":  "2026-06-10T19:06:36.3014588Z",
+        "sha256":  "A0281523702F6A45654D792215BA58625EED91F78AFF5505D9B0B2469A7F14D8"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\webview2-com-sys-65300f5c6eec004f\\build-script-build.exe",
+        "length":  173568,
+        "lastWriteTime":  "2026-06-10T19:06:36.3014588Z",
+        "sha256":  "A0281523702F6A45654D792215BA58625EED91F78AFF5505D9B0B2469A7F14D8"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crc32fast-5cf39d9de880e97b\\build_script_build-5cf39d9de880e97b.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:06:31.1496182Z",
+        "sha256":  "9D4217009021703E72242B520369DF404B17D98B739FC47B25489896DBE1B4FC"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\crc32fast-5cf39d9de880e97b\\build-script-build.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:06:31.1496182Z",
+        "sha256":  "9D4217009021703E72242B520369DF404B17D98B739FC47B25489896DBE1B4FC"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-c05e4add69e91d96\\build-script-build.exe",
+        "length":  132096,
+        "lastWriteTime":  "2026-06-10T19:06:07.7916438Z",
+        "sha256":  "3CF45F199CCBC30C09A5B6C060DA6F0B6878EE7D4374B4940A8BF0123ADA369B"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-c05e4add69e91d96\\build_script_build-c05e4add69e91d96.exe",
+        "length":  132096,
+        "lastWriteTime":  "2026-06-10T19:06:07.7916438Z",
+        "sha256":  "3CF45F199CCBC30C09A5B6C060DA6F0B6878EE7D4374B4940A8BF0123ADA369B"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\generic-array-b1f0cd5fcff2164f\\build-script-build.exe",
+        "length":  285184,
+        "lastWriteTime":  "2026-06-10T19:06:06.9984153Z",
+        "sha256":  "02B9401A994E1B25D5A8BE98AA7F99DA4A3C68AC607F2B28C3CE1E683328EA76"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\generic-array-b1f0cd5fcff2164f\\build_script_build-b1f0cd5fcff2164f.exe",
+        "length":  285184,
+        "lastWriteTime":  "2026-06-10T19:06:06.9984153Z",
+        "sha256":  "02B9401A994E1B25D5A8BE98AA7F99DA4A3C68AC607F2B28C3CE1E683328EA76"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\schemars-938b75e6494d3a51\\build-script-build.exe",
+        "length":  134656,
+        "lastWriteTime":  "2026-06-10T19:05:56.8161295Z",
+        "sha256":  "3B21C3FB468A90D8E5D6C017FE32228C8A01B2D8EF42E2C7131FD293A12756D6"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\schemars-938b75e6494d3a51\\build_script_build-938b75e6494d3a51.exe",
+        "length":  134656,
+        "lastWriteTime":  "2026-06-10T19:05:56.8161295Z",
+        "sha256":  "3B21C3FB468A90D8E5D6C017FE32228C8A01B2D8EF42E2C7131FD293A12756D6"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\vswhom-sys-9d05a69244a7ec9f\\build_script_build-9d05a69244a7ec9f.exe",
+        "length":  1100288,
+        "lastWriteTime":  "2026-06-10T19:05:56.7479269Z",
+        "sha256":  "EEBF92A46CBAA8FB2A07A34D194A27A3AFCEEEF55130037EE2E69762F1F6C3EC"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\vswhom-sys-9d05a69244a7ec9f\\build-script-build.exe",
+        "length":  1100288,
+        "lastWriteTime":  "2026-06-10T19:05:56.7479269Z",
+        "sha256":  "EEBF92A46CBAA8FB2A07A34D194A27A3AFCEEEF55130037EE2E69762F1F6C3EC"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\selectors-d2b5fbaaf5214658\\build-script-build.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:52.7845573Z",
+        "sha256":  "50ECF5737EFE753D73614F27B87BF93D83445CB7B3127C9F1FFF0B8C5F172A88"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\selectors-d2b5fbaaf5214658\\build_script_build-d2b5fbaaf5214658.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:52.7845573Z",
+        "sha256":  "50ECF5737EFE753D73614F27B87BF93D83445CB7B3127C9F1FFF0B8C5F172A88"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\camino-d98a469d8cbfba77\\build_script_build-d98a469d8cbfba77.exe",
+        "length":  268800,
+        "lastWriteTime":  "2026-06-10T19:05:52.2949128Z",
+        "sha256":  "FDAD2B490FEA3390ECB3ABAECD615746972DCBC4183F064B29158B7D3DB70546"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\camino-d98a469d8cbfba77\\build-script-build.exe",
+        "length":  268800,
+        "lastWriteTime":  "2026-06-10T19:05:52.2949128Z",
+        "sha256":  "FDAD2B490FEA3390ECB3ABAECD615746972DCBC4183F064B29158B7D3DB70546"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\indexmap-c50d6b077e4e2577\\build-script-build.exe",
+        "length":  355840,
+        "lastWriteTime":  "2026-06-10T19:05:48.6883005Z",
+        "sha256":  "A49B6DB2100BE92B38478999E789161A0E6A184B1980D62E262136925BD5A725"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\indexmap-c50d6b077e4e2577\\build_script_build-c50d6b077e4e2577.exe",
+        "length":  355840,
+        "lastWriteTime":  "2026-06-10T19:05:48.6883005Z",
+        "sha256":  "A49B6DB2100BE92B38478999E789161A0E6A184B1980D62E262136925BD5A725"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\web_atoms-ccf2a88969d37fc5\\build-script-build.exe",
+        "length":  752128,
+        "lastWriteTime":  "2026-06-10T19:05:48.5496492Z",
+        "sha256":  "45D506E0BA73124709017B1C736894F2E4F4A234DEF93FB5101DC4D421D91151"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\web_atoms-ccf2a88969d37fc5\\build_script_build-ccf2a88969d37fc5.exe",
+        "length":  752128,
+        "lastWriteTime":  "2026-06-10T19:05:48.5496492Z",
+        "sha256":  "45D506E0BA73124709017B1C736894F2E4F4A234DEF93FB5101DC4D421D91151"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-917c98e4c6a2272c\\build_script_build-917c98e4c6a2272c.exe",
+        "length":  132096,
+        "lastWriteTime":  "2026-06-10T19:05:43.6036741Z",
+        "sha256":  "BD44F14DD4446853EEE1F720748367E2D075253D5722A6BBAA01F16E9F851138"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_json-917c98e4c6a2272c\\build-script-build.exe",
+        "length":  132096,
+        "lastWriteTime":  "2026-06-10T19:05:43.6036741Z",
+        "sha256":  "BD44F14DD4446853EEE1F720748367E2D075253D5722A6BBAA01F16E9F851138"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-a5f5d87d8fa20d4c\\build-script-build.exe",
+        "length":  145920,
+        "lastWriteTime":  "2026-06-10T19:05:43.0521184Z",
+        "sha256":  "9139E19CFAD92412A5EBAC9526F8F4F5596A8A2E9365539F9AFB57C1AD354C97"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\getrandom-a5f5d87d8fa20d4c\\build_script_build-a5f5d87d8fa20d4c.exe",
+        "length":  145920,
+        "lastWriteTime":  "2026-06-10T19:05:43.0521184Z",
+        "sha256":  "9139E19CFAD92412A5EBAC9526F8F4F5596A8A2E9365539F9AFB57C1AD354C97"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libc-0a2bc7520328e6f5\\build-script-build.exe",
+        "length":  305152,
+        "lastWriteTime":  "2026-06-10T19:05:42.5920328Z",
+        "sha256":  "1AA39DEC5ACCB06F759A0FB580FBB48D734CC72EDC78783A814514EB7382713B"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\libc-0a2bc7520328e6f5\\build_script_build-0a2bc7520328e6f5.exe",
+        "length":  305152,
+        "lastWriteTime":  "2026-06-10T19:05:42.5920328Z",
+        "sha256":  "1AA39DEC5ACCB06F759A0FB580FBB48D734CC72EDC78783A814514EB7382713B"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\anyhow-0a971e4ce632f731\\build_script_build-0a971e4ce632f731.exe",
+        "length":  298496,
+        "lastWriteTime":  "2026-06-10T19:05:42.2433943Z",
+        "sha256":  "F6967C381227DDDE8A0D455D84C46A7788A2B527C685A9AE046687C4E8CD82D3"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\anyhow-0a971e4ce632f731\\build-script-build.exe",
+        "length":  298496,
+        "lastWriteTime":  "2026-06-10T19:05:42.2433943Z",
+        "sha256":  "F6967C381227DDDE8A0D455D84C46A7788A2B527C685A9AE046687C4E8CD82D3"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-a1897f792b2268c0\\build_script_build-a1897f792b2268c0.exe",
+        "length":  272896,
+        "lastWriteTime":  "2026-06-10T19:05:41.3608091Z",
+        "sha256":  "BAABC97407E50E2F41845C196D75B53512212C6B1CA848DF2E197E33FE81C53F"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-a1897f792b2268c0\\build-script-build.exe",
+        "length":  272896,
+        "lastWriteTime":  "2026-06-10T19:05:41.3608091Z",
+        "sha256":  "BAABC97407E50E2F41845C196D75B53512212C6B1CA848DF2E197E33FE81C53F"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-61fcb5faaba2b6c2\\build-script-build.exe",
+        "length":  285696,
+        "lastWriteTime":  "2026-06-10T19:05:40.7362037Z",
+        "sha256":  "46AAEBFEF3ED081E9207BB4FE39EFB25ABAC3643EC1CBC2C01DCCA44EBCA6059"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-61fcb5faaba2b6c2\\build_script_build-61fcb5faaba2b6c2.exe",
+        "length":  285696,
+        "lastWriteTime":  "2026-06-10T19:05:40.7362037Z",
+        "sha256":  "46AAEBFEF3ED081E9207BB4FE39EFB25ABAC3643EC1CBC2C01DCCA44EBCA6059"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\erased-serde-0a1c4a5afbf80be7\\build-script-build.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:40.4120287Z",
+        "sha256":  "4565D96EBFF6E34E29F7E2403F5B35D9ED8F4594E6E923D2C05B3ED534944677"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\erased-serde-0a1c4a5afbf80be7\\build_script_build-0a1c4a5afbf80be7.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:40.4120287Z",
+        "sha256":  "4565D96EBFF6E34E29F7E2403F5B35D9ED8F4594E6E923D2C05B3ED534944677"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\windows_x86_64_msvc-caa5f5ab497e3d0f\\build-script-build.exe",
+        "length":  140800,
+        "lastWriteTime":  "2026-06-10T19:05:40.3187647Z",
+        "sha256":  "01ABA8AE044EA753382E89A4215AEECA4201FDD75B270AA199ECA5D1C4BE82B1"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\windows_x86_64_msvc-caa5f5ab497e3d0f\\build_script_build-caa5f5ab497e3d0f.exe",
+        "length":  140800,
+        "lastWriteTime":  "2026-06-10T19:05:40.3187647Z",
+        "sha256":  "01ABA8AE044EA753382E89A4215AEECA4201FDD75B270AA199ECA5D1C4BE82B1"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\typeid-52111b61474cc938\\build-script-build.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:38.7774427Z",
+        "sha256":  "ABE59777E90EC781005F4F4BFC5F2E50CA960EB2230E25C2C02B7F6CC1B741E1"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\typeid-52111b61474cc938\\build_script_build-52111b61474cc938.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:38.7774427Z",
+        "sha256":  "ABE59777E90EC781005F4F4BFC5F2E50CA960EB2230E25C2C02B7F6CC1B741E1"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-b48e6e27baecd671\\build-script-build.exe",
+        "length":  272896,
+        "lastWriteTime":  "2026-06-10T19:05:38.2380301Z",
+        "sha256":  "9FC56C63CC902962C6CE58FAB1B273EF70F4114BCBAFC3F800E8F134CDA76442"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde-b48e6e27baecd671\\build_script_build-b48e6e27baecd671.exe",
+        "length":  272896,
+        "lastWriteTime":  "2026-06-10T19:05:38.2380301Z",
+        "sha256":  "9FC56C63CC902962C6CE58FAB1B273EF70F4114BCBAFC3F800E8F134CDA76442"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-943723d5e1027835\\build_script_build-943723d5e1027835.exe",
+        "length":  314368,
+        "lastWriteTime":  "2026-06-10T19:05:38.0620705Z",
+        "sha256":  "0F9D8DC32B9E264A6ECFD8F65E678B5099CF301FD3ADA8D17B6A880AD9CF4671"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\thiserror-943723d5e1027835\\build-script-build.exe",
+        "length":  314368,
+        "lastWriteTime":  "2026-06-10T19:05:38.0620705Z",
+        "sha256":  "0F9D8DC32B9E264A6ECFD8F65E678B5099CF301FD3ADA8D17B6A880AD9CF4671"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\parking_lot_core-b9dfcc524f1195b4\\build_script_build-b9dfcc524f1195b4.exe",
+        "length":  145920,
+        "lastWriteTime":  "2026-06-10T19:05:37.5685096Z",
+        "sha256":  "65E2352AB6BA88EDB626FE3D8216B01DB15FD8C193870F04C2306EE318A0FDDF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\parking_lot_core-b9dfcc524f1195b4\\build-script-build.exe",
+        "length":  145920,
+        "lastWriteTime":  "2026-06-10T19:05:37.5685096Z",
+        "sha256":  "65E2352AB6BA88EDB626FE3D8216B01DB15FD8C193870F04C2306EE318A0FDDF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-7e8095949e7d621f\\build-script-build.exe",
+        "length":  275456,
+        "lastWriteTime":  "2026-06-10T19:05:37.5296939Z",
+        "sha256":  "0B0B76AB5A9CFC32162C8019545C28FDF8A2D29193E54DE7AE223DD4E20C09E6"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-7e8095949e7d621f\\build_script_build-7e8095949e7d621f.exe",
+        "length":  275456,
+        "lastWriteTime":  "2026-06-10T19:05:37.5296939Z",
+        "sha256":  "0B0B76AB5A9CFC32162C8019545C28FDF8A2D29193E54DE7AE223DD4E20C09E6"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zmij-b1f2dd3e54315272\\build_script_build-b1f2dd3e54315272.exe",
+        "length":  257024,
+        "lastWriteTime":  "2026-06-10T19:05:37.2767952Z",
+        "sha256":  "C8454756EA4F4564D2E0F093CC896DE0B1A79FC33E873729425BE5F70D97D2BF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\zmij-b1f2dd3e54315272\\build-script-build.exe",
+        "length":  257024,
+        "lastWriteTime":  "2026-06-10T19:05:37.2767952Z",
+        "sha256":  "C8454756EA4F4564D2E0F093CC896DE0B1A79FC33E873729425BE5F70D97D2BF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\proc-macro2-9c6ec1fc716deea2\\build_script_build-9c6ec1fc716deea2.exe",
+        "length":  301568,
+        "lastWriteTime":  "2026-06-10T19:05:37.2757895Z",
+        "sha256":  "F786DFC2062F3F48C57AAAA54808722B0FA96C131140C31AEB8422421A7023DF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\proc-macro2-9c6ec1fc716deea2\\build-script-build.exe",
+        "length":  301568,
+        "lastWriteTime":  "2026-06-10T19:05:37.2757895Z",
+        "sha256":  "F786DFC2062F3F48C57AAAA54808722B0FA96C131140C31AEB8422421A7023DF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-05afb5026b86640e\\build-script-build.exe",
+        "length":  275456,
+        "lastWriteTime":  "2026-06-10T19:05:37.1846862Z",
+        "sha256":  "474D5DCF1ABB159F9E5C397748AEFB3533B6ACEB010163805CAEC975B44665DD"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\serde_core-05afb5026b86640e\\build_script_build-05afb5026b86640e.exe",
+        "length":  275456,
+        "lastWriteTime":  "2026-06-10T19:05:37.1846862Z",
+        "sha256":  "474D5DCF1ABB159F9E5C397748AEFB3533B6ACEB010163805CAEC975B44665DD"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\quote-6132ba8fa122e9a5\\build-script-build.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:37.1656134Z",
+        "sha256":  "4784438888AE13D96312A0DDA1C231392BEAF6CF285DB05E85BED67087BF740C"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\quote-6132ba8fa122e9a5\\build_script_build-6132ba8fa122e9a5.exe",
+        "length":  253440,
+        "lastWriteTime":  "2026-06-10T19:05:37.1656134Z",
+        "sha256":  "4784438888AE13D96312A0DDA1C231392BEAF6CF285DB05E85BED67087BF740C"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_properties_data-89a4641265c29914\\build_script_build-89a4641265c29914.exe",
+        "length":  131072,
+        "lastWriteTime":  "2026-06-10T19:05:37.1323080Z",
+        "sha256":  "5DAA737DB5AD3DA1D800939F1D2920F8A8588EB1AB81EC428DF97E8ED2DF0ACF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_properties_data-89a4641265c29914\\build-script-build.exe",
+        "length":  131072,
+        "lastWriteTime":  "2026-06-10T19:05:37.1323080Z",
+        "sha256":  "5DAA737DB5AD3DA1D800939F1D2920F8A8588EB1AB81EC428DF97E8ED2DF0ACF"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_normalizer_data-e0e61e6bbcbd3e60\\build-script-build.exe",
+        "length":  131072,
+        "lastWriteTime":  "2026-06-10T19:05:37.0160828Z",
+        "sha256":  "6D35B3D7E66E4FDF18AA48BB5D17379DB091FF00EAFE039D1B283B7AFBB6C94F"
+    },
+    {
+        "path":  "C:\\Users\\ADMIN\\Documents\\cluex\\src-tauri\\target\\release\\build\\icu_normalizer_data-e0e61e6bbcbd3e60\\build_script_build-e0e61e6bbcbd3e60.exe",
+        "length":  131072,
+        "lastWriteTime":  "2026-06-10T19:05:37.0160828Z",
+        "sha256":  "6D35B3D7E66E4FDF18AA48BB5D17379DB091FF00EAFE039D1B283B7AFBB6C94F"
+    }
+]

@@ -1,0 +1,784 @@
+{
+  "beforeSend": {
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A H1 Memory Smoke\ncoding\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nlocalStorage\nProject\nWave 4A H1 Memory Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke\nSelect project\nWave 4A H1 Memory Smoke\nNew project\nArchive\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details",
+    "latestRun": null,
+    "payload": null,
+    "toolActions": [],
+    "toolResults": [],
+    "buttons": [
+      {
+        "index": 0,
+        "text": "New task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 1,
+        "text": "New Task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 2,
+        "text": "Projects",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 3,
+        "text": "History",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 4,
+        "text": "Settings",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 5,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 6,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 7,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 8,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 9,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 10,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 11,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 12,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 13,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 14,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 15,
+        "text": "Wave 4A H1 Memory Smoke\ncoding",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 16,
+        "text": "New project",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 17,
+        "text": "Archive",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 18,
+        "text": "",
+        "title": "Attach context",
+        "aria": "Attach context",
+        "disabled": false
+      },
+      {
+        "index": 19,
+        "text": "",
+        "title": "Send",
+        "aria": "Send",
+        "disabled": false
+      }
+    ]
+  },
+  "afterCreate": {
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A H1 Memory Smoke\ncoding\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nStreaming through Tauri local model proxy\nlocalStorage\nProject\nWave 4A H1 Memory Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke\nSelect project\nWave 4A H1 Memory Smoke\nNew project\nArchive\nYou\n\nWave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\n\nCluex\n\nWorking locally. Cluex will show concise progress here as soon as the model responds.\n\nCurrent task activity\n0s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nNo specific active-project context files matched this task.\n\nPlanning\n\nI will handle \"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\" in 3 steps.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nProject folder is empty. I will handle \"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\" in 3 steps. Pipeline: default.\n\nStart new task\nAdvanced task details\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nStreaming through Tauri local model proxy\nRun in progress\nAdvanced details",
+    "latestRun": {
+      "id": "run_mr6s8wab",
+      "projectId": "project_wave04a_h1_smoke",
+      "instruction": "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+      "intent": "code",
+      "mode": "default",
+      "accessProfileId": "approve_for_me",
+      "status": "planning",
+      "summary": "Local role pipeline started.",
+      "pipelineMode": "default",
+      "pipelineSummary": "default local role pipeline started.",
+      "createdAt": "2026-07-04T19:56:14.671Z",
+      "updatedAt": "2026-07-04T19:56:14.674Z"
+    },
+    "payload": null,
+    "toolActions": [],
+    "toolResults": [],
+    "buttons": [
+      {
+        "index": 0,
+        "text": "New task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 1,
+        "text": "New Task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 2,
+        "text": "Projects",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 3,
+        "text": "History",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 4,
+        "text": "Settings",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 5,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 6,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 7,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 8,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 9,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 10,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 11,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 12,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 13,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 14,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 15,
+        "text": "Wave 4A H1 Memory Smoke\ncoding",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 16,
+        "text": "New project",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 17,
+        "text": "Archive",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 18,
+        "text": "Start new task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 19,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 20,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 21,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "index": 22,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 23,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 24,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 25,
+        "text": "",
+        "title": "Attach context",
+        "aria": "Attach context",
+        "disabled": false
+      },
+      {
+        "index": 26,
+        "text": "",
+        "title": "Stop",
+        "aria": "Stop",
+        "disabled": false
+      }
+    ]
+  },
+  "afterApprove": {
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A H1 Memory Smoke\ncoding\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nStreaming through Tauri local model proxy\nlocalStorage\nProject\nWave 4A H1 Memory Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke\nSelect project\nWave 4A H1 Memory Smoke\nNew project\nArchive\nYou\n\nWave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\n\nCluex\n\nWorking locally. Cluex will show concise progress here as soon as the model responds.\n\nCurrent task activity\n0s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nNo specific active-project context files matched this task.\n\nPlanning\n\nI will handle \"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\" in 3 steps.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nProject folder is empty. I will handle \"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\" in 3 steps. Pipeline: default.\n\nStart new task\nAdvanced task details\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nStreaming through Tauri local model proxy\nRun in progress\nAdvanced details",
+    "latestRun": {
+      "id": "run_mr6s8wab",
+      "projectId": "project_wave04a_h1_smoke",
+      "instruction": "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+      "intent": "code",
+      "mode": "default",
+      "accessProfileId": "approve_for_me",
+      "status": "planning",
+      "summary": "Local role pipeline started.",
+      "pipelineMode": "default",
+      "pipelineSummary": "default local role pipeline started.",
+      "createdAt": "2026-07-04T19:56:14.671Z",
+      "updatedAt": "2026-07-04T19:56:14.674Z"
+    },
+    "payload": null,
+    "toolActions": [],
+    "toolResults": [],
+    "buttons": [
+      {
+        "index": 0,
+        "text": "New task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 1,
+        "text": "New Task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 2,
+        "text": "Projects",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 3,
+        "text": "History",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 4,
+        "text": "Settings",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 5,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 6,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 7,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 8,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 9,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 10,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 11,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 12,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 13,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 14,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 15,
+        "text": "Wave 4A H1 Memory Smoke\ncoding",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 16,
+        "text": "New project",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 17,
+        "text": "Archive",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 18,
+        "text": "Start new task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 19,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 20,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 21,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "index": 22,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 23,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 24,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 25,
+        "text": "",
+        "title": "Attach context",
+        "aria": "Attach context",
+        "disabled": false
+      },
+      {
+        "index": 26,
+        "text": "",
+        "title": "Stop",
+        "aria": "Stop",
+        "disabled": false
+      }
+    ]
+  },
+  "afterRun": {
+    "text": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A H1 Memory Smoke\ncoding\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nStreaming through Tauri local model proxy\nlocalStorage\nProject\nWave 4A H1 Memory Smoke\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-h1-smoke\nSelect project\nWave 4A H1 Memory Smoke\nNew project\nArchive\nYou\n\nWave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.\n\nCluex\n\nWorking locally. Cluex will show concise progress here as soon as the model responds.\n\nCurrent task activity\n0s\nReceived\n\nCaptured your request and created a local run record.\n\nUnderstanding the request\n\nClassifying the task and checking the active project.\n\nReading the active project\n\nNo specific active-project context files matched this task.\n\nPlanning\n\nI will handle \"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\" in 3 steps.\n\nPreparing changes\n\nPreparing safe file or command proposals.\n\nWaiting for approval\n\nNo approval is blocking the run right now.\n\nApplying changes\n\nNo changes applied yet.\n\nChecking the result\n\nValidation has not run yet.\n\nSummarizing\n\nProject folder is empty. I will handle \"Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo headin\" in 3 steps. Pipeline: default.\n\nStart new task\nAdvanced task details\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nStreaming through Tauri local model proxy\nRun in progress\nAdvanced details",
+    "latestRun": {
+      "id": "run_mr6s8wab",
+      "projectId": "project_wave04a_h1_smoke",
+      "instruction": "Wave 4A H1 packaged Benchmark A: create index.html with an inventory demo heading, create package.json with a test script, and run npm test for validation.",
+      "intent": "code",
+      "mode": "default",
+      "accessProfileId": "approve_for_me",
+      "status": "planning",
+      "summary": "Local role pipeline started.",
+      "pipelineMode": "default",
+      "pipelineSummary": "default local role pipeline started.",
+      "createdAt": "2026-07-04T19:56:14.671Z",
+      "updatedAt": "2026-07-04T19:56:14.674Z"
+    },
+    "payload": null,
+    "toolActions": [],
+    "toolResults": [],
+    "buttons": [
+      {
+        "index": 0,
+        "text": "New task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 1,
+        "text": "New Task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 2,
+        "text": "Projects",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 3,
+        "text": "History",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 4,
+        "text": "Settings",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 5,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 6,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 7,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 8,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 9,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 10,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 11,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 12,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 13,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 14,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 15,
+        "text": "Wave 4A H1 Memory Smoke\ncoding",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 16,
+        "text": "New project",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 17,
+        "text": "Archive",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 18,
+        "text": "Start new task",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 19,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 20,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 21,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": true
+      },
+      {
+        "index": 22,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 23,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 24,
+        "text": "",
+        "title": "",
+        "aria": null,
+        "disabled": false
+      },
+      {
+        "index": 25,
+        "text": "",
+        "title": "Attach context",
+        "aria": "Attach context",
+        "disabled": false
+      },
+      {
+        "index": 26,
+        "text": "",
+        "title": "Stop",
+        "aria": "Stop",
+        "disabled": false
+      }
+    ]
+  }
+}

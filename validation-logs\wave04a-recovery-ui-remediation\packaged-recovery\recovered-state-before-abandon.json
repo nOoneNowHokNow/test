@@ -1,0 +1,100 @@
+{
+  "memoryFreeMb": 5981,
+  "run": {
+    "id": "run_mr7uztb8",
+    "status": "interrupted",
+    "summary": "Autonomous run running.",
+    "completedAt": null,
+    "payloadStatus": "interrupted",
+    "activeModelJobCount": 0,
+    "readyQueueLength": 0,
+    "runningLeaves": [],
+    "interruptedLeaves": [
+      "leaf_83b22a6f"
+    ],
+    "graphVersion": 5,
+    "latestLedger": [
+      {
+        "completedAt": "2026-07-05T14:01:20.846Z",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "id": "call_8a5f54b2",
+        "modelId": "qwen2.5:1.5b",
+        "outputTokenBudget": 1000,
+        "promptTokenEstimate": 1000,
+        "providerId": "ollama",
+        "reason": "Interrupted during startup recovery.",
+        "roleId": "planner",
+        "startedAt": "2026-07-05T14:00:57.979Z",
+        "status": "failed",
+        "taskId": "leaf_83b22a6f"
+      },
+      {
+        "completedAt": "2026-07-05T14:02:12.713Z",
+        "endpointUrl": "http://127.0.0.1:11434",
+        "id": "call_895f531f",
+        "modelId": "qwen2.5:1.5b",
+        "outputTokenBudget": 1000,
+        "promptTokenEstimate": 1000,
+        "providerId": "ollama",
+        "reason": "Interrupted during startup recovery.",
+        "roleId": "planner",
+        "startedAt": "2026-07-05T14:01:53.702Z",
+        "status": "failed",
+        "taskId": "leaf_83b22a6f"
+      }
+    ]
+  },
+  "recoveryButtons": [
+    {
+      "text": "Review",
+      "title": "",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "Run next leaf",
+      "title": "",
+      "aria": null,
+      "disabled": true
+    },
+    {
+      "text": "Pause",
+      "title": "",
+      "aria": null,
+      "disabled": true
+    },
+    {
+      "text": "Resume",
+      "title": "",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "Abandon",
+      "title": "",
+      "aria": null,
+      "disabled": false
+    },
+    {
+      "text": "",
+      "title": "Send",
+      "aria": "Send",
+      "disabled": true
+    }
+  ],
+  "textareas": [
+    {
+      "value": "Break user goals into small, inspectable tasks and acceptance checks.",
+      "placeholder": ""
+    },
+    {
+      "value": "Planner output matched the current mode.",
+      "placeholder": ""
+    },
+    {
+      "value": "",
+      "placeholder": "Tell Cluex what to do..."
+    }
+  ],
+  "bodyText": "Cluex\nAI workbench\nNew task\nNew Task\nProjects\nHistory\nSettings\nADVANCED TOOLS\nPROJECTS\nWave 4A Recovery Remediation\ncoding\nWave 4A Benchmark A Postfix\ncoding\nWave 4A Benchmark A\ncoding\nWave 4A Medium Task\ncoding\nWave 4A Survival Shooter\ncoding\nCC Entry Gate 20260704\nplanning\nGAMEMAMA\nplanning\ntest\nplanning\nCluex Static Smoke 20260702\nplanning\nCluex Smoke 20260702D\nplanning\nW8-C directory at target\nplanning\naum\nplanning\nteat by aum\nplanning\nW7 control hook-fully-disabled\nplanning\nW7 control wrong-run-target\nplanning\nW7 control wrong-project-target\nplanning\nW7 control native-env-only\nplanning\nW7 control frontend-flags-only\nplanning\nW7 control hook1\nplanning\nW7 control control2\nplanning\nW7 control control1\nplanning\nW8-C hash64 directory target\nplanning\nW8-B hash64 external drift\nplanning\nW8-A hash64 empty target\nplanning\nW7 interruption before validation final\nplanning\nW7 interruption before validation final\nplanning\nW6 restart success final\nplanning\nW5 validation failure final\nplanning\nW4 full safe write final\nplanning\nW3 three action ask final\nplanning\nW2 existing file edit final\nplanning\nW1 normal chat final\nplanning\nVA\nLocal User\nNo cloud sync\n\nLOCAL-FIRST AI WORKSPACE\n\nCommand Center\nLocal endpoint not checked\nSQLite active\nProject\nWave 4A Recovery Remediation\nC:\\Users\\ADMIN\\Documents\\cluex-wave04a-recovery-remediation\nSelect project\nWave 4A Recovery Remediation\nWave 4A Benchmark A Postfix\nWave 4A Benchmark A\nWave 4A Medium Task\nWave 4A Survival Shooter\nCC Entry Gate 20260704\nGAMEMAMA\ntest\nCluex Static Smoke 20260702\nCluex Smoke 20260702D\nW8-C directory at target (archived)\naum\nteat by aum\nW7 control hook-fully-disabled\nW7 control wrong-run-target\nW7 control wrong-project-target\nW7 control native-env-only\nW7 control frontend-flags-only\nW7 control hook1\nW7 control control2\nW7 control control1\nW8-C hash64 directory target\nW8-B hash64 external drift\nW8-A hash64 empty target\nW7 interruption before validation final\nW7 interruption before validation final\nW6 restart success final\nW5 validation failure final\nW4 full safe write final\nW3 three action ask final\nW2 existing file edit final\nW1 normal chat final\nClose project form\nArchive\nRemove\nProject location\nCreate managed project\nCreate project in selected folder\nOpen existing folder\nProject name\nCluex will create this under C:\\Users\\ADMIN\\Documents\\Cluex Projects.\nTemplate\nEmpty project\nStatic HTML\nReact + Vite + TS\nNode API\nPython FastAPI\nTauri + React\nDescription\nCreate project\n\nAUTONOMOUS TASK\n\nWave 4A recovery packaged scenario: create a tiny HTML inventory demo and propose validation, but do not claim execution.\ninterrupted\nchat\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nplanner\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\ncoder\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\nreviewer\nqwen2.5:1.5b\nollama / provider_metadata\nmodel_recommended\n0/6 leaves\ngraph v5\n0 ready\n4 checkpoints\nphase: pending\nCurrent leaf\nExtract requirements\ninterrupted\nvalidation: pending\nreviewer: pending\n\nInterrupted before checkpoint.\n\nLast checkpoint: task_claimed - Claimed Extract requirements for planner.\n\nRecovered from startup with no replay.\n\nTask graph and final evidence\nApprove scope\nReview\nRun next leaf\nPause\nResume\nAbandon\nAgent routing details\nRun mode\nFast\nDefault\nQuality\nAutonomous Task\nPermissions\nAsk\nApprove\nFull\nLocal endpoint not checked\nAdvanced details"
+}

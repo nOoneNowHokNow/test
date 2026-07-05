@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "cases": {
+    "C22": {
+      "key": "missing_executable_outcome",
+      "canonicalTitle": "missing executable native/process outcome",
+      "description": "missing executable native/process outcome",
+      "productionPathType": "native-process-outcome",
+      "executionLayer": "native-integration + frontend-orchestration"
+    },
+    "C27": {
+      "key": "validation_outcome_reconciliation",
+      "canonicalTitle": "durable validation outcome reconciliation",
+      "description": "durable validation outcome reconciliation",
+      "productionPathType": "validation-outcome-reconciliation",
+      "executionLayer": "frontend-orchestration + repository-integration"
+    },
+    "C29": {
+      "key": "manual_command_entry",
+      "canonicalTitle": "manual command production entry",
+      "description": "manual command production entry",
+      "productionPathType": "manual-command",
+      "executionLayer": "frontend-orchestration + repository-integration"
+    },
+    "C30": {
+      "key": "model_command_entry",
+      "canonicalTitle": "approved model-proposed command production entry",
+      "description": "approved model-proposed command production entry",
+      "productionPathType": "model-command",
+      "executionLayer": "frontend-orchestration + repository-integration"
+    },
+    "C31": {
+      "key": "automatic_validation_entry",
+      "canonicalTitle": "automatic validation command production entry",
+      "description": "automatic validation command production entry",
+      "productionPathType": "automatic-validation-command",
+      "executionLayer": "frontend-orchestration + repository-integration"
+    }
+  }
+}

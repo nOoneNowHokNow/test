@@ -1,0 +1,36 @@
+{
+  "before": {
+    "id": "run_mr7uztb8",
+    "status": "interrupted",
+    "payloadStatus": "interrupted",
+    "activeModelJobCount": 0,
+    "readyQueueLength": 0,
+    "runningLeaves": [],
+    "interruptedLeaves": [
+      "leaf_83b22a6f"
+    ],
+    "graphVersion": 3
+  },
+  "afterResume": {
+    "id": "run_mr7uztb8",
+    "status": "queued",
+    "payloadStatus": "queued",
+    "activeModelJobCount": 0,
+    "readyQueueLength": 1,
+    "runningLeaves": [],
+    "interruptedLeaves": [],
+    "graphVersion": 4
+  },
+  "afterClaim": {
+    "id": "run_mr7uztb8",
+    "status": "running",
+    "payloadStatus": "running",
+    "activeModelJobCount": 1,
+    "readyQueueLength": 0,
+    "runningLeaves": [
+      "leaf_83b22a6f"
+    ],
+    "interruptedLeaves": [],
+    "graphVersion": 5
+  }
+}
